@@ -6,7 +6,7 @@
     <atom:link href="https://jxgccl.mat-test.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>《机械工程材料》最新论文（优先在线发表 + 当期目录），由官网元数据整理</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 29 Nov 2026 10:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:29:09 +0000</lastBuildDate>
     <generator>journal-rss / feedgen_jxgccl</generator>
     <item>
       <title>输氢环境下X60管线钢氩电联焊接头氢脆行为及机理</title>
@@ -110,9 +110,12 @@
       <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260138</link>
       <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260138</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <dc:creator>丁怀博, 陈嘉诚, 蔡权</dc:creator>
       <prism:doi>10.11973/jxgccl260138</prism:doi>
-      <description><![CDATA[<p><b>作者：</b>丁怀博, 陈嘉诚, 蔡权</p><p><b>出处：</b>页 1-8，DOI 10.11973/jxgccl260138</p><p><b>关键词：</b>高温高压水, 核级304L不锈钢, BNi-7钎料, 显微组织, 疲劳性能, 腐蚀</p><p>采用BNi-7钎料对核级304L不锈钢进行钎焊，通过某新型燃料组件模拟服役环境中的高温高压水腐蚀试验（温度340 ℃、压力15 MPa、氨质量浓度25 mg·L<sup>−1</sup>、氯离子质量浓度小于0.05 mg·L<sup>−1</sup>），研究了腐蚀前后接头的显微组织、拉剪强度、慢速率拉伸性能及疲劳性能。结果表明：接头主要由Ni<sub>2</sub>P型化合物、镍基固溶体及Ni<sub>3</sub>P/镍基固溶体共晶组织组成。在高温高压水中，共晶组织中的细小镍基固溶体优先腐蚀，但接头整体腐蚀程度随表面细小镍基固溶体的完全消耗而趋于稳定。高温高压水腐蚀1 000 h后，接头的室温和350 ℃抗剪强度以及室温慢拉伸断裂强度均未发生明显变化；然而，高温高压水腐蚀诱发的腐蚀坑和氧化膜导致应力集中，使接头的塑性变形能力显著削弱，慢拉伸断裂位移下降幅度达48.8%。在2.50 kN最大载荷下，高温高压水腐蚀1 000 h前后接头的疲劳寿命均超过2×10<sup>6</sup>周次，疲劳性能优异；而在2.75，3.00 kN最大载荷下，腐蚀坑引发的应力集中与脆性氧化膜提供的低阻扩展路径共同作用，导致腐蚀1 000 h后接头的疲劳性能轻微降低。</p>]]></description>
+      <prism:volume>50</prism:volume>
+      <description><![CDATA[<p><b>出处：</b>页 1-8，DOI 10.11973/jxgccl260138</p><p>采用BNi-7钎料对核级304L不锈钢进行钎焊，通过某新型燃料组件模拟服役环境中的高温高压水腐蚀试验（温度340 ℃、压力15 MPa、氨质量浓度25 mg·Lsup−1/sup、氯离子质量浓度小于0.05 mg·Lsup−1/sup），研究了腐蚀前后接头的显微组织、拉剪强度、慢速率拉伸性能及疲劳性能。结果表明：接头主要由Nisub2/subP型化合物、镍基固溶体及Nisub3/subP/镍基固溶体共晶组织组成。在高温高压水中，共晶组织中的细小镍基固溶体优先腐蚀，但接头整体腐蚀程度随表面细小镍基固溶体的完全消耗而趋于稳定。高温高压水腐蚀1 000 h后，接头的室温和350 ℃抗剪强度以及室温慢拉伸断裂强度均未发生明显变化；然而，高温高压水腐蚀诱发的腐蚀坑和氧化膜导致应力集中，使接头的塑性变形能力显著削弱，慢拉伸断裂位移下降幅度达48.8%。在2.50 kN最大载荷下，高温高压水腐蚀1 000 h前后接头的疲劳寿命均超过2×10sup6/sup周次，疲劳性能优异；而在2.75，3.00 kN最大载荷下，腐蚀坑引发的应力集中与脆性氧化膜提供的低阻扩展路径共同作用，导致腐蚀1 000 h后接头的疲劳性能轻微降低。
+
+			
+机械工程材料. 2026 50(): 1-8.</p>]]></description>
     </item>
     <item>
       <title>基于机器学习的锈蚀冷成型钢力学性能预测</title>

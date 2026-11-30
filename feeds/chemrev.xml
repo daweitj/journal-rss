@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:56:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 19:12:20 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Molecular Knowledge Representations in the Era of Artificial Intelligence</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00450</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00450</guid>
+<description>Abstract Molecules are quantum-mechanical objects, whose exact description is intractable. Even if an exact description were computationally feasible, uncertainty about what a material or mixture contains would still limit how completely we could represent it. What a representation should retain depends on the scientific question, the observations, and the computation. In this Review, we organize molecular representations through topology, distinguishing discrete forms composed of enumerable symbolic units, continuous forms using real-valued quantities, and hybrid forms combining both. We extend this perspective to chemical knowledge. Rule-based expert systems express knowledge as symbolic rules, neural networks retain it in real-valued parameters, and large language model (LLM)-based agents bridge these forms by operating over discrete text using knowledge encoded in continuous model parameters. We argue that molecular systems should be represented in forms that are useful to machines, interpretable by humans, and appropriate for the task. For each family, we examined the information retained, its transformations, constraints, costs, and support for human insight. We suggest that LLM-based agents represent a qualitative shift by enabling the selection, transformation, and creation of representations through chemical languages, codes, and domain-specific tools. Understanding the strengths and limitations of molecular knowledge representations is essential for building interpr
+
+作者：Zhang Zijian、Bai Jiaru、Nakamura Yuma、Wang Andrew、Leong Shi Xuan、Zhang Rui、Chen Pan、Lo Alston | DOI：10.1021/acs.chemrev.6c00450 | 类型：journal-article</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Zijian</dc:creator>
+<category>10.1021/acs.chemrev.6c00450</category>
+</item>
 <item>
 <title>Advances in Synthetic Methodologies for Isotopic Labeling of Organic Molecules</title>
 <link>https://doi.org/10.1021/acs.chemrev.5c00538</link>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 16 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Bartholomew-Schoch Jackson</dc:creator>
 <category>10.1021/acs.chemrev.5c01068</category>
-</item>
-<item>
-<title>Mapping Local Environments in Single-Atom Catalysts</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00373</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00373</guid>
-<description>Abstract Single-atom catalysts (SACs) offer exceptional structural resolution for investigating how local environments govern catalytic behavior and, ultimately, for controlling these effects through catalyst design. Yet, atomic dispersion does not imply a single or fully defined catalytic environment. The behavior of atomically dispersed active centers is shaped by a hierarchical local environment comprising persistent and transient contributions, while also being influenced by an extended reaction environment that intersects with the local environment in controlling reactivity and can become integrated into it. Establishing these boundaries and understanding how these contributions evolve and interact are central challenges in the interpretation and design of SACs. Here, we critically examine how local environments are generated and controlled, experimentally and theoretically resolved across spatial and temporal scales, transformed from synthesis through operation and deactivation, and linked to catalytic performance through structural, energetic, and electronic descriptors. By integrating aspects that are often considered separately and highlighting those that remain insufficiently addressed, we provide a roadmap toward the predictive, environment-driven design of SACs and a deeper understanding of catalytic phenomena.
-
-作者：Ruiz-Ferrando Andrea、Mitchell Sharon、Pérez-Ramírez Javier | DOI：10.1021/acs.chemrev.6c00373 | 类型：journal-article</description>
-<pubDate>Fri, 16 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ruiz-Ferrando Andrea</dc:creator>
-<category>10.1021/acs.chemrev.6c00373</category>
 </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:56:01 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 19:12:21 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Faculty Workload at 49 Predominately Undergraduate Institutions with High Research Activity</title>
@@ -129,17 +129,6 @@
 <category>10.1021/acs.jchemed.6c00278</category>
 </item>
 <item>
-<title>Development of a Portable 3D-Printed Fluorescence Imager for Student-Centered Learning in an Open-Lab Course</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01225</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01225</guid>
-<description>Abstract Traditional fluorescence imagers, often bulky, expensive “black boxes”, limit student access to their internal optics and are impractical for resource-constrained educational settings. To address these pedagogical and practical barriers, we designed and fabricated a lightweight, portable fluorescence imaging device (≈300 g) integrated with a smartphone. All core components including the dark box, optical module holder, sample positioning area, and imaging area were fully 3D printed, keeping total material costs below \$40. Using fluorescent microneedle (MN) arrays as the imaging target, we optimized camera parameters and placed the MN patch in the illumination chamber. Image acquisition is typically completed within 1 min, enabling precise quantification of color and intensity. The study also evaluated the effects of ambient temperature and lighting on MN imaging. Notably, the device features an adjustable MN holder that allows imaging angles to be flexibly set between 10° and 30°. This low-cost, open-design platform provides an accessible hands-on tool for real-time fluorescence observation and analysis, making it a viable and economical option for institutions with limited equipment budgets to expand hands-on access to optical instrumentation. More importantly, the device was embedded within an inquiry-based laboratory course that engaged students in an iterative process of equipment assembly, optimization, and application. Through this course, students achieved a 
-
-作者：Qi Xiaoyue、Mou Di、Shangguan Zhetao、Wei Changchen、Zhang Ziyin、Liu Kexin、Liu Mingxia、Chang Ziyong | DOI：10.1021/acs.jchemed.6c01225 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Qi Xiaoyue</dc:creator>
-<category>10.1021/acs.jchemed.6c01225</category>
-</item>
-<item>
 <title>Having Students Develop Three-Dimensional Learning Assessment Tasks to Enhance Understanding and Career Readiness within an Upper-Level Elective Chemistry Course</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01334</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01334</guid>
@@ -149,6 +138,17 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Underwood Sonia M.</dc:creator>
 <category>10.1021/acs.jchemed.6c01334</category>
+</item>
+<item>
+<title>Development of a Portable 3D-Printed Fluorescence Imager for Student-Centered Learning in an Open-Lab Course</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01225</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01225</guid>
+<description>Abstract Traditional fluorescence imagers, often bulky, expensive “black boxes”, limit student access to their internal optics and are impractical for resource-constrained educational settings. To address these pedagogical and practical barriers, we designed and fabricated a lightweight, portable fluorescence imaging device (≈300 g) integrated with a smartphone. All core components including the dark box, optical module holder, sample positioning area, and imaging area were fully 3D printed, keeping total material costs below \$40. Using fluorescent microneedle (MN) arrays as the imaging target, we optimized camera parameters and placed the MN patch in the illumination chamber. Image acquisition is typically completed within 1 min, enabling precise quantification of color and intensity. The study also evaluated the effects of ambient temperature and lighting on MN imaging. Notably, the device features an adjustable MN holder that allows imaging angles to be flexibly set between 10° and 30°. This low-cost, open-design platform provides an accessible hands-on tool for real-time fluorescence observation and analysis, making it a viable and economical option for institutions with limited equipment budgets to expand hands-on access to optical instrumentation. More importantly, the device was embedded within an inquiry-based laboratory course that engaged students in an iterative process of equipment assembly, optimization, and application. Through this course, students achieved a 
+
+作者：Qi Xiaoyue、Mou Di、Shangguan Zhetao、Wei Changchen、Zhang Ziyin、Liu Kexin、Liu Mingxia、Chang Ziyong | DOI：10.1021/acs.jchemed.6c01225 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Qi Xiaoyue</dc:creator>
+<category>10.1021/acs.jchemed.6c01225</category>
 </item>
 <item>
 <title>An Integrated Laboratory Module Linking Enzyme Kinetics, Inhibition, and Ligand Binding Thermodynamics Using Glutathione S-Transferase</title>

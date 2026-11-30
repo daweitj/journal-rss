@@ -5,8 +5,140 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 29 Nov 2026 18:00:36 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 19:23:55 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Discussion of “A strength prediction model for 3D-printed continuous fiber reinforced composites”: Weibull statistics, healing formulation and validation consistency</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02113-9</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02113-9</guid>
+<description>Parviz et al. recently proposed a predictive framework for the tensile strength of 3D-printed continuous-fibre thermoplastic composites by coupling a modif
+
+作者：Dong, Chensong | DOI：10.1007/s40964-026-02113-9 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Dong, Chensong</dc:creator>
+<category>10.1007/s40964-026-02113-9</category>
+</item>
+<item>
+<title>Review of melt pool dynamics and interface formation in multi-material laser-directed energy deposition: computational modeling, monitoring, and data-driven methods</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02076-x</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02076-x</guid>
+<description>Additive Manufacturing (AM) has emerged as a transformative approach for producing complex geometries with reduced waste and enhanced material efficiency.
+
+作者：Singh, Shivam、Behera, Arati | DOI：10.1007/s40964-026-02076-x | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Singh, Shivam</dc:creator>
+<category>10.1007/s40964-026-02076-x</category>
+</item>
+<item>
+<title>Enhancing deposition rate and reducing arc energy in GTAW-WAAM through optimized filler metal droplet detachment</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02119-3</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02119-3</guid>
+<description>Wire Arc Additive Manufacturing (WAAM) using Directed Energy Deposition (DED) is a cost-effective process for producing large components at high deposition
+
+作者：Arnoulin, Pauline、Bertrand, Emmanuel、Couturier, Laurent、Morville, Simon、Bazin, Grégoire、Courant, Bruno | DOI：10.1007/s40964-026-02119-3 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Arnoulin, Pauline</dc:creator>
+<category>10.1007/s40964-026-02119-3</category>
+</item>
+<item>
+<title>Mechanical properties and microstructure of non-isothermally heat-treated Al–Mg–Sc–Zr alloy</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02050-7</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02050-7</guid>
+<description>This study presents a novel multi-step non-isothermal heat treatment (HT) for an age-hardenable Al–Mg–Sc–Zr alloy directly after fabricat
+
+作者：Patil, Yuvaraj Ganpati、Kristahl, Jakob、Zinn, Carolin、von Hehl, Axel | DOI：10.1007/s40964-026-02050-7 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Patil, Yuvaraj Ganpati</dc:creator>
+<category>10.1007/s40964-026-02050-7</category>
+</item>
+<item>
+<title>Multi-objective optimization of mechanical performance in PA2200 and alumide using the seagull adaptive elephant grey wolf optimization algorithm</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02102-y</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02102-y</guid>
+<description>Selective Laser Sintering (SLS) is a prevalent technique used in additive manufacturing processes to create mechanical parts with customized mechanical and
+
+作者：Danish, Md Meraj、Srivastava, Ashok Kumar | DOI：10.1007/s40964-026-02102-y | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Danish, Md Meraj</dc:creator>
+<category>10.1007/s40964-026-02102-y</category>
+</item>
+<item>
+<title>3D printed Voronoi hydroxyapatite scaffolds with engineered trabecular orientation for strength control</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02093-w</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02093-w</guid>
+<description>Recent advances in 3D printing technologies enable the fabrication of these kinds of structures with high precision. In the present work, Voronoi-based sca
+
+作者：D’Andrea, Luca、Verlato, Giulia、Olivera Jurjo, Nerea、Zamengo, Elisa、Bernardo, Enrico、Elsayed, Hamada、Vena, Pasquale | DOI：10.1007/s40964-026-02093-w | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>D’Andrea, Luca</dc:creator>
+<category>10.1007/s40964-026-02093-w</category>
+</item>
+<item>
+<title>Classification indicators of laser powder bed fusion process quality based on different 316L stainless steel powder conditions</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02117-5</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02117-5</guid>
+<description>Powder condition is one of the key factors influencing melt pool behavior and defect formation during laser powder bed fusion (LPBF). However, quantitative
+
+作者：Vasilevskyi, Oleksandr、Jones, Matthew、Cullinan, Michael | DOI：10.1007/s40964-026-02117-5 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Vasilevskyi, Oleksandr</dc:creator>
+<category>10.1007/s40964-026-02117-5</category>
+</item>
+<item>
+<title>Laser powder bed fusion of functionally graded Ti–Nb alloys using a hybrid pre-alloyed and in-situ alloying approach: local structure–property relationships with potential biomedical relevance</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02091-y</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02091-y</guid>
+<description>Functionally graded Ti–Nb alloys are promising candidates for biomedical implants because they enable spatial tailoring of phase stability, elastic m
+
+作者：Leão, Lucas Acien Ruiz、Prandi, Gilberto Vicente、Valentim, Matheus、Sangali, Márcio、Rodrigues, João Felipe Queiroz、Alves da Silva, Carlos Samuel、Caram, Rubens、Contieri, Rodrigo José | DOI：10.1007/s40964-026-02091-y | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Leão, Lucas Acien Ruiz</dc:creator>
+<category>10.1007/s40964-026-02091-y</category>
+</item>
+<item>
+<title>Quantitative layer-thickness measurement in electron beam powder bed fusion using electron optical based surface reconstruction</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02070-3</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02070-3</guid>
+<description>Powder layer thickness in electron beam powder bed fusion (PBF-EB) is routinely assumed uniform at the nominal platform step. Yet, recoater mechanics and p
+
+作者：Alshammery, Omer A.、Lee, Kijoon、Truong, Dang Toan、You, Haojun、Taheri Andani, Mohsen | DOI：10.1007/s40964-026-02070-3 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Alshammery, Omer A.</dc:creator>
+<category>10.1007/s40964-026-02070-3</category>
+</item>
+<item>
+<title>Dual-state fiber orientation architecture for short fiber composites: 3D printing and experimental validation</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02108-6</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02108-6</guid>
+<description>The design flexibility enabled by 3D printing is opening new opportunities for composite structures beyond the limitations of conventional manufacturing. H
+
+作者：Nuhoglu, Kaan、Yang, Qingda、Celik, Emrah | DOI：10.1007/s40964-026-02108-6 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Nuhoglu, Kaan</dc:creator>
+<category>10.1007/s40964-026-02108-6</category>
+</item>
+<item>
+<title>Interlocked architected diamondiyne lattices enabled by additive manufacturing: a movable topology to sustain mechanical stress</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02080-1</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02080-1</guid>
+<description>For the first time, the mechanical behavior of an additively manufactured porous lattice inspired by Diamondiyne, a three-dimensional carbon allotrope with
+
+作者：Singh, Anitesh Kumar、Alves, Rodrigo A. F.、Pal, Tapas、Bora, Sarmistha、Singh, Himanshu、Rodrigues, Hugo X.、dos Santos, Emanuel J. A.、Ribeiro, Camila de L.等 | DOI：10.1007/s40964-026-02080-1 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Singh, Anitesh Kumar</dc:creator>
+<category>10.1007/s40964-026-02080-1</category>
+</item>
+<item>
+<title>Design and validation of a multi-inlet extrusion system for distributed flow and lateral steering in large-format additive manufacturing</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02045-4</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02045-4</guid>
+<description>Rectangular nozzles are attractive in large-format additive manufacturing (AM) for improving deposition efficiency and uniform bead morphology. However, co
+
+作者：Coronado, Angelica、Parrott, Brian、Feron, Eric | DOI：10.1007/s40964-026-02045-4 | 发布日期：2026/11/30</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Coronado, Angelica</dc:creator>
+<category>10.1007/s40964-026-02045-4</category>
+</item>
 <item>
 <title>Electrolytic reformation to overcome LPBF IN718 anisotropy and microstructural heterogeneity in electrochemical machining for supreme quality control</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02116-6</link>
@@ -204,138 +336,6 @@
 <pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Pal, Pinaki</dc:creator>
 <category>10.1007/s40964-026-02087-8</category>
-</item>
-<item>
-<title>Reactive compatibilization and FDM 3D printing of PPC-P/PBAT blends with balanced strength and ductility</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02094-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02094-9</guid>
-<description>The practical application of biodegradable poly(propylene carbonate) (PPC) derived from CO2 and propene oxide is hindered by its inherent limitations, incl
-
-作者：Wang, Kang、Li, Siyuan、Wang, Shuanjin、Xiao, Min、Han, Dongmei、Huang, Sheng、Meng, Yuezhong | DOI：10.1007/s40964-026-02094-9 | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang, Kang</dc:creator>
-<category>10.1007/s40964-026-02094-9</category>
-</item>
-<item>
-<title>Coupled sensing and simulation for mapping microstructural and magnetic variations in additively manufactured Fe-based metallic glass</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02066-z</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02066-z</guid>
-<description>Additive manufacturing (AM) has been proposed as a promising technique to produce Fe-based metallic glass devices as it provides the ultra-fast cooling rat
-
-作者：K Langham, Anna、Ma, Li、A Leigh, Georgia、van ’t Erve, Olaf、Mills, Sara、Smalley, Darian、Bernstein, Ethan、Andrews, Caleb等 | DOI：10.1007/s40964-026-02066-z | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>K Langham, Anna</dc:creator>
-<category>10.1007/s40964-026-02066-z</category>
-</item>
-<item>
-<title>4D printing of smart polymeric materials and composites: fundamentals, actuation mechanisms, design strategies, and emerging applications</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02064-1</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02064-1</guid>
-<description>The development of 4D printing technology represents a revolutionary step in additive manufacturing technology by adding time-dependency to conventional 3D
-
-作者：Umamaheshwer Rao, A. C.、Venkateshwar Reddy, Pathapalli、Prakasham, Kakumani Ch G.、Tharakeshwar, Appala、Gayatri, K.、Uma Reddy, Kanthala | DOI：10.1007/s40964-026-02064-1 | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Umamaheshwer Rao, A. C.</dc:creator>
-<category>10.1007/s40964-026-02064-1</category>
-</item>
-<item>
-<title>Effect of friction stir processing parameters on the microstructural evolution and mechanical properties of WAAM-built aluminium alloy​</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02092-x</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02092-x</guid>
-<description>Wire Arc Additive Manufacturing (WAAM) is a promising technology for fabricating large-scale aluminium components; however, the presence of coarse dendriti
-
-作者：Alam, Md Saquib、Yadav, Pappu Kumar、Kesharwani, Rahul、Alam, Zafar、Misra, Joy Prakash | DOI：10.1007/s40964-026-02092-x | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Alam, Md Saquib</dc:creator>
-<category>10.1007/s40964-026-02092-x</category>
-</item>
-<item>
-<title>X-ray microtomography and automated classification methods to quantify recycling effects on a modified AA7050 additive manufacturing alloy</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02078-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02078-9</guid>
-<description>Laser powder bed fusion (LPBF) offers near-net shaping and lower per-part costs compared to casting. Lower costs depend partly on the recyclability of LPBF
-
-作者：Sinclair, Daniel、Ganju, Eshan、Torbati-Sarraf, Hamid、Chawla, Nikhilesh | DOI：10.1007/s40964-026-02078-9 | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Sinclair, Daniel</dc:creator>
-<category>10.1007/s40964-026-02078-9</category>
-</item>
-<item>
-<title>Fabrication and mechanical evaluation of density-graded structures via extrusion coefficient modulation in material extrusion additive manufacturing</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02072-1</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02072-1</guid>
-<description>Material extrusion additive manufacturing is widely used for the fabrication of lightweight structures because of its low cost and high design flexibility.
-
-作者：Arai, Yuki | DOI：10.1007/s40964-026-02072-1 | 发布日期：2026/11/19</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Arai, Yuki</dc:creator>
-<category>10.1007/s40964-026-02072-1</category>
-</item>
-<item>
-<title>Diffusion-based constraint in topology optimization for additive manufacturing</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02018-7</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02018-7</guid>
-<description>This work presents an efficient method for identifying local and global overheating during additive manufacturing. The manufacturing process offers nearly
-
-作者：Stolarczyk, Patrick、Zetek, Miroslav、Rosenthal, Jakub | DOI：10.1007/s40964-026-02018-7 | 发布日期：2026/11/19</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Stolarczyk, Patrick</dc:creator>
-<category>10.1007/s40964-026-02018-7</category>
-</item>
-<item>
-<title>Productivity scaling in PBF-LB/M enabled by multiple maxima beam shaping for electric mobility applications</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02082-z</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02082-z</guid>
-<description>Improving the productivity of laser-based powder bed fusion of metals (PBF-LB/M) by the use of beam shapes with multiple maxima in the intensity distributi
-
-作者：Demir, Ali Gökhan、Michel, Johannes、Xu, Tianqiu、O’Toole, Patrick、Sawannia, Michael、Hagenlocher, Christian、Graf, Thomas | DOI：10.1007/s40964-026-02082-z | 发布日期：2026/11/18</description>
-<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Demir, Ali Gökhan</dc:creator>
-<category>10.1007/s40964-026-02082-z</category>
-</item>
-<item>
-<title>Additive manufacturing of sustainable and high-performance fiber-reinforced polymer composites: multiscale design and processing–structure–property relationships</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02058-z</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02058-z</guid>
-<description>Additive manufacturing (AM) has established itself as a viable option for sustainable and performance fiber-reinforced polymer composites (FRPCs) of comple
-
-作者：Arunprasath, K.、Narayanaperumal, Sunesh、Velmurugan, G.、Sundarakannan, R.、Vigneshwaren, S. | DOI：10.1007/s40964-026-02058-z | 发布日期：2026/11/14</description>
-<pubDate>Sat, 14 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Arunprasath, K.</dc:creator>
-<category>10.1007/s40964-026-02058-z</category>
-</item>
-<item>
-<title>Additively manufactured Co-Cr-Mo alloy: the role of hatch spacing on microstructure, surface characteristic, and corrosion behavior for the orthopedic application</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02065-0</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02065-0</guid>
-<description>Cobalt Chromium Molybdenum alloys have been used as a long-term biomedical material for over a decade. The subject materials deal with various physiologica
-
-作者：C., Uva Narayanan、P., Suya Prem Anand、Manivasagam, Geetha、K., Praveenkumar、K. G., Prashanth | DOI：10.1007/s40964-026-02065-0 | 发布日期：2026/11/10</description>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>C., Uva Narayanan</dc:creator>
-<category>10.1007/s40964-026-02065-0</category>
-</item>
-<item>
-<title>Anisotropic mechanical behavior and intergranular fracture transition in selective laser melted Hastelloy-X achieving 540 MPa at 816 °C – double the cast alloy requirement</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02086-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02086-9</guid>
-<description>The optimization of processing parameters in selective laser melting (SLM) is essential for fabricating Ni-based superalloys that exhibit reliable performa
-
-作者：Ardeshiri, Ali、Ashiri, Rouholah、Razavi, Seyed Hossein、Khodabakhshi, Meisam | DOI：10.1007/s40964-026-02086-9 | 发布日期：2026/11/10</description>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ardeshiri, Ali</dc:creator>
-<category>10.1007/s40964-026-02086-9</category>
-</item>
-<item>
-<title>Critical defect identification with feature-based defect ranking for laser powder bed fused Ti–6Al–4V</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02077-w</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02077-w</guid>
-<description>The fatigue life of laser powder bed fused (L-PBF) parts is strongly influenced by volumetric defects, among which, the critical defect that initiates the
-
-作者：Oladazimi, Amir、Ye, Jiafeng、Muhammad, Muztahid、Vinel, Alexander、Silva, Daniel、Shao, Shuai、Shamsaei, Nima、Liu, Jia | DOI：10.1007/s40964-026-02077-w | 发布日期：2026/11/10</description>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Oladazimi, Amir</dc:creator>
-<category>10.1007/s40964-026-02077-w</category>
 </item>
 </channel>
 </rss>
