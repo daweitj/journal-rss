@@ -5,8 +5,30 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 30 Nov 2026 19:23:55 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 02:51:59 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>4D bioprinting in dynamic tissue engineering and regenerative medicine</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02121-9</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02121-9</guid>
+<description>Four-dimensional (4D) bioprinting marks a notable progression beyond traditional three-dimensional (3D) bioprinting, allowing for the creation of dynamic,
+
+作者：Ajgalle, Anurag、Mahapatra, Chinmaya | DOI：10.1007/s40964-026-02121-9 | 发布日期：2026/12/01</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ajgalle, Anurag</dc:creator>
+<category>10.1007/s40964-026-02121-9</category>
+</item>
+<item>
+<title>Experimental and statistical investigation of the mechanical response and surface roughness of PBF-LB-manufactured PA12</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02089-6</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02089-6</guid>
+<description>This study investigates the influence of two manufacturing parameters, printing orientation and raster angle, on the mechanical response and surface roughn
+
+作者：Hentati, Fatma、Hfaiedh, Naila、Mnif, Ridha、Petit, Johann | DOI：10.1007/s40964-026-02089-6 | 发布日期：2026/12/01</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Hentati, Fatma</dc:creator>
+<category>10.1007/s40964-026-02089-6</category>
+</item>
 <item>
 <title>Discussion of “A strength prediction model for 3D-printed continuous fiber reinforced composites”: Weibull statistics, healing formulation and validation consistency</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02113-9</link>
@@ -314,28 +336,6 @@
 <pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Sahu, Sumit</dc:creator>
 <category>10.1007/s40964-026-02032-9</category>
-</item>
-<item>
-<title>Effects of saturation parameters on cellular structure and mechanical properties of additively manufactured TPU microcellular components via supercritical foaming</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02099-4</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02099-4</guid>
-<description>The combination ofadditive manufacturing and supercritical fluid foaming provides an in-situ foaming strategy for fabricating lightweight thermoplastic pol
-
-作者：Zhang, Qi、Qiao, Yuting、Xu, Jianwen、Liu, Bin | DOI：10.1007/s40964-026-02099-4 | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang, Qi</dc:creator>
-<category>10.1007/s40964-026-02099-4</category>
-</item>
-<item>
-<title>Graphite as sacrificial additive in 3D printing of Al2O3–TiO2 composite by direct ink writing</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02087-8</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02087-8</guid>
-<description>Methyl cellulose (MC) based Al2O3–TiO2 (97:3 wt%) composite inks were prepared with 1, 2, and 3 wt% MC solution with varying amount of graphite addit
-
-作者：Pal, Pinaki、Majumder, Debabrata、Mishra, Ratnendra、Rupa, P Karuna Purnapu | DOI：10.1007/s40964-026-02087-8 | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Pal, Pinaki</dc:creator>
-<category>10.1007/s40964-026-02087-8</category>
 </item>
 </channel>
 </rss>

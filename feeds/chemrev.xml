@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 19:12:20 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 02:47:49 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Halide Perovskite Operation in Resistive Switching Memories, Artificial Synapses, and Neurons for Neuromorphic Computing</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00133</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00133</guid>
+<description>Abstract Metal halide perovskites have recently emerged as promising mixed ionic-electronic conductors in resistive switching memory elements, such as artificial synapses and neurons for brain-inspired (neuromorphic) computing. However, the underlying operation mechanisms remain elusive or disputed in the research community. This review discusses recent developments relying on metal halide perovskites in resistive switching memories, artificial synapses, and neurons, addressing the underlying operation mechanisms, methodologies to monitor and model them, as well as challenges for new-generation memories, while outlining opportunities for their application in neuromorphic technologies.
+
+作者：Li Jiaxiong、Chen Lijun、Loizos Michalis、de Boer Jeroen J.、Alvarez Agustin O.、Gonzales Cedric、Ganaie Mubashir Mushtaq、Kumar Mahesh | DOI：10.1021/acs.chemrev.6c00133 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Jiaxiong</dc:creator>
+<category>10.1021/acs.chemrev.6c00133</category>
+</item>
+<item>
+<title>Domain-Specific Language Models for Materials Science</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00310</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00310</guid>
+<description>Abstract General-purpose language models have revolutionized our daily routines to automate myriad mundane tasks. However, these language models struggle to learn the highly specialized and complex vernacular of chemistry and materials science, which limits their scientific application. This limitation is being overcome via the development of domain-specific language models for materials chemistry, which can be created by training vanilla language models with high-quality, information-rich, datasets about a particular area of chemistry or materials science. This review begins by describing the fundamental building blocks of language models, using a pedagogical approach that explains the operation of each component and how they can be pieced together to create a language model that performs downstream tasks. The pedagogical approach is anchored on an encoder-only architecture; the decoder-only and encoder–decoder families and their generative capabilities are surveyed separately. We then survey the current landscape of domain-specific language models for chemical and materials-science applications. The design, training and evaluation strategies for such language models are then explained. The future of domain-specific language models for materials chemistry is next envisioned, whereby multimodal language models, agentic artificial intelligence, knowledge-distillation methods and large reasoning models are discussed. The interpretability of language models is also considered. T
+
+作者：Shreshtha Mayank、Cole Jacqueline M. | DOI：10.1021/acs.chemrev.6c00310 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shreshtha Mayank</dc:creator>
+<category>10.1021/acs.chemrev.6c00310</category>
+</item>
 <item>
 <title>Molecular Knowledge Representations in the Era of Artificial Intelligence</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00450</link>
@@ -314,28 +336,6 @@
 <pubDate>Tue, 20 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Li Xiansheng</dc:creator>
 <category>10.1021/acs.chemrev.6c00612</category>
-</item>
-<item>
-<title>Tuning Interfacial Electron Transfer for Boosting Electrochemiluminescence: Methods, Mechanisms, and Bioanalytical Applications</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00330</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00330</guid>
-<description>Abstract The interfacial electron-transfer process acts as a pivotal kinetic determinant of electrochemiluminescence (ECL) efficiency, governing the generation of excited-state emitters and thus dictating the intensity and stability of ECL signals. Currently, harnessing diverse nanomaterials has driven significant advances in the development of novel ECL luminophores and the activation of coreactants. However, most of these luminophores exhibit low ECL efficiency in aqueous media, and the intrinsic reaction and activation mechanisms remain ambiguous because of their complex structures and compositions. Notably, tuning electron-transfer pathways at the molecular/atomic level can not only enable efficient signal amplification but also facilitate the tracking of reaction pathways, thereby providing deeper insights into the fundamental mechanisms underlying ECL processes. This Review comprehensively summarizes advances during the past five years in tuning interfacial electron transfer to enhance ECL. Furthermore, we highlight progress in electron-transfer-mediated signal amplification strategies for highly sensitive ECL biosensing and bioimaging applications. Finally, we propose and discuss the challenges and perspectives associated with improving the ECL efficiency through the modulation of electron transfer processes. Precise regulation of interfacial electron transfer holds substantial promise for advancing ECL theories, clarifying reaction mechanisms, and expanding the scope 
-
-作者：Li Jingshuai、Wan Haifei、Gu Wenling、Hu Liuyong、Zhu Chengzhou | DOI：10.1021/acs.chemrev.6c00330 | 类型：journal-article</description>
-<pubDate>Tue, 20 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Li Jingshuai</dc:creator>
-<category>10.1021/acs.chemrev.6c00330</category>
-</item>
-<item>
-<title>Bacterial Surfaces and Barriers: Biogenesis and Pathogen–Host Interactions</title>
-<link>https://doi.org/10.1021/acs.chemrev.5c01068</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.5c01068</guid>
-<description>Abstract The bacterial surface represents the primary interface between pathogens and hosts, yet its chemical and architectural complexity challenges conventional classification. This Review examines structural organization, molecular composition, and biogenesis of bacterial surface components across the Gracilicutes and Terrabacteria clades, linking mechanistic detail to pathogenic function. We describe lipid diversity, integral membrane protein biogenesis, and lipoprotein processing at the inner membrane and how these components support surface remodeling, secretion, and virulence. We then examine the peptidoglycan layer and its role in immune recognition and surface protein display, teichoic acids and their contributions to antimicrobial resistance and immune evasion, and S layers, whose crystalline arrays mediate adhesion and immune modulation. The outer membrane section covers lipopolysaccharide biosynthesis, outer membrane protein biogenesis and folding, lipoprotein trafficking, and contributions to pathogenicity, while the mycobacterial section addresses the mycolyl-arabinogalactan-peptidoglycan complex and virulence factors. We discuss bacterial capsule diversity, biosynthesis, and use as vaccine antigens, along with adhesive surface structures such as fimbriae, pili, and curli fibers and their roles in colonization and biofilm formation, before covering secretion systems types I through XI and their contributions to virulence. This Review provides a framework for und
-
-作者：Bartholomew-Schoch Jackson、Finnie Juaneisha K.、Gahlmann Andreas、Columbus Linda | DOI：10.1021/acs.chemrev.5c01068 | 类型：journal-article</description>
-<pubDate>Fri, 16 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bartholomew-Schoch Jackson</dc:creator>
-<category>10.1021/acs.chemrev.5c01068</category>
 </item>
 </channel>
 </rss>
