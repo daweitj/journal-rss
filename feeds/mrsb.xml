@@ -5,8 +5,41 @@
 <link>https://link.springer.com</link>
 <description>MRS Bulletin 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 02 Dec 2026 02:51:47 +0800</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 08:01:55 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Polymer innovation in the age of AI</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01221-9</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01221-9</guid>
+<description>AI and machine learning are increasingly enabling data-driven polymer discovery, design, and deployment. As the lead article for this MRS Bulletin theme is
+
+作者：Ramprasad, Rampi、Li, Ying | DOI：10.1557/s43577-026-01221-9 | 发布日期：2026/12/02</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ramprasad, Rampi</dc:creator>
+<category>10.1557/s43577-026-01221-9</category>
+</item>
+<item>
+<title>Function-oriented gradient multilayer structure of graphene-based films for ultra-broadband microwave absorption</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01250-4</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01250-4</guid>
+<description>Broadband microwave absorption with reflection loss ≤−10 dB remains challenging, especially at low frequency range of 1.00–
+
+作者：Li, Chao Qun、Wei, Qian、Li, Yan、Hao, Zhengming | DOI：10.1557/s43577-026-01250-4 | 发布日期：2026/12/02</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li, Chao Qun</dc:creator>
+<category>10.1557/s43577-026-01250-4</category>
+</item>
+<item>
+<title>Direct-printed aligners: In vitro biocompatibility in the context of clinically observed hypersensitivity</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01251-3</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01251-3</guid>
+<description>Cases of localized hypersensitivity have been observed with directly three-dimensionally (3D) printed orthodontic aligners. This study investigated whether
+
+作者：Knode, Vanessa、Welte-Jzyk, Claudia、Bleilöb, Maximilian、Bulski, Julia、Müller, Beate、Morsbach, Svenja、Fleming, Padhraig S.、Ludwig, Björn等 | DOI：10.1557/s43577-026-01251-3 | 发布日期：2026/12/02</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Knode, Vanessa</dc:creator>
+<category>10.1557/s43577-026-01251-3</category>
+</item>
 <item>
 <title>Where do redox flow batteries go from here?</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01246-0</link>
@@ -300,39 +333,6 @@ DOI：10.1557/s43577-026-01237-1 | 发布日期：2026/11/03</description>
 <pubDate>Mon, 02 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Smith, Lois</dc:creator>
 <category>10.1557/s43577-026-01202-y</category>
-</item>
-<item>
-<title>Controlling MXene termination ensembles for stability and performance</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01209-5</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01209-5</guid>
-<description>The promise of MXene surface chemistry lies in tuning T $$_{x}$$ , yet the relevant design variable is not the identity of an individual surface terminatin
-
-作者：Spinnler, Bo、Han, Sanguk、Vojvodic, Aleksandra | DOI：10.1557/s43577-026-01209-5 | 发布日期：2026/10/30</description>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Spinnler, Bo</dc:creator>
-<category>10.1557/s43577-026-01209-5</category>
-</item>
-<item>
-<title>When ferroelectrics meet spintronics: Controlling spin with polar symmetry</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01222-8</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01222-8</guid>
-<description>Electric-field control of spin is a central challenge for next-generation, low-power information technologies. Polar, ferroelectric materials offer a power
-
-作者：Kang, Deokyoung、Kim, Tae Yeon、Quinn, Margaret R.、Rondinelli, James M.、Martin, Lane W. | DOI：10.1557/s43577-026-01222-8 | 发布日期：2026/10/29</description>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Kang, Deokyoung</dc:creator>
-<category>10.1557/s43577-026-01222-8</category>
-</item>
-<item>
-<title>A path toward improving cycloparaphenylene NLO materials</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01224-6</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01224-6</guid>
-<description>
-
-作者：DePalma, Angelo | DOI：10.1557/s43577-026-01224-6 | 发布日期：2026/10/29</description>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>DePalma, Angelo</dc:creator>
-<category>10.1557/s43577-026-01224-6</category>
 </item>
 </channel>
 </rss>

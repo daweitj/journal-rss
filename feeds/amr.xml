@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/amrcda</link>
 <description>Accounts of Materials Research（ISSN 2643-6728）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 02:47:48 +0800</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:57:50 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Macrophage Membrane Camouflage as a Therapeutic Interface: From Nanomedicine to Living Biotherapeutics</title>
+<link>https://doi.org/10.1021/accountsmr.6c00264</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00264</guid>
+<description>Conspectus Synthetic drug delivery systems have substantially improved drug solubility, pharmacokinetics, and therapeutic efficacy in the treatment of cancer, inflammatory diseases, and infections. However, their clinical performance remains constrained by biological barriers following systemic administration, including rapid immune clearance, nonspecific biodistribution, and insufficient accumulation at pathological sites. Although conventional surface-engineering strategies partially mitigate these limitations, they generally fail to recapitulate the complex biological functions that govern transport and retention within diseased tissues. Macrophage membrane camouflage has emerged as a powerful biomimetic strategy that endows therapeutic systems with selected characteristics of macrophages while preserving the structural controllability of engineered materials. Through the retention of membrane-associated receptors, adhesion molecules, and immunomodulatory proteins, macrophage membranes can support immune evasion, inflammatory-site homing, and sequestration of pathological mediators. More importantly, macrophage membrane camouflage provides a versatile and modular therapeutic interface that can be applied not only to synthetic nanocarriers but also to living biotherapeutic systems, thereby bridging biological functionality with engineering flexibility. In this Account, we summarize the development of macrophage membrane-camouflaged delivery systems across two complementary 
+
+作者：Wang Ziyi、Cao Lanlan、Wang Chun、Wang Ruibing | DOI：10.1021/accountsmr.6c00264 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Ziyi</dc:creator>
+<category>10.1021/accountsmr.6c00264</category>
+</item>
 <item>
 <title>Supramolecular Polymeric Ionogels</title>
 <link>https://doi.org/10.1021/accountsmr.6c00256</link>
@@ -325,17 +336,6 @@
 <pubDate>Mon, 05 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Singh Diwakar</dc:creator>
 <category>10.1021/accountsmr.6c00164</category>
-</item>
-<item>
-<title>Unraveling Intrinsic Polymer Structure–Property Relationships to Advance Molecular Electronics</title>
-<link>https://doi.org/10.1021/accountsmr.6c00205</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00205</guid>
-<description>Conspectus Unraveling the intrinsic polymer structure–property relationship is essential not only for a clearer understanding of fundamental principles in materials science but also ultimately for achieving very large-scale integrated molecular electronics. However, this has been challenging for traditional research strategies due to increased entropy and unsatisfactory dynamics during polymer synthesis and processing. Variations in polymer molecular weights, orientation, aggregation, and electrical characteristics in solid-state devices caused by intermolecular crosstalk in charge transport prevent clear identification of intrinsic optoelectronic polymer properties. Our group has developed a surface-initiated, bottom-up, rapid, repairable, and precise monomer-by-monomer electrosynthesis method, termed solid-phase electrosynthesis, which simultaneously enables in situ parallel synthesis and unidirectional orientation of polymers on a macroscopic substrate. The redox-bifunctional monomers are added onto the monolayer by alternating positive and negative potentials, while the oxidation and reduction are performed in separate solutions to avoid the addition of dimer byproducts. The monomer vacancies and morphological defects can be efficiently repaired by repeating the identical reaction once or twice. Eventually, the precise electrosynthesis of polymer monolayers can be statistically demonstrated by near-ideal linear relationships of length-dependent UV–vis absorption and curre
-
-作者：Li Mao、Li Yongfang、Fan Yuhang | DOI：10.1021/accountsmr.6c00205 | 类型：journal-article</description>
-<pubDate>Wed, 30 Sep 2026 00:00:00 +0800</pubDate>
-<dc:creator>Li Mao</dc:creator>
-<category>10.1021/accountsmr.6c00205</category>
 </item>
 </channel>
 </rss>

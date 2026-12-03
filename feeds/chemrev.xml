@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 02:47:49 +0800</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:57:53 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Reticular Framework-Based Catalysts with Single-Metal Sites</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00521</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00521</guid>
+<description>Abstract Catalysts with single-metal sites have been positioned at the forefront of modern catalysis in response to the growing demand for high catalytic efficiency and atom economy. Reticular framework materials, including metal–organic frameworks (MOFs) and covalent organic frameworks (COFs), have emerged as ideal platforms for designing catalysts with single-metal sites, owing to their high structural designability, precisely tunable pore environments, and large specific surface areas. Moreover, through controlled thermal transformation, reticular frameworks can be converted to nanomaterials functionalized with atomically dispersed active sites that constitute single-atom catalysts (SACs). In this Review, we summarize recent advances in reticular framework-based catalysts with single-metal sites, with emphasis on their structures and applications in thermocatalysis, electrocatalysis, and photocatalysis. Finally, we compare the key advances across different catalytic systems, distill the fundamental insights from the reviewed works, and outline the challenges and prospects in this active field.
+
+作者：Zhang Fanchao、Ye Xinhe、Xiao Xin、Zou Ruqiang、Xu Qiang | DOI：10.1021/acs.chemrev.6c00521 | 类型：journal-article</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Fanchao</dc:creator>
+<category>10.1021/acs.chemrev.6c00521</category>
+</item>
 <item>
 <title>Halide Perovskite Operation in Resistive Switching Memories, Artificial Synapses, and Neurons for Neuromorphic Computing</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00133</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 21 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Bellotti Peter</dc:creator>
 <category>10.1021/acs.chemrev.6c00211</category>
-</item>
-<item>
-<title>Interface Engineering in Perovskite Light-Emitting Diodes: Fundamentals, Characterization, Strategies, and Applications</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00612</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00612</guid>
-<description>Abstract Interface engineering has emerged as a critical strategy for advancing perovskite light-emitting diodes (PeLEDs), enabling remarkable improvements in the device efficiency, stability, and spectral purity. This Review provides a comprehensive overview of interface engineering in PeLEDs, beginning with the fundamental principles that govern carrier injection, transport, and recombination at heterojunctions between perovskite emitters and charge-transport layers. We then survey advanced characterization techniques, including photoelectron spectroscopy, scanning probe microscopy, and time-resolved optical methods, that elucidate interfacial energy-level alignment, defect states, charge dynamics, and degradation pathways. On the basis of these insights, we systematically discuss versatile engineering strategies, such as self-assembled monolayers, dipole interlayers, dimensional regulation, and passivation schemes, to mitigate non-radiative recombination, balance charge fluxes, and enhance operational stability. Finally, we highlight emerging applications spanning high-resolution displays, flexible lighting, and lasing while outlining key challenges and future directions toward commercial realization. This Review aims to offer a holistic framework linking interfacial design to device performance, guiding next-generation PeLED development.
-
-作者：Li Xiansheng、Zhang Zichen、Liu Shuai、Zhao Yuan、Lu Weiling、Luo Xin、Huang Jing、Liu Xiaoke | DOI：10.1021/acs.chemrev.6c00612 | 类型：journal-article</description>
-<pubDate>Tue, 20 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Li Xiansheng</dc:creator>
-<category>10.1021/acs.chemrev.6c00612</category>
 </item>
 </channel>
 </rss>
