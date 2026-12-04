@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 07:57:53 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 10:54:34 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Thermodynamics of Polymer Mixtures: From Classical Theories to Data-Driven Modeling</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00430</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00430</guid>
+<description>Abstract Thermodynamics underpins our ability to predict and control the behavior of matter, from molecular liquids to engineered polymers. Predicting polymer-mixture behavior remains limited: connectivity, architectural diversity, polydispersity, and complex intermolecular interactions drive intricate phase behavior. As polymer blends and soft materials advance energy storage, sustainable manufacturing, biomedical delivery, and composites, robust, physically grounded mixture models are increasingly needed. Recent data-driven modeling developments provide an avenue for polymer phase behavior predictions, while machine learning (ML) adoption creates an urgent need to review the existing models and the future direction of the field. This review surveys theoretical foundations and modern modeling strategies for phase equilibria and thermodynamic properties in polymer mixtures, emphasizing how they differ from and extend classical, simple-fluid theories. The necessity of enforcing thermodynamic consistency and data-driven constraints to ensure transferability and avoid spurious predictions when extrapolating beyond limited data sets is discussed and identified as an important consideration for future ML models. The role of ML and hybrid physics–ML models in accelerating materials discovery while preserving interpretability is examined. By consolidating methodologies, assessing predictive capabilities, and identifying open challenges, this review outlines a path toward next-genera
+
+作者：Walker Pierre J.、Uhl Hannah G.、Xie Oliver、Wang Zhen-Gang、Olsen Bradley D. | DOI：10.1021/acs.chemrev.6c00430 | 类型：journal-article</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Walker Pierre J.</dc:creator>
+<category>10.1021/acs.chemrev.6c00430</category>
+</item>
+<item>
+<title>Robotic E-Skin: Sensing, Computation, Display, and Power</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00537</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00537</guid>
+<description>Abstract Robotic electronic skin (e-skin) is evolving from a soft sensor layer into an integrated interface that enables machines to perceive contact, process distributed information, communicate internal states, and operate under practical energy constraints. This transition requires multimodal sensing, embedded computation, feedback/display functions, and distributed power to be combined within thin, compliant platforms that remain reliable on deformable robot bodies. In this Review, we examine how materials chemistry, structural mechanics, device transduction, circuit architecture, data processing, display integration, and energy systems jointly determine robotic e-skin performance. We discuss sensing modalities and metrics in terms of signal separability, calibration stability, readout scalability, and task-level relevance rather than isolated sensitivity alone. We then review distributed and neuromorphic computing strategies, deformable displays for feedback and communication, and distributed energy architectures that constrain autonomy, compliance, thermal load, and system lifetime. Across these topics, we emphasize cross-layer trade-offs, including mechanical mismatch, signal coupling, wiring burden, latency, heat generation, and data–energy management. Finally, we outline design principles for moving robotic e-skins from component demonstrations toward deployable systems for humanoids, soft robots, prosthetics, and wearable robots.
+
+作者：Sun Sungmin、Kim Dong Chan、Liu Fengyuan、Dahiya Abhishek Singh、Wang Zheliang、Feng Xianke、Vidal Pablo、Li Zhengjie | DOI：10.1021/acs.chemrev.6c00537 | 类型：journal-article</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun Sungmin</dc:creator>
+<category>10.1021/acs.chemrev.6c00537</category>
+</item>
 <item>
 <title>Reticular Framework-Based Catalysts with Single-Metal Sites</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00521</link>
@@ -314,28 +336,6 @@
 <pubDate>Tue, 27 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Hazrah Arsh S.</dc:creator>
 <category>10.1021/acs.chemrev.6c00516</category>
-</item>
-<item>
-<title>Photoinduced Charge Separation via Symmetry-Breaking</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00472</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00472</guid>
-<description>Abstract Photoinduced symmetry-breaking charge separation (SB-CS) is a fundamental process in molecular photophysics that underpins energy and charge transport in reaction centers and organic, supramolecular, and hybrid materials. Despite extensive investigations across diverse systems, SB-CS is often described in system-specific terms, obscuring the underlying unifying principles. In this Review, we establish a coherent framework demonstrating that SB-CS can be understood within a multidimensional parameter space defined by electronic coupling, energetic driving force, and nuclear reorganization. We critically analyze how the interplay between locally excited and charge-transfer states governs charge separation and recombination dynamics, highlighting the existence of an optimal intermediate coupling regime that enables efficient symmetry-breaking while suppressing nonproductive decay pathways. By integrating insights from solution, solid-state, and single-molecule measurements, we show that environmental fluctuations and structural heterogeneity play a central role in driving charge localization rather than merely acting as spectators or perturbations. Importantly, we distinguish universal physical principles from system-specific manifestations, allowing the formulation of transferable design rules for achieving efficient and long-lived charge-separated states. Finally, we outline emerging directions toward predictive, data-driven models that link molecular structure to SB-
-
-作者：Maret Philip Daniel、Mazumder Aniruddha、Hariharan Mahesh | DOI：10.1021/acs.chemrev.6c00472 | 类型：journal-article</description>
-<pubDate>Tue, 27 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Maret Philip Daniel</dc:creator>
-<category>10.1021/acs.chemrev.6c00472</category>
-</item>
-<item>
-<title>Strain-Release Cycloadditions: Bicyclobutanes and Beyond</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00211</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00211</guid>
-<description>Abstract Strain-release cycloadditions have emerged as powerful reactions for converting distorted ring systems into complex and otherwise hardly attainable organic molecular architectures. This Review encompasses the fundamentals of strain, its role in governing cycloaddition pathways, and offers a systematic examination of strained carbocycles and heterocycles, from bicyclo[1.1.1]butanes and 1-azabicyclo[1.1.1]butanes, housanes and aza-housanes, 2H-azirines and aziridines, azetidines, cyclopropanes, cyclobutanes, oxiranes, oxetanes, and strained alkynes and alkenes. Across these motifs, the general principles that dictate reactivity, the breadth of known cycloadditions and activation strategies, from Brønsted and Lewis acid catalysis to transition-metal activation, photocatalysis, and double strain-release mechanisms, are highlighted. Key opportunities, current limitations, and future directions are outlined.
-
-作者：Bellotti Peter、Dutta Subhabrata、Paulus Fritz、Glorius Frank | DOI：10.1021/acs.chemrev.6c00211 | 类型：journal-article</description>
-<pubDate>Wed, 21 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bellotti Peter</dc:creator>
-<category>10.1021/acs.chemrev.6c00211</category>
 </item>
 </channel>
 </rss>

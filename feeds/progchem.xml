@@ -5,8 +5,30 @@
 <link>https://hxjz.magtechjournal.com</link>
 <description>化学进展 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 03 Dec 2026 07:59:41 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 10:56:11 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>基于葫芦脲的超分子自组装磷光材料</title>
+<link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260318</link>
+<guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260318</guid>
+<description>大环超分子自组装及其在生物、化学与材料科学等领域的应用是当前的研究热点之一,其中,葫芦脲凭借刚性疏水空腔、高度对称结构、良好化学稳定性以及优异生物相容性,成为构筑超分子功能材料的理想平台,尤其是基于葫芦脲的超分子磷光材料,近年来取得了快速发展。本文综述了基于葫芦脲的超分子自组装磷光材料的研究进展,重点阐述葫芦脲一级限域诱导与多级限域增强对磷光行为的调控机制,介绍基于葫芦脲的磷光共振能量转移体系及智能响应磷光材料的构建策略,并探讨其在生物医学、传感与智能信息加密等领域的潜在应用。最后,分析该类材料面临的主要挑战并展望未来发展方向。
+
+作者：周晓露、刘育 | DOI：10.7536/PC20260318 | 发布日期：2026/12/03</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>周晓露</dc:creator>
+<category>10.7536/PC20260318</category>
+</item>
+<item>
+<title>电子转移与自由基介导的金属络合物还原破络</title>
+<link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260314</link>
+<guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260314</guid>
+<description>在电镀、冶金等工业废水中,重金属-有机络合物因兼具高热力学稳定性和生物毒性,对传统水处理技术构成严峻挑战。基于还原机制的破络技术因其能够保留配体结构、实现金属高值化回收且二次污染风险低,已成为环境工程领域的研究热点。本文系统综述了还原破络的两大核心机制：还原性自由基介导路径与电子直接转移路径。在自由基介导路径中,氢自由基（•H）、二氧化碳自由基阴离子（CO•-2）等高还原性活性物种可通过化学催化、电催化或光诱导配体-金属电荷转移等途径原位生成,靶向断裂金属-配位键,实现重金属还原与配体释放。在电子直接转移路径中,电子通过电极界面或还原性材料表面直接注入络合态金属中心,驱动破络与金属沉积同步进行。在此基础上,本文总结了破络产物的形态演化规律（涵盖零价金属、氧化物及氢氧化物）、配体转化途径（氧化矿化与结构保持）及其环境稳定性,梳理了不同还原破络路径对金属形态的精准调控机制,对比解析了关键环境影响因素的作用规律与差异,总结了当前还原破络技术面临的瓶颈问题,并展望其未来发展方向。
+
+作者：杨世迎、陈雪 | DOI：10.7536/PC20260314 | 发布日期：2026/12/03</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>杨世迎</dc:creator>
+<category>10.7536/PC20260314</category>
+</item>
 <item>
 <title>基于碳基阴极的自驱动光电催化体系处理含铀废水</title>
 <link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260424</link>
@@ -35,9 +57,9 @@
 <guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260308</guid>
 <description>水污染,尤其是铅、汞、镉、砷和铬等重金属造成的水污染,对环境和健康构成重大风险。传统水处理方法存在成本高、效率低和潜在的环境影响等局限性。本文综述了近5年内异质结光催化技术在废水重金属还原方面的研究进展,系统梳理了异质结如何改善电荷分离、光利用效率及重金属离子还原机制。首先总结了Ⅱ型、Z型和S型异质结通过高效电子-空穴分离、增强光吸收、促进活性物种生成,显著提升光催化性能。异质结催化剂还展现出良好的稳定性和可回收性,分析了其在废水处理应用中的潜力。进一步探讨了电荷转移路径与机制,并剖析了最大化光催化效率的材料设计策略。最后,展望了异质结工程是可持续重金属修复的一种具有前景的方法,并建议未来研究方向应聚焦于低成本、高效率异质结创新设计。本文旨在推动光催化技术的实际应用发展。
 
-作者：Ejigu Alemu Guadie、洪萍、李文静、顾恺、徐一航、滕飞 | DOI：10.7536/PC20260308 | 发布日期：2026/12/01</description>
+作者：Ejigu Alemu Guadie, 洪萍, 李文静, 顾恺, 徐一航, 滕飞 | DOI：10.7536/PC20260308 | 发布日期：2026/12/01</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ejigu Alemu Guadie</dc:creator>
+<dc:creator>Ejigu Alemu Guadie, 洪萍, 李文静, 顾恺, 徐一航, 滕飞</dc:creator>
 <category>10.7536/PC20260308</category>
 </item>
 <item>
@@ -272,17 +294,6 @@
 <category>10.7536/PC20260122</category>
 </item>
 <item>
-<title>聚多巴胺纳米材料在糖尿病伤口愈合中的应用</title>
-<link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260114</link>
-<guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260114</guid>
-<description>皮肤是抵御病原体入侵的一道关键物理屏障，而糖尿病伴随的高血糖状态以及过度激活的炎症反应常导致皮肤损伤后出现愈合障碍，形成慢性难愈创面。聚多巴胺因其优异的生物相容性、强黏附性、抗菌活性和光热转换能力而备受研究人员关注。聚多巴胺纳米材料在糖尿病伤口治疗方面展现出显著的抗菌、抗炎症、清除活性氧以及促进血管生成等多重功效。本文综述了聚多巴胺纳米材料的合成策略及其在糖尿病伤口愈合中的应用研究进展。首先讨论了不同类型聚多巴胺纳米材料的构建策略，进而详细介绍了聚多巴胺纳米材料作为伤口敷料在糖尿病伤口愈合中的不同作用机制及应用进展。最后，探讨了聚多巴胺纳米材料在糖尿病伤口愈合中面临的挑战及未来发展方向。
-
-作者：田灵果、韩梦雨、田甜、李红、贾怡 | DOI：10.7536/PC20260114 | 发布日期：2026/06/07</description>
-<pubDate>Sun, 07 Jun 2026 00:00:00 +0800</pubDate>
-<dc:creator>田灵果</dc:creator>
-<category>10.7536/PC20260114</category>
-</item>
-<item>
 <title>多靶点对抗细菌耐药性：植物多酚基材料及联用策略</title>
 <link>https://hxjz.magtechjournal.com/CN/10.7536/PC20251203</link>
 <guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20251203</guid>
@@ -325,17 +336,6 @@
 <pubDate>Sat, 23 May 2026 00:00:00 +0800</pubDate>
 <dc:creator>于伟建</dc:creator>
 <category>10.7536/PC20260121</category>
-</item>
-<item>
-<title>大气中有机污染物在肺部吸收屏障的界面过程与跨膜转运机制</title>
-<link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260118</link>
-<guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260118</guid>
-<description>肺部吸收屏障是大气有机污染物进入体内的首要生物屏障，其通透性决定了污染物能否跨越呼吸道界面进入人体内循环，从而影响其体内分布及潜在毒性作用。因此，系统理解有机污染物在肺部界面的跨膜行为与影响因素，对建立准确的暴露-效应链条具有关键意义。本综述从呼吸系统的功能性防御结构出发，总结其跨越肺部吸收屏障的有效途径与限制条件，梳理相关实验与模拟方法，并讨论其在健康风险评估中的应用，为后续精细化污染物健康效应研究提供理论基础与方法支持。
-
-作者：钟来进、阮挺、江桂斌 | DOI：10.7536/PC20260118 | 发布日期：2026/05/23</description>
-<pubDate>Sat, 23 May 2026 00:00:00 +0800</pubDate>
-<dc:creator>钟来进</dc:creator>
-<category>10.7536/PC20260118</category>
 </item>
 </channel>
 </rss>

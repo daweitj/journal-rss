@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 07:57:54 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 10:54:37 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>A No-Code Machine-Learning Module for Materials Design: A Scalable Approach for Graduate and Undergraduate Chemistry and Materials Science Education</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01051</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01051</guid>
+<description>Abstract The integration of machine learning (ML) into materials science has opened new avenues for accelerated materials design, yet its incorporation into chemistry and materials science curricula at both the undergraduate and graduate levels remain limited, often hindered by the programming expertise required for conventional ML workflows. This paper presents a hands-on instructional module designed to introduce students to ML-driven materials analysis and design through a no-code workflow enabled by ASCENDS, a beginner-oriented data science platform. The module guides students through a complete ML pipeline, including data set construction, feature engineering, model training, validation, and rethink, without requiring prior programming experience. It was implemented in a graduate course with 75 postgraduate students. The module enabled student groups to complete a no-code ML workflow for predicting lattice parameters of oxides and exploring. Analysis of student-selected projects reveals that learners not only acquired technical competence in ML workflows but also developed the ability to critically evaluate model predictions against physical principles and to translate data-driven insights into actionable design decisions. The module’s no-code, replication-based design makes it scalable and adaptable for integration into undergraduate and graduate curricula in chemistry and materials science.
+
+作者：Wang Junjun、Pan Yawen、Wang Shulin、Xue Jun、Zhang Zhanhui、Xu Man、Peng Jian | DOI：10.1021/acs.jchemed.6c01051 | 类型：journal-article</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Junjun</dc:creator>
+<category>10.1021/acs.jchemed.6c01051</category>
+</item>
 <item>
 <title>Validity Evidence for Adapted Intrinsic Motivation Inventory Subscales in a Climate Change Chemistry Project for Preservice Teachers</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c00574</link>
@@ -195,17 +206,6 @@
 <category>10.1021/acs.jchemed.6c00278</category>
 </item>
 <item>
-<title>Having Students Develop Three-Dimensional Learning Assessment Tasks to Enhance Understanding and Career Readiness within an Upper-Level Elective Chemistry Course</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01334</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01334</guid>
-<description>Abstract Years of evidence reveal that students leave our undergraduate courses with an incoherent understanding of chemistry content and are often less prepared in 21st century skills than desired. One initiative aimed to address this concern, referred to as Three-Dimensional Learning (3DL), includes reflecting on what we want students to know (core ideas), how we want students to use that knowledge (science and engineering practices - SEPs), and lenses/tools to explain a range of phenomena across disciplines (crosscutting concepts). While growing evidence supports the need to further expand this initiative within all courses, it has been primarily implemented at the K-12 and introductory undergraduate levels with little movement to upper-level courses. In this paper, the 3DL Framework was leveraged in a senior upper-level elective course for chemistry and biochemistry majors to provide students an opportunity to holistically reflect on the understanding and skills obtained within their degree program. As a final project for the course, students were tasked to create 3DL-aligned assessment questions, which required students to continually explore their own knowledge on a deeper level to explain how and why phenomena occur. The results presented in this paper highlight how students were able to refine their chemistry knowledge and better understand how the different subdisciplines are connected through core ideas. Further, the results demonstrate students’ desire that chemist
-
-作者：Underwood Sonia M. | DOI：10.1021/acs.jchemed.6c01334 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Underwood Sonia M.</dc:creator>
-<category>10.1021/acs.jchemed.6c01334</category>
-</item>
-<item>
 <title>Development of a Portable 3D-Printed Fluorescence Imager for Student-Centered Learning in an Open-Lab Course</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01225</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01225</guid>
@@ -215,6 +215,17 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Qi Xiaoyue</dc:creator>
 <category>10.1021/acs.jchemed.6c01225</category>
+</item>
+<item>
+<title>Having Students Develop Three-Dimensional Learning Assessment Tasks to Enhance Understanding and Career Readiness within an Upper-Level Elective Chemistry Course</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01334</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01334</guid>
+<description>Abstract Years of evidence reveal that students leave our undergraduate courses with an incoherent understanding of chemistry content and are often less prepared in 21st century skills than desired. One initiative aimed to address this concern, referred to as Three-Dimensional Learning (3DL), includes reflecting on what we want students to know (core ideas), how we want students to use that knowledge (science and engineering practices - SEPs), and lenses/tools to explain a range of phenomena across disciplines (crosscutting concepts). While growing evidence supports the need to further expand this initiative within all courses, it has been primarily implemented at the K-12 and introductory undergraduate levels with little movement to upper-level courses. In this paper, the 3DL Framework was leveraged in a senior upper-level elective course for chemistry and biochemistry majors to provide students an opportunity to holistically reflect on the understanding and skills obtained within their degree program. As a final project for the course, students were tasked to create 3DL-aligned assessment questions, which required students to continually explore their own knowledge on a deeper level to explain how and why phenomena occur. The results presented in this paper highlight how students were able to refine their chemistry knowledge and better understand how the different subdisciplines are connected through core ideas. Further, the results demonstrate students’ desire that chemist
+
+作者：Underwood Sonia M. | DOI：10.1021/acs.jchemed.6c01334 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Underwood Sonia M.</dc:creator>
+<category>10.1021/acs.jchemed.6c01334</category>
 </item>
 <item>
 <title>An Integrated Laboratory Module Linking Enzyme Kinetics, Inhibition, and Ligand Binding Thermodynamics Using Glutathione S-Transferase</title>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Berlyn Althea</dc:creator>
 <category>10.1021/acs.jchemed.6c00965</category>
-</item>
-<item>
-<title>An Exploratory Study on How Student Resources Interact with Prior Knowledge and Experiences to Influence Reasoning</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01123</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01123</guid>
-<description>Abstract Students’ prior knowledge and learning experiences have been shown to impact how students reason in chemistry contexts. However, much of the previous work on students’ prior knowledge has focused on the misconceptions students have rather than exploring the utility of students’ ideas and thinking for learning chemistry. Using the resources perspective and semistructured interviews, this work explored student reasoning about Maxwell–Boltzmann frequency distributions in general chemistry II and identified five resources in which students connected to prior knowledge outside of chemistry including high temperature means high velocity, lighter and smaller means faster, faster velocity means more spread out and more space, changes in one “thing” causes changes in another, and energy as currency. These resources were connected to heavy and light objects, athletes, roller coasters, storing perfume, and other situations outside of chemistry and were employed to make sense of the frequency distributions. In this paper, we explore the context-dependent nature of these resources and how the connections students make with these resources and their prior knowledge appear to shape conclusions and inferences. We close out this paper with implications for instruction and research.
-
-作者：Bowen Ryan S.、Medina Jorge、Farheen Ayesha、Salmon Anna、Kesireddy Sanjana、Becker Nicole M. | DOI：10.1021/acs.jchemed.6c01123 | 类型：journal-article</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bowen Ryan S.</dc:creator>
-<category>10.1021/acs.jchemed.6c01123</category>
 </item>
 </channel>
 </rss>
