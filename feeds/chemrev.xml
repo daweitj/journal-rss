@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:54:34 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 18:17:48 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>AI-Driven Advances in Experimental and Computational Electrochemistry</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00496</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00496</guid>
+<description>Abstract The integration of artificial intelligence (AI) and machine learning (ML) into electrochemical research is rapidly reshaping how electrochemical systems are studied and understood. Electrochemical methods generate complex, multidimensional datasets that contain rich mechanistic information but are often difficult to analyze in a systematic and quantitative manner. Nevertheless, AI/ML approaches are increasingly being applied to accelerate discovery, extract mechanistic insights, and enable automated experimentation. Despite this progress, their application remains fragmented across subfields and lacks a unified conceptual framework. This review provides a unified and critical perspective on AI/ML in electrochemistry, structured around different levels of scientific inference, ranging from signal processing and feature extraction to mechanistic interpretation, hybrid physics–ML modeling, and autonomous experimentation. Within this framework, we examine applications across mechanistic electrochemistry, single-entity electrochemistry, computational electrochemistry, and automated and high-throughput experimentation. This perspective allows us to identify common challenges and highlight key opportunities for advancing the field.
+
+作者：Berg Erik、Lu Si-Min、Kanoufi Frédéric、Naha Arunava、Roldan Alberto、Shkirskiy Viacheslav、Vanoppen Viktor、Sekretareva Alina | DOI：10.1021/acs.chemrev.6c00496 | 类型：journal-article</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Berg Erik</dc:creator>
+<category>10.1021/acs.chemrev.6c00496</category>
+</item>
 <item>
 <title>Thermodynamics of Polymer Mixtures: From Classical Theories to Data-Driven Modeling</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00430</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 28 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Xia Younan</dc:creator>
 <category>10.1021/acs.chemrev.6c00929</category>
-</item>
-<item>
-<title>Ultrafast Nonlinear Vibrational Spectroscopy of Aqueous Solutions at Surfaces and in Heterogeneous Environments</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00516</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00516</guid>
-<description>Abstract Water and aqueous electrolytes at surfaces, interfaces, and in confinement behave differently from the bulk, yet linear spectroscopy rarely combines the chemical specificity, surface selectivity, and temporal resolution needed to resolve electric double-layer formation, specific-ion adsorption, and hydration at interfaces and under nanoconfinement. This review assesses how ultrafast nonlinear vibrational spectroscopy, comprising two-dimensional infrared spectroscopy, vibrational sum-frequency generation (SFG), and time-resolved SFG, probes the hydrogen-bond network and the dynamics of interfacial water and electrolytes on femtosecond-to-picosecond timescales. We first establish vibrational benchmarks for bulk water and simple electrolytes, then treat soft aqueous boundaries, including air–water, hydrophobic and hydrophilic, lipid, surfactant, and nucleic acid interfaces. We next examine solid–liquid and electrochemical systems, spanning metal oxides, minerals, and field-induced effects, before turning to water and proton dynamics in nanoconfined geometries and complex architectures. Throughout, experimental results are set against theoretical and computational frameworks, from polarizable force fields to machine-learning potentials. Our aim is to identify which molecular-level features of interfacial water are now firmly established, where the prevailing mean-field description of the electric double layer breaks down, and which experiments would resolve the outstandi
-
-作者：Hazrah Arsh S.、Hunger Johannes、Litman Yair、Fingerhut Benjamin P.、Cho Minhaeng、Bonn Mischa | DOI：10.1021/acs.chemrev.6c00516 | 类型：journal-article</description>
-<pubDate>Tue, 27 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Hazrah Arsh S.</dc:creator>
-<category>10.1021/acs.chemrev.6c00516</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,63 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:59:59 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 18:24:04 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02111-x</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02111-x</guid>
+<description>The microstructure of Ti-6Al-4V has a decisive impact on its mechanical performance; however, controlling phase composition during Laser Powder Bed Fusion
+
+作者：van der Linde, Carina、Sideris, Iason、Deillon, Léa、Afrasiabi, Mohamadreza、Bambach, Markus | DOI：10.1007/s40964-026-02111-x | 发布日期：2026/12/04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>van der Linde, Carina</dc:creator>
+<category>10.1007/s40964-026-02111-x</category>
+</item>
+<item>
+<title>OpenLattice: a research-oriented platform for accelerating design-to-manufacturing workflow of diverse lattice architectures for additive manufacturing</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02098-5</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02098-5</guid>
+<description>Designing functionally graded lattices requires a workflow that connects geometry generation, effective material properties and structural optimization. Th
+
+作者：Gayir, Cemal Efe、Ozdilek, Emin Emre、Ozdemir, Mirhan、Simsek, Ugur、Sendur, Polat、Kiziltas, Gullu | DOI：10.1007/s40964-026-02098-5 | 发布日期：2026/12/04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gayir, Cemal Efe</dc:creator>
+<category>10.1007/s40964-026-02098-5</category>
+</item>
+<item>
+<title>Integrated thermo-rheological modeling and infrared validation of recycled PLA single-bead deposition in fused filament fabrication</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02041-8</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02041-8</guid>
+<description>The transient deposition of a thermoplastic melt in fused filament fabrication is governed by steep, spatially non-uniform cooling rates that simultaneousl
+
+作者：Di Nardo, Mario Emanuele、Dias-de-Oliveira, João、Russo, Pietro、Carlone, Pierpaolo | DOI：10.1007/s40964-026-02041-8 | 发布日期：2026/12/04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Di Nardo, Mario Emanuele</dc:creator>
+<category>10.1007/s40964-026-02041-8</category>
+</item>
+<item>
+<title>Contraction during martensite formation: variant selection in martensitic transformation of crystallographically textured maraging steel parts produced by LPBF</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02124-6</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02124-6</guid>
+<description>Maraging steels are regaining interest in laser powder bed fusion (LPBF) additive manufacturing due to their excellent strength-to-toughness ratio, dimensi
+
+作者：Conde, Fábio Faria、Alvarez, Miguel Vicente、Andrade, Dany Michell、de Souza, Samuel da Silva、Vila, Pere Barriobero、Burgos, Ariel、Luzin, Vladimir、Oliveira, João Pedro等 | DOI：10.1007/s40964-026-02124-6 | 发布日期：2026/12/04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Conde, Fábio Faria</dc:creator>
+<category>10.1007/s40964-026-02124-6</category>
+</item>
+<item>
+<title>A systematic review of 3D-printed flexible piezoelectric nanogenerators: materials, processes, applications, and future outlook</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02115-7</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02115-7</guid>
+<description>Flexible piezoelectric nanogenerators (PENGs) find extensive applications in wearable electronics, soft robotics, biomedical sensing, and self-powered Inte
+
+作者：Thadikkal Abdul Muthalif, Nafeesa、Al Rashid, Ans、Koç, Muammer | DOI：10.1007/s40964-026-02115-7 | 发布日期：2026/12/04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Thadikkal Abdul Muthalif, Nafeesa</dc:creator>
+<category>10.1007/s40964-026-02115-7</category>
+</item>
 <item>
 <title>Closed-form prediction of interlayer temperature in diffusion-mixed wire-arc additive manufacturing: a regime-based analytical framework assessed against finite-element simulation and experiment</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02106-8</link>
@@ -281,61 +336,6 @@
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Gajera, Kelvin M.</dc:creator>
 <category>10.1007/s40964-026-02103-x</category>
-</item>
-<item>
-<title>Process-structure-property optimization of FDM-printed PLA/ABS hybrid composites using a DOE-assisted reward-based approach</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02095-8</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02095-8</guid>
-<description>Fused deposition modeling (FDM) of polymer blends provides a flexible route for developing lightweight components with tailored mechanical performance; how
-
-作者：Amuthakkannan, P.、Arunprasath, K. | DOI：10.1007/s40964-026-02095-8 | 发布日期：2026/11/26</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Amuthakkannan, P.</dc:creator>
-<category>10.1007/s40964-026-02095-8</category>
-</item>
-<item>
-<title>Slump flow screening of rheology for 3D printable concrete with superfine zeolite</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02083-y</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02083-y</guid>
-<description>3D printable cementitious composites require a delicate balance between pumpability, extrudability, and buildability, which is governed by early age rheolo
-
-作者：Chen, J. J.、Ng, P. L.、Jiang, Y.、Wang, J.、Chu, S. H. | DOI：10.1007/s40964-026-02083-y | 发布日期：2026/11/21</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chen, J. J.</dc:creator>
-<category>10.1007/s40964-026-02083-y</category>
-</item>
-<item>
-<title>Accessible microstructure–wear correlation methodology for Ti–6Al–4V produced by powder bed fusion techniques</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02090-z</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02090-z</guid>
-<description>Ti alloys are widely used in many technological fields due to their excellent properties. In the last two decades, the interest for producing Ti components
-
-作者：Picco, Niki、Sordetti, Francesco、Magnan, Michele、Marin, Elia、Coderani, Giovanni、Lanzutti, Alex | DOI：10.1007/s40964-026-02090-z | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Picco, Niki</dc:creator>
-<category>10.1007/s40964-026-02090-z</category>
-</item>
-<item>
-<title>Data-driven optimization of laser transmission welding for additively manufactured polyamide (PA6/66) and carbon fiber reinforced polyamide (PA6-10CF)</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02105-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02105-9</guid>
-<description>This study investigates the laser transmission welding of Material Extrusion (MEX) additively manufactured polyamide (PA6/66) and carbon fiber-reinforced p
-
-作者：Genna, Silvio、Morello, Davide、Salvi, Daniel、Almonti, Daniele | DOI：10.1007/s40964-026-02105-9 | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Genna, Silvio</dc:creator>
-<category>10.1007/s40964-026-02105-9</category>
-</item>
-<item>
-<title>Curved-strut engineering of polymer-based additively manufactured auxetic lattices for crashworthiness and tunable energy absorption performance</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02096-7</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02096-7</guid>
-<description>Auxetic lattices have attracted considerable interest because of their negative Poisson’s ratio (NPR) and distinctive deformation characteristics. In
-
-作者：Mohammady Aghdam, Kiumars、Azdast, Taher、Hasanzadeh, Rezgar | DOI：10.1007/s40964-026-02096-7 | 发布日期：2026/11/20</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Mohammady Aghdam, Kiumars</dc:creator>
-<category>10.1007/s40964-026-02096-7</category>
 </item>
 </channel>
 </rss>
