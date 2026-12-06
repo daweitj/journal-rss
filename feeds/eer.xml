@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Electrochemical Energy Reviews 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 18:23:29 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:04:19 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Selective Electrochemical Recovery of Critical Metals from Spent Lithium-Ion Batteries: Progress and Prospects</title>
+<link>https://link.springer.com/article/10.1007/s41918-026-00305-z</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-026-00305-z</guid>
+<description>The rapid increase in the use of lithium-ion batteries (LIBs), driven by the expansion of electric vehicles and portable electronics, has raised significan
+
+作者：Phan, Nguyen Phuong Thao、Arandiyan, Hamidreza、Liu, Zhaolin、Mumford, Kathryn、Wang, Yuan | DOI：10.1007/s41918-026-00305-z | 发布日期：2026/12/05</description>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Phan, Nguyen Phuong Thao</dc:creator>
+<category>10.1007/s41918-026-00305-z</category>
+</item>
 <item>
 <title>Correction: Rational Design and Multi-Scale Engineering of Iridium-Based Catalysts for Acidic Oxygen Evolution: From Atomic-Level Insights to Industrialization</title>
 <link>https://link.springer.com/article/10.1007/s41918-026-00303-1</link>
@@ -325,17 +336,6 @@
 <pubDate>Thu, 25 Dec 2025 00:00:00 +0800</pubDate>
 <dc:creator>Xu, Changfan</dc:creator>
 <category>10.1007/s41918-025-00264-x</category>
-</item>
-<item>
-<title>Advancements and Challenges in Aqueous Zinc-Iodine Batteries: Strategies for Enhanced Performance and Stability</title>
-<link>https://link.springer.com/article/10.1007/s41918-025-00274-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-025-00274-9</guid>
-<description>Aqueous zinc-iodine batteries (AZIBs) offer intrinsic safety, low cost, and high theoretical capacity, yet their practical performance is hindered by three
-
-作者：Wang, Ling、Ji, Peng、Li, Na、Li, Jing、Liu, Yi-Lin、Guan, Jinpeng、Wang, Zhaoyu、Fu, Haiyang等 | DOI：10.1007/s41918-025-00274-9 | 发布日期：2025/12/24</description>
-<pubDate>Wed, 24 Dec 2025 00:00:00 +0800</pubDate>
-<dc:creator>Wang, Ling</dc:creator>
-<category>10.1007/s41918-025-00274-9</category>
 </item>
 </channel>
 </rss>

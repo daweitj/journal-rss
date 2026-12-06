@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 18:24:04 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:04:42 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Correction: Additive manufacturing of sustainable and high-performance fiber-reinforced polymer composites: multiscale design and processing–structure–property relationships</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02122-8</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02122-8</guid>
+<description>
+
+作者：Arunprasath, K.、Narayanaperumal, Sunesh、Velmurugan, G.、Sundarakannan, R.、Vigneshwaran, S. | DOI：10.1007/s40964-026-02122-8 | 发布日期：2026/12/05</description>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Arunprasath, K.</dc:creator>
+<category>10.1007/s40964-026-02122-8</category>
+</item>
 <item>
 <title>Microstructure engineering of Ti-6Al-4V in laser powder bed fusion via 1D thermal modeling and supporting experiments</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02111-x</link>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Riabokon, Evgenii P.</dc:creator>
 <category>10.1007/s40964-026-02081-0</category>
-</item>
-<item>
-<title>Fused granulate fabrication of styrene-ethylene-propylene-styrene block copolymer: Effects of process parameters on printability and mechanical properties</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02103-x</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02103-x</guid>
-<description>Additive manufacturing of thermoplastic elastomers using conventional fused filament fabrication and direct ink writing is particularly challenging due to
-
-作者：Gajera, Kelvin M.、Kumar, Arun、Dubey, Kartikeya、Banerjee, Shib Shankar | DOI：10.1007/s40964-026-02103-x | 发布日期：2026/11/27</description>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Gajera, Kelvin M.</dc:creator>
-<category>10.1007/s40964-026-02103-x</category>
 </item>
 </channel>
 </rss>
