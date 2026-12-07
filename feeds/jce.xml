@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 17:59:26 +0800</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 19:06:09 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Customizing White-Light Emission from Lanthanide Coordination Polymers: An Interdisciplinary Laboratory Module on Student Fabrication of White LEDs</title>
+<link>https://doi.org/10.1021/acs.jchemed.5c01750</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01750</guid>
+<description>Abstract Interdisciplinary experimental research is essential for both scientific progress and undergraduate chemical education. This study develops an interdisciplinary laboratory module for Applied Chemistry undergraduates. First, students synthesize and systematically characterize a series of functional ligands that integrate fluorescent 1,8-naphthalimide and terpyridine chelating moieties, linked by alkyl chains. Then, students synthesize the corresponding europium coordination polymers (CPs) and investigate their colorimetric properties and full-spectrum luminescence tuning to deepen their understanding of structure-luminescence relationships. Building on these investigations, students prepare Eu/Zn heteronuclear CPs to achieve nearly white-light emission (WLE). This activity reinforces their understanding of ligand-sensitized lanthanide luminescence and introduces key parameters for evaluating emission quality, including International Commission on Illumination (CIE) chromaticity coordinates, correlated color temperature, and color rendering index. Finally, students fabricate white light-emitting diodes (LEDs) using the resulting CPs as luminescent coatings and evaluate the device performance. Integrating multidisciplinary foundational concepts with practical training, this laboratory module covers materials engineering, instrumental characterization, and optoelectronic device applications. It effectively deepens students’ understanding of core photophysical principles,
+
+作者：Wang Jun、Chen Hujun、Lu Anshu、Xu Liang、Li Mei、Chen Zhiming | DOI：10.1021/acs.jchemed.5c01750 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Jun</dc:creator>
+<category>10.1021/acs.jchemed.5c01750</category>
+</item>
 <item>
 <title>A No-Code Machine-Learning Module for Materials Design: A Scalable Approach for Graduate and Undergraduate Chemistry and Materials Science Education</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01051</link>
@@ -325,17 +336,6 @@
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Villa-González Arantza</dc:creator>
 <category>10.1021/acs.jchemed.6c00360</category>
-</item>
-<item>
-<title>Measuring Course-Level Belonging and Perceived Social Doubt of Science Fit in General Chemistry: Instrument Development and Invariance Testing</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00965</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00965</guid>
-<description>Abstract Sense of belonging and science identity are recognized as key predictors of success in STEM fields. However, there are limited tools available for simultaneously assessing these aspects, particularly concerning the social recognition of science fit and its relationship to belonging. Additionally, many existing instruments lack invariance testing, which is crucial for examining differences across demographic groups. To address these gaps, we present findings from both exploratory and confirmatory factor analyses, as well as invariance testing, of an initial 33-question Likert-scale survey administered in General Chemistry at a midsized, research-intensive private institution in the Midwest region of the United States. The results from the exploratory factor analysis revealed a three-factor structure: measuring course-level sense of belonging (CSB), course-level belonging threat (CBT), and perceived social doubt of science fit (PSDSF). The confirmatory factor analysis indicated a good fit for the proposed model (CFI = 0.968, TLI = 0.960, RMSEA = 0.055, SRMR = 0.043), supporting the structural validity of the data. Furthermore, invariance testing confirmed the construct validity of the data across various demographic groups, including course year, binary gender, first-generation status, and program of study. Internal reliability tests performed on the individual constructs in the CFA revealed McDonald’s omega values of ≥0.800, indicating good reliability. Structural equ
-
-作者：Berlyn Althea、Reid Scott A.、Kerr Tracy、Mutambuki Jacinta M. | DOI：10.1021/acs.jchemed.6c00965 | 类型：journal-article</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Berlyn Althea</dc:creator>
-<category>10.1021/acs.jchemed.6c00965</category>
 </item>
 </channel>
 </rss>
