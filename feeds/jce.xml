@@ -5,7 +5,7 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 08 Dec 2026 20:54:20 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:23:48 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Teaching Solvent Selection in Conservation Chemistry with Teas Solubility Parameters: A Visual Framework for Risk-Aware Chemical Reasoning</title>
@@ -17,6 +17,17 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Stergiopoulos Chrysanthos</dc:creator>
 <category>10.1021/acs.jchemed.6c00928</category>
+</item>
+<item>
+<title>Formalizing the Proposal Process for Perspectives and Tutorials in the Journal</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01952</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01952</guid>
+<description>Abstract The two most recent manuscript types embraced by the Journal of Chemical Education, Perspective and Tutorial, have included a proposal component since their inception. Building from the initial experience of how the email-based proposal system has worked, a new process with anticipated improvements in workflows is being established. This new method for considering proposal is set to move forward early in 2027 and is described here.
+
+作者：Holme Thomas | DOI：10.1021/acs.jchemed.6c01952 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Holme Thomas</dc:creator>
+<category>10.1021/acs.jchemed.6c01952</category>
 </item>
 <item>
 <title>Customizing White-Light Emission from Lanthanide Coordination Polymers: An Interdisciplinary Laboratory Module on Student Fabrication of White LEDs</title>
@@ -113,31 +124,9 @@
 <description>Abstract Faculty at predominantly undergraduate institutions (PUIs) play a significant role in educating future chemists and producing graduates who pursue advanced degrees in chemical sciences. Chemistry faculty at PUIs typically maintain active undergraduate research programs while teaching substantial course loads and operating with a limited number of personnel. These programs are essential, because many graduate programs will not admit students without research experience. To better understand the interplay between undergraduate research opportunities and faculty teaching workloads that enable undergraduate research, we surveyed chemistry departments at 49 institutions selected on the basis of their institutional research activity and student achievement. Faculty workloads and undergraduate research expectations were analyzed and compared. Faculty workloads averaged 5.5 course equivalents per year despite an average contractual teaching assignment of 4.9 courses, reflecting the substantial laboratory and teaching responsibilities of PUI chemistry faculty. Undergraduate research was a defining feature of these programs: 37% of institutions required research for graduation, 86% of chemistry majors participated in faculty-mentored research, and approximately 63% completed at least one summer research experience on campus. The results demonstrate how institutions balance extensive undergraduate research opportunities within resource-constrained environments.
 
 作者：Shields George C.、Banisaukas John、Daub Mary Elisabeth、Wright Laura L. | DOI：10.1021/acs.jchemed.6c01348 | 类型：journal-article</description>
-<pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Shields George C.</dc:creator>
 <category>10.1021/acs.jchemed.6c01348</category>
-</item>
-<item>
-<title>Teaching Intermolecular Forces through a Watercolor Painting Activity</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01049</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01049</guid>
-<description>Abstract This Activity discusses the development and implementation of an art-based activity to teach intermolecular forces (IMFs). A watercolor laboratory activity was developed in which students identified the IMFs within various art materials and the IMFs present between different molecules and ions. The students observed how these materials interact while painting with watercolors. This activity was conducted in a nonmajor, art-focused chemistry course and in a general-chemistry course. Pretest, post-tests, and laboratory reports show that the activity helped students identify IMFs, the students enjoyed the activity, and the students felt the activity helped them better understand IMFs in both the nonmajor, art-focused chemistry course and the general chemistry course.
-
-作者：Pierce Sarah S.、Labby Kristin J.、Hunter Vichuda K. | DOI：10.1021/acs.jchemed.6c01049 | 类型：journal-article</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Pierce Sarah S.</dc:creator>
-<category>10.1021/acs.jchemed.6c01049</category>
-</item>
-<item>
-<title>Instructional Interventions for Acid–Base Concepts in Chemistry Education: A Meta-Analysis of Achievement Outcomes</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00640</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00640</guid>
-<description>Abstract This meta-analysis examined the effects of instructional interventions on students’ academic achievement in acid–base chemistry. Searches were conducted in Web of Science Core Collection, Scopus, ULAKBİM TR Index, the Turkish National Thesis Center, EBSCOhost, and ProQuest Dissertations &amp; Theses Global using terms related to acid–base concepts, achievement, and learning outcomes. Google Scholar was also used as a supplementary source. The final sample comprised 69 studies: 38 articles, 23 master’s theses, seven doctoral dissertations, and one conference paper. Across these studies, intervention groups achieved higher scores than control or comparison groups, with a very large overall effect (Hedges’ g = 1.160, 95% CI [0.982, 1.339]). However, substantial heterogeneity and a prediction interval that included zero indicated considerable variation in effect sizes across studies. Neither instructional intervention type nor educational level showed significant differences in effect size, and intervention duration was not a significant predictor. Thus, the results do not support the consistent superiority of any broad instructional approach. Future research should therefore look beyond broad intervention labels and examine more closely how instructional approaches are implemented and aligned with learning objectives. In acid–base teaching, students should also be supported in relating observable phenomena to particle-level explanations and chemical representations. Becaus
-
-作者：Dede Hülya | DOI：10.1021/acs.jchemed.6c00640 | 类型：journal-article</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Dede Hülya</dc:creator>
-<category>10.1021/acs.jchemed.6c00640</category>
 </item>
 <item>
 <title>Construction and Application of Biohybrids in Environmental Chemistry Study</title>
@@ -151,15 +140,15 @@
 <category>10.1021/acs.jchemed.5c01771</category>
 </item>
 <item>
-<title>Integrating Theory and Practice: An Instrument-DIY Approach to Biochemistry Education</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01701</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01701</guid>
-<description>Abstract As an interdisciplinary course, biochemistry objectives should encompass competency-based goals such as the ability to innovate experimental techniques for solving practical problems. Understanding the operation principles of important biochemical techniques as well as instruments is crucial to promote students’ interest, critical thinking, and innovation. Therefore, we developed an ″Instrument-DIY″ module that integrates theory and practice within our integrative biochemistry course. In this approach, the lecture classes cover the fundamental principles including background introduction, structure, and wiring design, through DIY installation of a chemiluminescence imager as a case study. The laboratory classes then focus on instrument building and testing, allowing students to apply theoretical concepts in a hands-on manner. Through a comparison of classes with (N = 64) and without (N = 67) the ″Instrument-DIY″ module, the hands-on DIY experience has been shown to enhance student engagement and motivation, thereby leading to improved academic performance and demonstrating how theoretical knowledge can be effectively translated into practical applications. Furthermore, the self-built imager also serves as a valuable resource to assist National College Student Innovation and Entrepreneurship Training Program (NCSIE) projects and academic competitions.
+<title>Teaching Intermolecular Forces through a Watercolor Painting Activity</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01049</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01049</guid>
+<description>Abstract This Activity discusses the development and implementation of an art-based activity to teach intermolecular forces (IMFs). A watercolor laboratory activity was developed in which students identified the IMFs within various art materials and the IMFs present between different molecules and ions. The students observed how these materials interact while painting with watercolors. This activity was conducted in a nonmajor, art-focused chemistry course and in a general-chemistry course. Pretest, post-tests, and laboratory reports show that the activity helped students identify IMFs, the students enjoyed the activity, and the students felt the activity helped them better understand IMFs in both the nonmajor, art-focused chemistry course and the general chemistry course.
 
-作者：Ding Bo、Wang Ju、Meng Tian、Lu Chaoyu、Fang Bohao、Zhang Jiazhen、Yan Aiqi、Yang Qiuying | DOI：10.1021/acs.jchemed.5c01701 | 类型：journal-article</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ding Bo</dc:creator>
-<category>10.1021/acs.jchemed.5c01701</category>
+作者：Pierce Sarah S.、Labby Kristin J.、Hunter Vichuda K. | DOI：10.1021/acs.jchemed.6c01049 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Pierce Sarah S.</dc:creator>
+<category>10.1021/acs.jchemed.6c01049</category>
 </item>
 <item>
 <title>StereoMatch: A Card Game Designed for Teaching and Learning Stereochemical Relationships of Organic Compounds</title>
@@ -173,6 +162,17 @@
 <category>10.1021/acs.jchemed.6c00245</category>
 </item>
 <item>
+<title>Instructional Interventions for Acid–Base Concepts in Chemistry Education: A Meta-Analysis of Achievement Outcomes</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00640</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00640</guid>
+<description>Abstract This meta-analysis examined the effects of instructional interventions on students’ academic achievement in acid–base chemistry. Searches were conducted in Web of Science Core Collection, Scopus, ULAKBİM TR Index, the Turkish National Thesis Center, EBSCOhost, and ProQuest Dissertations &amp; Theses Global using terms related to acid–base concepts, achievement, and learning outcomes. Google Scholar was also used as a supplementary source. The final sample comprised 69 studies: 38 articles, 23 master’s theses, seven doctoral dissertations, and one conference paper. Across these studies, intervention groups achieved higher scores than control or comparison groups, with a very large overall effect (Hedges’ g = 1.160, 95% CI [0.982, 1.339]). However, substantial heterogeneity and a prediction interval that included zero indicated considerable variation in effect sizes across studies. Neither instructional intervention type nor educational level showed significant differences in effect size, and intervention duration was not a significant predictor. Thus, the results do not support the consistent superiority of any broad instructional approach. Future research should therefore look beyond broad intervention labels and examine more closely how instructional approaches are implemented and aligned with learning objectives. In acid–base teaching, students should also be supported in relating observable phenomena to particle-level explanations and chemical representations. Becaus
+
+作者：Dede Hülya | DOI：10.1021/acs.jchemed.6c00640 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Dede Hülya</dc:creator>
+<category>10.1021/acs.jchemed.6c00640</category>
+</item>
+<item>
 <title>From Life Scenarios to Chemistry Classroom: Construction of Situational Teaching Cases for Core Chemical Concepts in Senior High School with Hainan Regional Characteristics</title>
 <link>https://doi.org/10.1021/acs.jchemed.5c01814</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01814</guid>
@@ -184,17 +184,6 @@
 <category>10.1021/acs.jchemed.5c01814</category>
 </item>
 <item>
-<title>A Course-Based Undergraduate Research Experience in Nonaqueous Redox Flow Battery Chemistry</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01387</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01387</guid>
-<description>Abstract Teaching electrochemistry well requires conceptual understanding, practical experience with measurement and analysis, and opportunities to apply both to a real electrochemical problem. We developed a course-based undergraduate research experience (CURE) in which students investigated metal acetylacetonate complexes as candidates for nonaqueous redox flow batteries (NARFBs). Students began with a shared investigation of Fe(acac)3 before working in teams to select, prepare, characterize, and electrochemically evaluate candidate complexes. Teams used primary literature, experimental results, and practical constraints to defend a final NARFB design recommendation. Structured discussions provided opportunities to troubleshoot results and revise experimental plans as the work progressed. The project was implemented across two course offerings with 29 students. Assessment results supported learning across all eight outcomes, with the strongest evidence for research planning, integration of experimental evidence, and scientific communication. Student reflections emphasized the value of open-ended work, iteration, and ownership.
-
-作者：Duran Karla、Patel Dhvani、Fahrenkrug Eli | DOI：10.1021/acs.jchemed.6c01387 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Duran Karla</dc:creator>
-<category>10.1021/acs.jchemed.6c01387</category>
-</item>
-<item>
 <title>The Sound of Light: Use of Sonification for the Creation of Audiovisual Introductions to Light-Based Analytical Chemistry Methods in an Undergraduate Laboratory</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c00864</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00864</guid>
@@ -204,6 +193,17 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Pertl David</dc:creator>
 <category>10.1021/acs.jchemed.6c00864</category>
+</item>
+<item>
+<title>Integrating Theory and Practice: An Instrument-DIY Approach to Biochemistry Education</title>
+<link>https://doi.org/10.1021/acs.jchemed.5c01701</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01701</guid>
+<description>Abstract As an interdisciplinary course, biochemistry objectives should encompass competency-based goals such as the ability to innovate experimental techniques for solving practical problems. Understanding the operation principles of important biochemical techniques as well as instruments is crucial to promote students’ interest, critical thinking, and innovation. Therefore, we developed an ″Instrument-DIY″ module that integrates theory and practice within our integrative biochemistry course. In this approach, the lecture classes cover the fundamental principles including background introduction, structure, and wiring design, through DIY installation of a chemiluminescence imager as a case study. The laboratory classes then focus on instrument building and testing, allowing students to apply theoretical concepts in a hands-on manner. Through a comparison of classes with (N = 64) and without (N = 67) the ″Instrument-DIY″ module, the hands-on DIY experience has been shown to enhance student engagement and motivation, thereby leading to improved academic performance and demonstrating how theoretical knowledge can be effectively translated into practical applications. Furthermore, the self-built imager also serves as a valuable resource to assist National College Student Innovation and Entrepreneurship Training Program (NCSIE) projects and academic competitions.
+
+作者：Ding Bo、Wang Ju、Meng Tian、Lu Chaoyu、Fang Bohao、Zhang Jiazhen、Yan Aiqi、Yang Qiuying | DOI：10.1021/acs.jchemed.5c01701 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ding Bo</dc:creator>
+<category>10.1021/acs.jchemed.5c01701</category>
 </item>
 <item>
 <title>Integrating Innovative Assessment in Polymer Course: A Polymer Timeline Challenge of Polymer History</title>
@@ -228,15 +228,15 @@
 <category>10.1021/acs.jchemed.6c00278</category>
 </item>
 <item>
-<title>Having Students Develop Three-Dimensional Learning Assessment Tasks to Enhance Understanding and Career Readiness within an Upper-Level Elective Chemistry Course</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01334</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01334</guid>
-<description>Abstract Years of evidence reveal that students leave our undergraduate courses with an incoherent understanding of chemistry content and are often less prepared in 21st century skills than desired. One initiative aimed to address this concern, referred to as Three-Dimensional Learning (3DL), includes reflecting on what we want students to know (core ideas), how we want students to use that knowledge (science and engineering practices - SEPs), and lenses/tools to explain a range of phenomena across disciplines (crosscutting concepts). While growing evidence supports the need to further expand this initiative within all courses, it has been primarily implemented at the K-12 and introductory undergraduate levels with little movement to upper-level courses. In this paper, the 3DL Framework was leveraged in a senior upper-level elective course for chemistry and biochemistry majors to provide students an opportunity to holistically reflect on the understanding and skills obtained within their degree program. As a final project for the course, students were tasked to create 3DL-aligned assessment questions, which required students to continually explore their own knowledge on a deeper level to explain how and why phenomena occur. The results presented in this paper highlight how students were able to refine their chemistry knowledge and better understand how the different subdisciplines are connected through core ideas. Further, the results demonstrate students’ desire that chemist
+<title>A Course-Based Undergraduate Research Experience in Nonaqueous Redox Flow Battery Chemistry</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01387</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01387</guid>
+<description>Abstract Teaching electrochemistry well requires conceptual understanding, practical experience with measurement and analysis, and opportunities to apply both to a real electrochemical problem. We developed a course-based undergraduate research experience (CURE) in which students investigated metal acetylacetonate complexes as candidates for nonaqueous redox flow batteries (NARFBs). Students began with a shared investigation of Fe(acac)3 before working in teams to select, prepare, characterize, and electrochemically evaluate candidate complexes. Teams used primary literature, experimental results, and practical constraints to defend a final NARFB design recommendation. Structured discussions provided opportunities to troubleshoot results and revise experimental plans as the work progressed. The project was implemented across two course offerings with 29 students. Assessment results supported learning across all eight outcomes, with the strongest evidence for research planning, integration of experimental evidence, and scientific communication. Student reflections emphasized the value of open-ended work, iteration, and ownership.
 
-作者：Underwood Sonia M. | DOI：10.1021/acs.jchemed.6c01334 | 类型：journal-article</description>
+作者：Duran Karla、Patel Dhvani、Fahrenkrug Eli | DOI：10.1021/acs.jchemed.6c01387 | 类型：journal-article</description>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Underwood Sonia M.</dc:creator>
-<category>10.1021/acs.jchemed.6c01334</category>
+<dc:creator>Duran Karla</dc:creator>
+<category>10.1021/acs.jchemed.6c01387</category>
 </item>
 <item>
 <title>Development of a Portable 3D-Printed Fluorescence Imager for Student-Centered Learning in an Open-Lab Course</title>
@@ -248,6 +248,17 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Qi Xiaoyue</dc:creator>
 <category>10.1021/acs.jchemed.6c01225</category>
+</item>
+<item>
+<title>Having Students Develop Three-Dimensional Learning Assessment Tasks to Enhance Understanding and Career Readiness within an Upper-Level Elective Chemistry Course</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01334</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01334</guid>
+<description>Abstract Years of evidence reveal that students leave our undergraduate courses with an incoherent understanding of chemistry content and are often less prepared in 21st century skills than desired. One initiative aimed to address this concern, referred to as Three-Dimensional Learning (3DL), includes reflecting on what we want students to know (core ideas), how we want students to use that knowledge (science and engineering practices - SEPs), and lenses/tools to explain a range of phenomena across disciplines (crosscutting concepts). While growing evidence supports the need to further expand this initiative within all courses, it has been primarily implemented at the K-12 and introductory undergraduate levels with little movement to upper-level courses. In this paper, the 3DL Framework was leveraged in a senior upper-level elective course for chemistry and biochemistry majors to provide students an opportunity to holistically reflect on the understanding and skills obtained within their degree program. As a final project for the course, students were tasked to create 3DL-aligned assessment questions, which required students to continually explore their own knowledge on a deeper level to explain how and why phenomena occur. The results presented in this paper highlight how students were able to refine their chemistry knowledge and better understand how the different subdisciplines are connected through core ideas. Further, the results demonstrate students’ desire that chemist
+
+作者：Underwood Sonia M. | DOI：10.1021/acs.jchemed.6c01334 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Underwood Sonia M.</dc:creator>
+<category>10.1021/acs.jchemed.6c01334</category>
 </item>
 <item>
 <title>An Integrated Laboratory Module Linking Enzyme Kinetics, Inhibition, and Ligand Binding Thermodynamics Using Glutathione S-Transferase</title>
@@ -325,17 +336,6 @@
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Guo Mingyu</dc:creator>
 <category>10.1021/acs.jchemed.6c00486</category>
-</item>
-<item>
-<title>Electrochemical Detection of Ethanol in Liquid Samples and Simulated Breath: Investigating Calibration, Selectivity, and Preconcentration</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01392</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01392</guid>
-<description>Abstract Advances in miniaturized and point-of-care electrochemical sensors have expanded their applications in healthcare, environmental monitoring, and public safety. Consequently, it is important to study the principles of these technologies in an undergraduate setting. This experiment uses screen-printed electrodes for electrochemical detection of ethanol and introduces students to electrocatalysis, calibration curves, chemical interference, selectivity, and preconcentration. Students use cyclic voltammetry and chronoamperometry to make calibration curves and determine ethanol concentrations in ethanol standards and diluted beer and wine samples. Glucose interference is investigated, and a simulated breath experiment demonstrates how selecting breath as the analytical sample and condensing it can eliminate interference while simultaneously preconcentrating ethanol. The activity provides an opportunity to discuss blood alcohol concentration, breath alcohol concentration, and modern alcohol-sensing technologies. This experiment is suitable for upper-level undergraduate courses in analytical chemistry, physical chemistry, and electrochemistry.
-
-作者：Nelson Benjamin、Pandey Keya、Powell Oliver、Soureshjani Setareh、Khalafi Lida、Hosseini Mahsa、Rafiee Mohammad | DOI：10.1021/acs.jchemed.6c01392 | 类型：journal-article</description>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Nelson Benjamin</dc:creator>
-<category>10.1021/acs.jchemed.6c01392</category>
 </item>
 </channel>
 </rss>

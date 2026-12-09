@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>MRS Bulletin 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 08 Dec 2026 20:59:13 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:33:22 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Tahiyat Rahman Named 2026–2027 MRS/Optica Congressional Fellow</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01256-y</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01256-y</guid>
+<description>
+
+作者：Rao, Rahul | DOI：10.1557/s43577-026-01256-y | 发布日期：2026/12/08</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Rao, Rahul</dc:creator>
+<category>10.1557/s43577-026-01256-y</category>
+</item>
 <item>
 <title>Water strengthens cellulose PMMA plastic and tailors its shape</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01252-2</link>
@@ -322,17 +333,6 @@ DOI：10.1557/s43577-026-01248-y | 发布日期：2026/11/19</description>
 DOI：10.1557/s43577-026-01237-1 | 发布日期：2026/11/03</description>
 <pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
 <category>10.1557/s43577-026-01237-1</category>
-</item>
-<item>
-<title>Mechanoluminescence through chromium-doped alumina</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01228-2</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01228-2</guid>
-<description>
-
-作者：DePalma, Angelo | DOI：10.1557/s43577-026-01228-2 | 发布日期：2026/11/03</description>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>DePalma, Angelo</dc:creator>
-<category>10.1557/s43577-026-01228-2</category>
 </item>
 </channel>
 </rss>
