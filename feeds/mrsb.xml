@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>MRS Bulletin 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 09 Dec 2026 22:33:22 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:38:44 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Unusual ductility in Ag2S: Mechanisms, reassessment, and emerging applications for flexible electronics</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01217-5</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01217-5</guid>
+<description>Flexible electronics require materials that combine mechanical deformability with high electrical performance. While organic polymers offer excellent flexi
+
+作者：Salian, Ashritha、Muralidoss, Sukrit Dass Thirukonda、Mandal, Saumen | DOI：10.1557/s43577-026-01217-5 | 发布日期：2026/12/09</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Salian, Ashritha</dc:creator>
+<category>10.1557/s43577-026-01217-5</category>
+</item>
 <item>
 <title>Tahiyat Rahman Named 2026–2027 MRS/Optica Congressional Fellow</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01256-y</link>
@@ -323,16 +334,6 @@ DOI：10.1557/s43577-026-01248-y | 发布日期：2026/11/19</description>
 <pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Kruželák, Ján</dc:creator>
 <category>10.1557/s43577-026-01223-7</category>
-</item>
-<item>
-<title>MRS Fellows offer insight into their materials science journeys</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01237-1</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01237-1</guid>
-<description>
-
-DOI：10.1557/s43577-026-01237-1 | 发布日期：2026/11/03</description>
-<pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
-<category>10.1557/s43577-026-01237-1</category>
 </item>
 </channel>
 </rss>

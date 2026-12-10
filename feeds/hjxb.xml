@@ -5,221 +5,221 @@
 <link>https://hjxb.hwi.com.cn</link>
 <description>焊接学报 最新发布内容（标题、作者、摘要、DOI），由列表页与文章页元信息生成。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 09 Dec 2026 22:39:18 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:44:37 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
-<title>摇动电弧窄间隙焊炬位置的被动视觉检测方法</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</guid>
-<description>针对窄间隙焊接烟尘、弧光及飞溅等干扰引起焊接图像灰度分布不均，进而导致焊炬位置检测精度降低的问题，提出一种基于RANSAC双极性梯度极值(RANSAC bipolar gradient extrema, RANSAC-BGE)的焊丝图像分割与焊炬位置检测方法.该方法建立电弧位于坡口侧壁或中心的图像采集机制，研究焊丝ROI(region of interest)窗口尺寸对焊丝中心位置检测精度的影响规律，通过双极性梯度极值提取与双重极值过滤剔除由焊接干扰引起的异常边缘点，并基于RANSAC重构焊丝边缘以检测焊炬位置.窄间隙焊接试验结果表明，RANSAC-BGE方法检测焊炬位置的标准差为0.058 mm，优于常规阈值方法，检测值极差为0.345 mm，小于0.35 mm.所提方法有效克服了常规阈值分割方法在焊丝图像分割中的局限性，为窄间隙焊缝偏差的精确检测与智能跟踪控制提供了技术支撑.
+<title>SiCf/SiC全陶瓷接头MAX相中间层设计及优化</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</guid>
+<description>连续碳化硅纤维增强碳化硅陶瓷基复合材料(SiCf/SiC)是新一代航空航天热端构件的核心候选材料，但可靠连接技术是制约其工程化应用的关键瓶颈. 为了突破瓶颈，文中提出Ti-Si-C体系直接反应合成Ti3SiC2 MAX相与Ti-Al-C前驱体体系转化形成Ti3SiC2 MAX相这两条技术路线，设计中间层体系，探究TiH2-SiC-C、表面覆碳Ti-Si共晶液相及Ti2AlC中间层 对接头微观组织与力学性能的影响规律.结果表明：Ti-Si-C体系受富Si环境制约，易生成Ti-Si脆性相，接头最大剪切强度仅32 MPa.Ti2AlC前驱体通过拓扑置换反应原位生成Ti3SiC2，可显著抑制脆性相产生，在1 250 ℃/5 min条件下获得接头剪切强度达52 MPa，组织致密、界面结合良好，更适合SiCf/SiC全陶瓷接头制备.可为MAX相中间层连接SiCf/SiC的工艺优化与机理分析提供理论依据与技术支撑.
 
-作者：吴坤宇、苏娜、王加友 | DOI：10.12073/j.hjxb.20260703002</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>吴坤宇</dc:creator>
-<category>10.12073/j.hjxb.20260703002</category>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
+作者：路英瑶、马婷婷、陈新悦、刘善华、徐景亮、林盼盼、林铁松、何鹏 | DOI：10.12073/j.hjxb.20260430002</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>路英瑶</dc:creator>
+<category>10.12073/j.hjxb.20260430002</category>
 </item>
 <item>
 <title>安全验证</title>
 <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260817003</link>
 <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260817003</guid>
 <description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</guid>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
 </item>
 <item>
 <title>安全验证</title>
 <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260727002</link>
 <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260727002</guid>
 <description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
 </item>
 <item>
 <title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260907001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260907001</guid>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</guid>
 <description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
 </item>
 <item>
 <title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260420004</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260420004</guid>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260107001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260107001</guid>
 <description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
 </item>
 <item>
 <title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20220829001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20220829001</guid>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</guid>
 <description></description>
-<pubDate>Wed, 09 Dec 2026 22:39:18 +0800</pubDate>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
+</item>
+<item>
+<title>安全验证</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</guid>
+<description></description>
+<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
 </item>
 </channel>
 </rss>

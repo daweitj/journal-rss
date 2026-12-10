@@ -5,8 +5,19 @@
 <link>https://www.engineering.org.cn</link>
 <description>中国工程科学 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 09 Dec 2026 22:28:58 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:35:22 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>典型制氢路径的氢碳因子评价与应用前瞻</title>
+<link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.031</link>
+<guid isPermaLink="true">https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.031</guid>
+<description>氢是重要的能源类产品且碳排放强度依赖制备工艺和使用的一次能源，建立统一的制氢碳足迹量化评价方法是制定清洁氢认证标准、大规模应用氢能的基础。本文采用氢碳因子作为统一度量指标，基于“从摇篮到大门”的系统边界，以生产1 kgH2（低热值基准，33.3 kW·h/kgH2）为功能单位，针对灰氢（蒸汽CH4重整（SMR））、蓝氢（SMR+碳捕集与封存）、绿氢（碱性水电解+可再生电力）3种典型制氢路径进行了全生命周期产品碳足迹核算建模与对比分析。结果表明，在基准情景下，灰氢的氢碳因子为11.3~15.6 kgCO2-eq/kgH2，工艺过程直接排放是主要贡献源；蓝氢在碳捕集率≥95%、CH4泄漏率≤1.5%的严格条件下，氢碳因子降低为4.5~6.6 kgCO2-eq/kgH2，但减排效果对参数高度敏感，当CH4泄漏率升至3.5%或碳捕集率降至85%时排放值迅速逼近灰氢水平；绿氢制备使用电力的间接排放、设备制造碳排放共同构成主要贡献，采用水力发电时氢碳因子可低至1.01~1.35 kgCO2-eq/kgH2。在识别不同制氢路径的关键敏感参数的基础上，揭示了由技术类型、能源输入碳强度、过程管控参数共同决定的氢产品碳足迹构成和分布特征，逆向推导出3种制氢路径满足清洁低碳氢认证阈值所需的临界参数条件。着眼行业应用，对于蓝氢可设定碳捕集率、CH4泄漏率的项目级准入门槛并纳入清洁氢认证细则，对于绿氢可采用项目级实测用电数据、分时分区电力碳足迹因子进行精细化核算，同时建立基于我国本土数据的制氢碳足迹数据库，推动不同清洁氢认证框架的国际互认。
+
+作者：舒印彪、秦政、赵良、郝慧玲、顾卓远、邱波、周国鹏、杨阳 | DOI：10.15302/J-SSCAE-2026.07.031 | 发布日期：2026/12/10</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>舒印彪</dc:creator>
+<category>10.15302/J-SSCAE-2026.07.031</category>
+</item>
 <item>
 <title>现代化煤基能源技术碳减排潜力与经济性评估</title>
 <link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.09.019</link>
@@ -259,17 +270,6 @@
 <pubDate>Tue, 29 Sep 2026 00:00:00 +0800</pubDate>
 <dc:creator>吴世忠</dc:creator>
 <category>10.15302/J-SSCAE-2026.02.020</category>
-</item>
-<item>
-<title>聚酰亚胺材料研究现状与发展展望</title>
-<link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.024</link>
-<guid isPermaLink="true">https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.024</guid>
-<description>聚酰亚胺是耐极端环境的战略性先进功能材料，在航空、航天、半导体等关键领域发挥着不可替代的作用。近年来，我国聚酰亚胺材料领域发展迅速，对高端产业领域的支撑作用与引领意义日益凸显，但是高端产品仍主要依赖进口，产业链安全面临风险，亟需补短板、铸强项，实现产业自立自强。本文基于战略需求迫切性、产业规模代表性、自主保障必要性等维度，聚焦四类典型的聚酰亚胺材料体系——复合材料基体树脂、模塑与热塑树脂、薄膜材料、光敏材料，系统梳理了国外与国内的发展现状，剖析了当前面临的主要问题与挑战；针对国内结构性矛盾突出、大而不强的局面，从主干材料、高端产品、关键装备三个方面凝练了亟需解决的共性问题，并分析了聚酰亚胺材料产业发展趋势，提出实现自立自强的发展建议，以期助力我国聚酰亚胺材料产业高质量发展。
-
-作者：翟磊、范琳、赵彤、胡维强、潘玲英、左小彪、陈薇、吕蔚等 | DOI：10.15302/J-SSCAE-2026.07.024 | 发布日期：2026/09/29</description>
-<pubDate>Tue, 29 Sep 2026 00:00:00 +0800</pubDate>
-<dc:creator>翟磊</dc:creator>
-<category>10.15302/J-SSCAE-2026.07.024</category>
 </item>
 <item>
 <title>智能经济背景下新型算力网产业链协同的结构、机制与路径</title>

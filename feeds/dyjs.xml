@@ -5,337 +5,337 @@
 <link>https://manu70.magtech.com.cn</link>
 <description>电源技术 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 09 Dec 2026 22:26:03 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:29:56 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
-<title>低温锂离子电池的研究进展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/103</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/103</guid>
-<description>锂离子电池(LIBs)自投入商用以来,其在低温环境下工作时容量衰退的问题广受学者关注。对低温环境下导致LIBs性能差的影响因素进行了分析与讨论,并从四个方面总结概括了近几年改善低温电池动力学的方法,分别为电解液设计,正极材料改性,负极材料改性和电池加热技术。最后,对改善低温LIBs性能的方法做出了总结并提出新的见解和方案,以促进高性能低温LIBs的持续发展。
+<title>中国氢燃料电池全产业链发展现状及创新趋势</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2183</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2183</guid>
+<description>围绕标准体系构建、示范应用推进、多元化场景拓展及技术创新趋势四大维度,系统梳理和分析了中国氢燃料电池技术的发展现状、应用成果与未来演进方向。研究表明,我国已建立覆盖氢能、整车、关键部件及核心材料的全链条标准体系,依托五大示范城市群,成功推动技术规模化应用落地。燃料电池汽车在续航里程、功率密度等关键性能指标上实现显著跃升,燃料电池堆、空气压缩机等核心部件国产化率超 90%,质子交换膜、炭纸、催化剂等核心材料国产化进程加速。与此同时,技术应用场景持续向多领域延伸,在船舶、轨道交通、固定发电、无人机及两轮车等领域完成示范验证,充分体现其技术可行性与碳减排效益。未来,液氢/换氢等新型补能模式的成熟、低成本-长寿命技术路线的突破、人工智能与燃料电池技术的深度融合,以及燃料电池乘用车的应用与推广,将成为驱动我国氢燃料电池技术迈向更大规模化的关键方向。
 
-作者：冯惠妍、刘全兵 | DOI：10.3969/j.issn.1002-087X.2024.08.012 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>冯惠妍</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.012</category>
+作者：焦道宽、何云堂、王佳、张妍懿、郝冬 | DOI：10.3969/j.issn.1002-087X.2025.11.001 | 发布日期：2025-11-20</description>
+<pubDate>Thu, 20 Nov 2025 00:00:00 +0800</pubDate>
+<dc:creator>焦道宽</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.11.001</category>
 </item>
 <item>
-<title>Al2O3在储能材料中的应用研究进展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/104</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/104</guid>
-<description>Al2O3作为陶瓷材料、催化剂、催化剂载体及研磨磨料等有广泛的应用。因氧化铝具有优良的抗酸碱腐蚀性和力学等性能且热稳定性好、来源丰富,所以近年来逐渐开始应用在储能材料领域,进一步拓展了氧化铝的应用范围。主要针对氧化铝包覆后的二次储能电池正极材料、负极材料,以及改进隔膜的力学性能等方面进行研究。报道了近年来氧化铝在锂离子电池、钠离子电池、锂硫电池、电解液、隔膜方面的应用研究进展。
+<title>氢燃料电池混合动力系统与能量管理策略研究综述</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2184</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2184</guid>
+<description>氢燃料电池(PEMFC)与动力电池构成的混合动力系统,其系统设计与能量管理策略的协同优化是提升整体效率、延长系统寿命及改善动态响应性能的关键。首先系统总结了燃-锂混合动力系统的拓扑结构分类及应用,剖析了不同拓扑结构的关键问题。根据问题建立“拓扑-控制”的逻辑关系,为能量管理策略优化设计提供基础。重点对并联和混合两种拓扑结构的能量管理研究方法展开讨论和分析：对以燃料电池为主要供能单元的并联式混合动力系统,研究了其应用与优化设计,强调需综合优化燃料电池的工作状态以提升混合动力系统的效率与稳定性。对混合式动力系统,围绕功率需求预测、能量调度、电池健康管理和系统优化等四个关键方面展开分析,提出建立多目标优化的自适应能量管理体系。通过典型案例的研究与工程应用结合,提高混合动力系统的能源经济性。研究表明：具备在线学习与自适应性的智能能量管理策略,是未来实现混合动力系统性能跃升的重要研究方向。
 
-作者：王妍、魏诗诗、赵昊雯、李健、王甲泰 | DOI：10.3969/j.issn.1002-087X.2024.08.013 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>王妍</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.013</category>
+作者：贾秋红、鲁清华、汪如君、陈义、王谷城、韩明 | DOI：10.3969/j.issn.1002-087X.2025.11.002 | 发布日期：2025-11-20</description>
+<pubDate>Thu, 20 Nov 2025 00:00:00 +0800</pubDate>
+<dc:creator>贾秋红</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.11.002</category>
 </item>
 <item>
-<title>金属锂固态电池在空间电源领域应用研究现状与展望</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/105</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/105</guid>
-<description>锂离子电池具有能量密度高的突出优点,已成为GEO卫星、LEO卫星、深空探测器等航天器的主电源。然而,随着新一代航天器的快速发展,它对高比能量储能电源提出了更高的需求,而锂离子电池能量密度提升又遇到技术瓶颈。锂金属固态电池具有更高的能量密度,是继锂离子电池之后下一代理想的空间储能电源。介绍了锂金属固态电池在空间电源领域应用的研究现状并对未来发展进行了论述。
+<title>氢能在轨道交通领域的应用现状及技术研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2185</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2185</guid>
+<description>氢能作为一种低排放、零污染的新型动力源,受到各行业的青睐,其在道路交通、船舶、航空等领域均有应用,但相关技术在轨道交通装备上的应用尚处于起步阶段。对国内外氢能轨道交通的应用现状进行了阐述,并针对轨道交通装备大功率、多工况需求,对氢燃料电池多堆集成技术、动力源能量分配技术等进行了深入研究。
 
-作者：朱晓婷、毕然、艾鹏文 | DOI：10.3969/j.issn.1002-087X.2024.08.014 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>朱晓婷</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.014</category>
+作者：刘建华、汤丽娟、李军、束昊昱 | DOI：10.3969/j.issn.1002-087X.2025.11.003 | 发布日期：2025-11-20</description>
+<pubDate>Thu, 20 Nov 2025 00:00:00 +0800</pubDate>
+<dc:creator>刘建华</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.11.003</category>
 </item>
 <item>
-<title>锂金属电池三维集流体的改性研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/106</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/106</guid>
-<description>采用电沉积的方法在三维铜集流体表面制备锡镀层,进一步在纯氩气氛中,分别对其进行300、400、500、600和700 ℃热处理,保温时间3 h。结果表明,热处理过程中表面镀层中的Sn原子逐步扩散到铜基体中,当热处理温度为600 ℃时,Sn元素均匀分布到铜基体中,此时,锂金属电池循环性能最佳,能够在高正极载量(17 mg/cm2)和低N/P比(0.6)的条件下,实现较大充放电倍率(0.5 C/3 C)下稳定循环130次。
+<title>基于卷积神经网络的锂离子电池寿命多任务预测</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2155</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2155</guid>
+<description>为了加速锂离子电池技术发展、保证电池长期可靠运行,准确预测电池的循环寿命至关重要。然而,锂离子电池老化机制的多样性、制造和测试设备的差异以及工况条件的差异,导致电池寿命预测难以准确。要实现准确的电池寿命预测,需要合理的数据描述和有效的预测算法。提取初始充电循环的电压、电流和温度以及其在不同循环的差异作为输入特征描述电池的状态,基于多任务学习框架,使用三维卷积神经网络(3DCNN)和二维卷积神经网络(2DCNN)融合的模型自动提取输入曲线中的特征,挖掘不同特征和循环之间的关系,从而预测电池寿命。结果表明,所提出的方法在不同电池不同充电策略下的早期预测(20个循环)误差可达到5.01%。
 
-作者：赵伟、杨瑞、李玲玲、靳玲玲 | DOI：10.3969/j.issn.1002-087X.2024.08.015 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>赵伟</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.015</category>
+作者：王鹏程、蓝宇啸、吴长风、蔡翔、孙聪聪、卢光波、王铈汶 | DOI：10.3969/j.issn.1002-087X.2025.09.021 | 发布日期：2025-09-20</description>
+<pubDate>Sat, 20 Sep 2025 00:00:00 +0800</pubDate>
+<dc:creator>王鹏程</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.09.021</category>
 </item>
 <item>
-<title>锂金属阳极表面SEI膜的制备与研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/107</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/107</guid>
-<description>采用将锂金属阳极浸润在氟化铜混合溶液的方法对锂阳极表面进行SEI层的人工修饰。系统观察不同浓度氟化溶液和浸润时间对阳极表面生成SEI膜的影响,选择1.0%质量分数CuF2溶液浸润10 s为最佳实验条件。结合电化学测试与形貌表征研究锂金属电池循环时间、阳极界面上锂的沉积情况和SEI层的力学性能,结果表明,人工SEI层在不同电流密度下将锂电池循环时间提高了160%~446%,促进锂在界面层均匀沉积且显著抑制锂枝晶的生长。研究结果对锂金属电池通过表面修饰实现长循环、高倍率充放电研究具有一定的指导意义。
+<title>基于随机森林模型的锂离子电池放电容量预测</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2156</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2156</guid>
+<description>放电容量对于评估电池性能至关重要,需要对放电容量进行准确预测以便优化电池管理,从而延长电池使用寿命。锂离子电池放电容量的衰减速率无线性规律且受多因素影响,难以准确预测;而广泛应用于此类回归问题的反向传播(BP)神经网络模型易出现过拟合现象。构建了基于随机森林算法的放电容量预测模型,采用递归特征消除(RFE)方法优化特征组合,解决高维数据带来的模型过拟合问题,并引入K折交叉验证提升模型泛化能力。采用某储能锂离子电池1 800次循环数据进行实验,并与BP神经网络模型的预测情况进行对比分析,以验证随机森林(RF)预测模型较BP神经网络模型具有更优异的预测性能。结果表明：优化后的RF模型决定系数(R2)达 0.97,均方根误差(RMSE)为 0.062,平均绝对误差(MAE)为 0.28,精准刻画了不同工况下放电容量的衰减规律,并且较BP神经网络模型具有更好的预测效果,为锂离子电池放电容量预测提供了可靠的数据驱动方法。
 
-作者：牟婧妍、王维宙、孙兆勇 | DOI：10.3969/j.issn.1002-087X.2024.08.016 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>牟婧妍</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.016</category>
+作者：赵金诺、王岩、李阳 | DOI：10.3969/j.issn.1002-087X.2025.09.022 | 发布日期：2025-09-20</description>
+<pubDate>Sat, 20 Sep 2025 00:00:00 +0800</pubDate>
+<dc:creator>赵金诺</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.09.022</category>
 </item>
 <item>
-<title>LATP修饰LCO在高压贫液锂电池中的性能研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/108</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/108</guid>
-<description>通过提高锂金属电池的充电电压、正极负载量以及降低电解液用量可以实现超过500 Wh/kg的高比能量。通过Li1.3Al0.3Ti1.7(PO4)3对LiCoO2修饰,能够改善锂金属电池在高电压、贫电解液环境中的稳定性,采用行星分散法制备的LATP@LCO具有最佳的综合性能,其在0.1 C下的首次放电比容量为212.0 mAh/g,库仑效率为95.3%,循环85次后的容量保持率为87.8%,其相较于纯LCO 57.8%的容量保持率有明显的提升。这对超高能量密度锂电池的循环寿命提升有重要意义。
+<title>锂离子电池三元正极材料改性研究进展</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2157</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2157</guid>
+<description>锂离子电池三元正极材料具有比容量高、能量密度高的优点。然而,在长期循环中,三元正极材料面临着阳离子混排、界面副反应以及结构稳定性不足等挑战,这在很大程度上抑制了锂离子电池性能的持续提升。当今研究表明,元素掺杂和表面包覆等改性方法可以有效改善其电化学性能。综述了近几年来三元正极材料改性研究的进展,特别是元素掺杂和表面包覆等方法对材料性能的影响,系统总结了三元正极材料的多种改性方案并进行了深入的分析,为未来的研究方向及三元正极材料的产业化提出了建议。
 
-作者：杨泽林、付微婷、郭灏、刘俊、刘江涛 | DOI：10.3969/j.issn.1002-087X.2024.08.017 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>杨泽林</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.017</category>
+作者：林俊炜、叶子贤、丁翔 | DOI：10.3969/j.issn.1002-087X.2025.10.001</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>林俊炜</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.001</category>
 </item>
 <item>
-<title>磷酸酯基高温电解液在锂金属二次电池中的应用</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/109</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/109</guid>
-<description>采用双氟磺酰亚胺锂盐(LiFSI)和磷酸三丁酯(TBP)配制了高浓度电解液LiFSI/TBP,研究了其在锂金属电池应用中的高温电化学性能。通过阻燃、热重、拉曼等测试分析了电解液的物化性质,并组装CR2032型扣式电池考察了电解液在不同温度下的电化学性能。为了进一步评估电解液的实际应用,装配了1.4 Ah的18650型Li||LiFePO4电池,在125 ℃以1/5 C倍率放电,循环10次后容量保持率为83.4%,展示出优异的高温电化学性能。
+<title>新能源汽车储能系统快充策略研究进展</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2158</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2158</guid>
+<description>锂离子电池作为电动汽车的核心储能部件,安全、快速且高效的充电是解决电动汽车里程焦虑的核心问题。然而,快速充电会引起锂离子电池副反应,加速储能容量和使用寿命衰减,并引发一系列的安全问题。因此,明确快速充电工况下动力电池容量衰减机制,构建合理的电极结构、精准调控电解液类型、结合多目标合理优化充电策略成为了研发锂离子电池快充技术的关键。综述了新能源汽车储能系统快充策略研究进展：基于电极材料结构调控,提升材料的离子/电子电导率或缩短电极材料内部Li+转移路径,加快锂离子电池充电速率;通过调控添加剂类型、锂盐浓度、探寻新型电解质等方式,优化电极-电解液界面结构,实现锂离子电池快充;讨论了不同类型的充电策略,缩短充电时间,有效控制充电过程中的安全性。
 
-作者：张红梅、廖丽、王开琼、尹蒙蒙、徐星 | DOI：10.3969/j.issn.1002-087X.2024.08.018 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>张红梅</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.018</category>
+作者：马鹏飞、王伟、郭辉 | DOI：10.3969/j.issn.1002-087X.2025.10.002</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>马鹏飞</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.002</category>
 </item>
 <item>
-<title>黑磷烯改性膜的制备及其锂硫电池性能</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/110</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/110</guid>
-<description>锂硫电池因其高能量密度、低成本、无毒性等优点,在电池领域备受瞩目,被认为是最具有开发潜力的电池之一。但锂硫电池的应用一直受到容量衰减严重的困扰,这主要源自于多硫化物的严重穿梭效应。为解决这个问题,通过合成黑磷烯对商用聚丙烯隔膜进行改性,探究黑磷烯对锂硫电池性能的影响。结果发现,黑磷烯与商用隔膜具有良好的粘附性,改性后提高了隔膜吸液率,加快了离子在电解液中的扩散,有效抑制了穿梭效应。黑磷烯改性隔膜的锂硫电池在0.05 C下的首次放电比容量可达943 mAh/g,且在0.1 C下稳定循环超过200次,电池的性能得到显著提升。
+<title>锂离子电池防热失控专利技术分析</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2159</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2159</guid>
+<description>基于专利数据,分析了锂离子电池防热失控技术的发展态势,揭示了关键技术分支及其创新点。从宏观层面分析了全球主要国家/地区的专利申请趋势、重要申请人及其技术构成,分析了中美日韩欧的专利流向和各技术分支发展态势。从关键技术层面剖析了材料优化、结构改进、热管理等技术分支的研究进展。结果显示,中国企业在锂离子电池防热失控技术领域表现突出,专利申请量占比62%,但国际化布局不足。材料优化仍为核心,而热管理、电池管理系统和消防技术正成为新的增长引擎。固态电解质、阻燃电解液等方向已形成显著优势。建议优化海外专利布局,强化高增长领域的研发投入,并加强跨学科合作,推动技术向系统化防护发展。
 
-作者：王晨瑶、翁海瑞、李明娟、孙陆毅、杨惟韧、李媛、陈鑫智 | DOI：10.3969/j.issn.1002-087X.2024.08.019 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>王晨瑶</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.019</category>
+作者：苏建明、邱慧 | DOI：10.3969/j.issn.1002-087X.2025.10.003</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>苏建明</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.003</category>
 </item>
 <item>
-<title>N、B共掺杂空心碳球结构设计及其锂硫电池性能研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/111</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/111</guid>
-<description>采用二氧化硅包覆限域碳化的方法,制备N、B共掺杂空心纳米碳球。碳球直径为245 nm,空腔内径为165 nm,比表面积为666 m2/g。与非限域碳化空心碳球对比,限域碳化可以有效扩大碳球空腔直径。以空心碳球为载体制备碳硫复合正极材料,碳球的大空腔结构可以提高锂硫电池硫正极中单质硫的利用率和循环稳定性,复合材料0.1 C放电比容量809 mAh/g;1.0 C初始放电比容量716 mAh/g,循环300次后比容量551 mAh/g,每次容量损失率0.077%。同时,碳球的多孔壁层结构可以提高锂离子的传输动力学,材料表现出良好的倍率性能,5 C放电比容量为423 mAh/g。
+<title>高比能量锂金属电池研究进展</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2160</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2160</guid>
+<description>锂金属电池凭借锂金属负极的高理论比容量(3 862 mAh/g)是实现高能量密度电池器件的关键体系,但锂枝晶引发的内短路和热失控风险阻碍了其工程化应用。综述了锂金属电池的研究进展。负极方面,三维微纳结构集流体通过物理限域引导锂均匀沉积;元素掺杂降低了锂成核过电势并调控界面化学反应;锂合金提升了电池循环稳定性。电解液工程中,介电调控策略优化了界面电场,聚合体系增强了还原动力学。隔膜方面,涂层优化和超薄复合设计改善了锂离子传输。安全性研究方面,高浓度电解液、原位耐高温界面和阻燃添加剂显著提高了电池热失控触发温度。这些材料与界面层面的突破为高比能锂金属电池的安全应用奠定了基础。
 
-作者：郭德才、卢雪、米娟、赵凡雅、刘坤、孙蔷 | DOI：10.3969/j.issn.1002-087X.2024.08.020 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>郭德才</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.020</category>
+作者：杨宗凡、徐德华、付甜甜、赵子寿、刘兴江 | DOI：10.3969/j.issn.1002-087X.2025.10.004</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>杨宗凡</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.004</category>
 </item>
 <item>
-<title>LATP固态电解质膜在准固态锂硫电池中的性能研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/112</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/112</guid>
-<description>为解决固态电解质与电极间的界面接触问题,实现锂硫电池固态化。用溶胶-凝胶法制备NASICON型Li1+xAlxTi2-x(PO4)3氧化物固态电解质(LATP),用水基流延法制备固态电解质膜,将使用少量电解液润湿的LATP固态电解质膜组装成准固态锂硫电池。制备的LATP离子电导率为1.61×10-4 S/cm。在30 ℃下,Li对称电池可稳定循环,循环时间超过500 h。该准固态电池室温下5 C放电,放电比容量340 mAh/g。在30 ℃、0.1 C下,初始放电比容量1 043 mAh/g,100次循环后放电比容量430 mAh/g。
+<title>钠离子电池P2型层状氧化物正极材料改性研究进展</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2161</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2161</guid>
+<description>P2型层状氧化物正极材料具有理论比容量高、离子电导率高、结构稳定等优点,被认为是最具发展潜力的钠离子电池正极材料。但是在充放电过程中,P2型正极材料出现的微裂纹、相变、表面副反应等现象使其电化学性能迅速衰退。鉴于此,总结了近年来关于钠离子电池P2型层状氧化物正极材料改性的研究进展,从掺杂改性、熵调控、表面包覆、结构调控、相调控、比例调控、共改性等方面阐述了不同改性策略对P2型层状氧化物正极材料电化学性能的影响,为P2型正极材料的改性研究提供了参考。
 
-作者：翁海瑞、王晨瑶、李明娟、孙陆毅、李媛、陈鑫智 | DOI：10.3969/j.issn.1002-087X.2024.08.021 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>翁海瑞</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.021</category>
+作者：唐浩、后小毅、徐源、张一博、赵亮、谈燕、王淼、康宇龙 | DOI：10.3969/j.issn.1002-087X.2025.10.005</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>唐浩</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.005</category>
 </item>
 <item>
-<title>铬基金属氧化物电池宽温域电解液研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/113</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/113</guid>
-<description>锂铬基金属氧化物电池选用了具有强氧化性的Cr8O21作为正极和强还原性的金属锂作为负极,所以该体系电池对使用的电解液要求很高。通过溶剂与金属锂的高温稳定性试验和电解液的高温稳定性试验,总结出宽温域电解液应尽量减少醚类和羧酸脂类溶剂的使用,并且需在电解液中添加成膜剂来改善界面稳定性;除此之外,通过引入高DN值(donor number)溶剂二甲基亚砜(DMSO)和小分子结构乙醚也可进一步改善电解液的低温性能。
+<title>电动汽车集成热管理研究现状及展望</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2162</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2162</guid>
+<description>随着全球能源需求增加,纯电动汽车因其高能量效率和环保优势受到关注。然而,电池性能对温度敏感,空调系统在寒冷条件下也需消耗大量电能,电动汽车续航里程受限,合理的热管理系统方案对续航里程、汽车安全性和乘员舒适性至关重要。分析了电动汽车的主要产热源,并对其特点进行了分析;探讨了电动汽车热源的整合方案,主要分为双热源与多热源系统;分别介绍了不同集成方案的设计思路和优缺点,分析了集成热管理的控制策略;对电动汽车热管理方向进行了展望,总结了热管理集成化的发展趋势及其重要性。
 
-作者：国天骄、陈昱霖、杨芳凝、张泽峰 | DOI：10.3969/j.issn.1002-087X.2024.08.022 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>国天骄</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.022</category>
+作者：王德军、曹阳阳、许成林、孙浩翰、栗欢欢 | DOI：10.3969/j.issn.1002-087X.2025.10.006</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>王德军</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.006</category>
 </item>
 <item>
-<title>功率型锂原电池安全性设计研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/114</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/114</guid>
-<description>安全性设计是功率型锂原电池应用研究的重要内容。针对“热失控”这一引发电池安全性问题的直接因素,从单体电池安全性设计和电源系统安全性设计两方面进行了研究。单体电池安全性设计包括N/P比设计、隔膜及电解液选用,电源系统安全性设计包括自主模式和“人在回路”模式下电池使用安全性设计。
+<title>磷酸铁锂碳包覆层对草酸锂补锂性能的影响</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2163</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2163</guid>
+<description>电极导电性对草酸锂(Li2C2O4, LCO)补锂剂的补锂效果至关重要,但这两个因素之间是否呈现正相关关系仍存在争议。采用水热合成法制备了4种不同碳包覆含量的磷酸铁锂(LFP),揭示LCO的补锂效果与电极导电性能之间的关联机制。研究结果表明,磷酸铁锂电极的导电性与草酸锂的补锂效果并不成正相关关系。实际上,随着碳含量的增加,LCO的补锂容量先增加后减小。当碳包覆量为2%(质量分数)时,LCO几乎无补锂容量,而在碳含量为0.54%时,LCO提供了8.97mAh/g的补锂比容量。
 
-作者：刘志伟、王九洲 | DOI：10.3969/j.issn.1002-087X.2024.08.023 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>刘志伟</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.023</category>
+作者：韩鹏、王立帆、詹纯 | DOI：10.3969/j.issn.1002-087X.2025.10.007</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>韩鹏</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.007</category>
 </item>
 <item>
-<title>氟化碳材料结构调控及其电化学性能构效关系研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/115</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/115</guid>
-<description>氟化碳材料的形貌结构、颗粒尺寸和表面性质,对其电化学性能具有重要影响。制备了颗粒尺寸为50~200 nm类球形纳米氟化碳材料,材料的F/C原子比为1.3。结果表明,氟化碳材料的高F/C和纳米尺寸的颗粒结构,使得其与商品化氟化石墨材料相比具有更高的比容量和优良的倍率性能。该材料在0.1 C倍率放电比容量为985 mAh/g,1 C放电比容量为827 mAh/g。采用纳米碳层对制备的氟化碳进行表面包覆,提高了氟化碳材料的放电电压和比容量,包覆后的氟化碳材料1 C放电比容量861 mAh/g,放电电压提升0.3 V。
+<title>离子液体电沉积法制备SnCu/石墨极片</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2164</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2164</guid>
+<description>采用电化学沉积法将SnCu合金引入石墨电极基体,构建SnCu/石墨电极体系,用于补偿负极因固体电解质界面(SEI)膜的形成引起的不可逆容量损失,以提高电池的比容量。采用X射线衍射光谱法(XRD)、扫描电子显微镜法(SEM)对SnCu/石墨极片进行了表征,组装扣式电池后,对电池进行充放电测试。结果表明,采用离子液体电沉积法可以在石墨负极片上成功沉积SnCu合金,制备SnCu/石墨极片,且在锡盐浓度为1mol/L,铜盐浓度为0.5mol/L,电流密度为2.5mA/cm2,电沉积时间为30min的条件下,SnCu/石墨极片的比容量最高。
 
-作者：郭德才、米娟、宋永一、张舒冬、刘坤 | DOI：10.3969/j.issn.1002-087X.2024.08.024 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>郭德才</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.024</category>
+作者：郑睿鹏、徐艳、徐加民、吴涛、林双 | DOI：10.3969/j.issn.1002-087X.2025.10.008</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>郑睿鹏</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.008</category>
 </item>
 <item>
-<title>磺化石墨烯包覆氧化亚硅负极研究及应用</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/116</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/116</guid>
-<description>采用离心喷雾干燥法在氧化亚硅(SiOx)表面包覆磺化石墨烯(SGPE),将包覆后的氧化亚硅负极材料(SGPE-SiOx)制作成软包锂离子电池。结果表明,采用包覆了磺化石墨烯的氧化亚硅负极材料制备的软包电池,循环寿命显著提升,循环过程中的阻抗增长率也得到显著抑制,电池的热安全性能也得到显著改善。对循环100次后的负极片进行截面形貌分析可知,磺化石墨烯包覆层可以抑制循环过程中氧化亚硅负极材料表面SEI膜的厚度增长,从未包覆负极的800 nm降低至包覆负极的200 nm。
+<title>一种可提升磷酸铁锂电池高温性能的电解液功能添加剂</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2165</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2165</guid>
+<description>随着磷酸铁锂(LiFePO4)电池在储能和动力市场的广泛应用,其在高温等极端环境下的性能受到越来越多关注。基于此需求,对LiFePO4软包电池45℃高温循环性能进行了研究,选用2,3‑二氢吡啶并[2,3‑d][1,3]唑‑2‑酮(2,3-Dihydropyrido[2,3-d][1,3]oxazol-2-one,DPT)作为功能型添加剂加入电解液中,其具有较高的还原电位[1.47V,碳酸亚乙烯酯(VC)还原电位为1.17V],构筑含有LiNxOy、Li3N、LixPOyFz和LiF等的固体电解质界面膜(SEI膜)。对比不同添加量[0%、0.3%、0.5%和1.0%(质量分数)]的DPT对10.24W下软包电芯高温(45℃)循环性能的影响,其中DPT添加量为0%、0.3%和0.5%的软包电芯分别循环232、432和971次后,容量保持率达到了60%,而DPT添加量为1.0%的软包电芯在循环1000次时仍然具有80%的容量保持率。但是DPT添加量增加会增大充放电阻抗,综合考虑,DPT的添加量为0.5%。
 
-作者：赵伟、李玲玲、杨瑞 | DOI：10.3969/j.issn.1002-087X.2024.08.025 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>赵伟</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.025</category>
+作者：王鹏程、王其超、王铈汶 | DOI：10.3969/j.issn.1002-087X.2025.10.009</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>王鹏程</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.009</category>
 </item>
 <item>
-<title>硫化物固态电解质薄膜的室温干法制备和全固态电池性能</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/117</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/117</guid>
-<description>硫化物固态电解质具有高室温离子电导率,但机械强度差难以形成实用电解质层。因此,提出聚合物粘接剂预纤维化的策略,实现了硫化物电解质复合膜的室温干法制备提升了全固态电池的性能。通过PTFE乳液破乳干燥制备了预纤维化的PTFE干粉,采用Li6PS5Cl电解质和纤维化PTFE在室温辊压下成功制备了超薄(~35 μm)和高离子电导率(3.17 mS/cm)的硫化物固态电解质复合膜。采用铌酸锂包覆的钴酸锂(LCO@LNO)为正极材料,通过室温干法工艺,制备了正极材料、硫化物电解质、导电剂的复合正极薄膜。通过超薄锂铟合金、电解质复合膜、正极复合膜的简单堆叠,制备了全固态薄膜电池,实现了正极材料134.1 mAh/g的可逆比容量,全电池188 Wh/kg的比能量和100次的稳定循环。
+<title>航天器用INR33650电池电解液质量对性能影响研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2166</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2166</guid>
+<description>针对航天器用INR33650锂离子电池,系统探究电解液质量(12~24g)对其性能的影响。通过化成、老化、过充及循环测试,发现电解液质量明显影响放电容量、电压平台及内阻,但对过充安全性能、循环寿命影响较小。电解液质量为16~20g时,电解液充分浸润电极,电性能稳定、循环寿命长、比能量高。电解液质量低于16g时,储气空间增大,部分抵消了电极浸润不足对循环寿命的影响,但过充电池温升较高(31.1℃)。电解液质量增至22~24g(壳体加高5mm)虽可缓冲电极的机械应力、增大储气空间,略微提升循环寿命,但不符合轻量化要求。综合分析,确认INR33650电池最佳电解液质量为16~20g(电解液体积系数为1.31~1.65),为航天器用高比能电池设计提供了技术支撑。
 
-作者：胡文、李柱、刘妍娜、肖亮 | DOI：10.3969/j.issn.1002-087X.2024.08.026 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>胡文</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.026</category>
+作者：吴金伟、檀帅林 | DOI：10.3969/j.issn.1002-087X.2025.10.010</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>吴金伟</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.010</category>
 </item>
 <item>
-<title>冲击环境下锂离子电池损伤特征研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/118</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/118</guid>
-<description>随着高科技电子设备在战场上的广泛应用,军用锂电池在冲击环境下的安全性尤为重要。然而,在实验室中无法还原真实战场环境中的冲击载荷,目前研究仍局限于模拟仿真,缺乏对枪击载荷作用下电池的损伤失效特征的解析。针对上述问题,通过单体电池枪击实验,研究了高比能锂离子电池在冲击载荷下发生热失控的荷电状态(SOC)阈值。结果表明,50% SOC电池未发生热失控,60%以上SOC的电池均发生了不同程度热失控,80%以上SOC的电池发生了伴随爆燃的剧烈热失控。随后对电池残骸进行分析,50%、60%、70% SOC电池在被子弹击穿后还具有完整的形状,而80%、90%、100% SOC电池被完全破坏。上述研究成果可为军用高比能锂电池在冲击载荷下的安全设计提供参考。
+<title>炭黑硫杂质及含量对锂离子电池性能的影响</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2167</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2167</guid>
+<description>采用控制单一变量法,选用4款不同硫含量的炭黑产品,借助扫描电子显微镜法(SEM)、电感耦合等离子体光谱分析法(ICP)、电阻率测试仪、电池检测柜等对炭黑原材料粉末、电极片、电芯进行不同维度的测试分析。结果表明,炭黑产品受原材选型及生产工艺影响,产品含硫量存在较大差异,炉黑产品结构中存在较多的官能团,更易分散,可降低正极片电阻率,也有利于降低电芯直流内阻(DCIR);炭黑硫含量对倍率及高低温性能无显著影响,但是,硫杂质的存在会对比容量、循环性能造成负面影响,尤其在日历寿命方面,硫含量对荷电保持率与容量恢复率的影响呈现出较强的负相关性。该研究结果对高硫炭黑在锂离子电池中的应用提供了参考。
 
-作者：刘源、苏新瑞、张松、王扬卫、高丽红、马壮、吴宇 | DOI：10.3969/j.issn.1002-087X.2024.08.027 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>刘源</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.027</category>
+作者：仲启方、孙延生 | DOI：10.3969/j.issn.1002-087X.2025.10.011</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>仲启方</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.011</category>
 </item>
 <item>
-<title>大容量磷酸铁锂电池热失控行为及测试气氛影响规律研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/119</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/119</guid>
-<description>120 Ah磷酸铁锂电池在惰性气氛下的密封压力舱中进行热失控测试,记录电池本体温度、环境温度,分析产气组分占比,计算电池产气量、排气速率及可燃极限。作为对照,在空气气氛下开展相同条件的实验,以考察不同气氛对电池热失控过程的影响。电池热失控过程经历了“加热温升-开阀排气-热失控-冷却降温”多个阶段。热失控过程中,电池上方环境温度逐渐降低。两种气氛下的电池产气都具有较高的爆炸危险性,与惰性气氛相比,空气气氛下电池温度提高17.6%,热失控持续时间延长14%,产气量增加8.2%。
+<title>电池直冷散热板分区域导热垫设计</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2168</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2168</guid>
+<description>为了满足电池模组的温控要求,提出了一种分区域变导热系数导热垫的设计方案。该方案将电池模组与直冷板间的导热垫划分为三个区域,并采用不同的导热系数,从而提升整体均温性。采用正交实验设计,结合极差分析方法,确定了最优导热系数分配方案。仿真结果表明,相较于采用传统方案,在保证电池模组最高温度处于最佳工作区间的同时,该方案将最大温差从5.8℃降低至4.85℃,有效提升了电池模组的温度均匀性。此外,分析了冷媒质量流量、进口干度和蒸发温度对系统性能的影响。这为动力电池直冷热管理系统的工程设计提供了参考。
 
-作者：李涵、王炎、华剑锋、张西龙、王贺武、卢兰光 | DOI：10.3969/j.issn.1002-087X.2024.08.028 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>李涵</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.028</category>
+作者：康元春、宋博扬 | DOI：10.3969/j.issn.1002-087X.2025.10.012</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>康元春</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.012</category>
 </item>
 <item>
-<title>生物质多孔碳材料用于锂硒电池硒正极载体的研究</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/120</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/120</guid>
-<description>为了解决锂硒电池硒正极在循环过程中由于多硒化物的溶解和体积膨胀导致电池容量快速衰减的问题,利用自然界丰富的生物质通过化学活化制备具有不同孔结构和形貌的多孔碳材料作为硒的负载材料。将米糠用KOH活化处理然后高温炭化制备了介孔碳材料(RBC),孔径主要分布在3.53 nm,并通过熔融扩散法制备了Se/RBC正极材料,RBC对硒提供有效的物理保护,因此Se/RBC正极材料表现出较好的电化学性能,0.5 C下循环200次后比容量仍保持在372 mAh/g,容量保持率为88.0%。进一步使用ZnCl2活化处理花生粕,然后炭化得到了具有微/介孔结构的碳材料(NS-PC),与KOH相比,ZnCl2的腐蚀性小,且碳材料具有杂原子掺杂,因此Se/NS-PC正极在0.5 C下循环500次后比容量高达380 mAh/g,电化学性能优异。
+<title>基于ALA的锂离子电池ESP模型参数辨识</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2169</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2169</guid>
+<description>锂离子电池的电化学模型是目前精度最高的模型,然而当前电化学模型参数辨识面临着参数维度较高以及复杂性强的困难。针对锂离子电池扩展单粒子模型(ESPM)的参数辨识,提出了一种基于人工旅鼠算法(ALA)的多时间尺度参数分组辨识方法。该方法通过将模型参数按照不同时间尺度分组,然后结合不同实验工况分组依次辨识,减少了参数空间维度,简化了参数辨识步骤。实验结果表明该方法参数辨识结果的平均绝对百分误差可以达到0.5%以下,结合ALA算法后可进一步降至0.25%。
 
-作者：周诚、王伟、郭晓蓓、徐鹏、顾欣、吴泽仕、张翼 | DOI：10.3969/j.issn.1002-087X.2024.08.029 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>周诚</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.029</category>
+作者：荆志豪、周忠凯 | DOI：10.3969/j.issn.1002-087X.2025.10.013</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>荆志豪</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.013</category>
 </item>
 <item>
-<title>基于热平衡的废旧锂离子电池回收系统二燃室简化用气量预测</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/121</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/121</guid>
-<description>基于锂离子电池回收过程中的质热平衡计算,依靠Matlab平台,针对物理破碎预处理过程(破碎-热处理-二燃-急冷),根据电池种类、单位时间投料量,以及二燃室相关结构参数计算过程中所需天然气与助燃空气量,为生产过程中工艺参数调节提供理论支持;或根据所提供预计回收量推演二燃室尺寸,为回收过程精准化控制提供基础。
+<title>一种基于线性注意力机制的动力电池低复杂度SOH估计方法</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2170</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2170</guid>
+<description>当前,通过增加模型复杂度来提高电池健康状态(SOH)估计预测精度的技术路线往往会造成较大的计算量,不利于在轻量化的嵌入式设备上使用。针对该问题,提出了一种高效、高精度的SOH估计方法。该方法引入自适应权重多头线性自注意力机制,在降低计算开销的同时,对电池退化过程中的长短期依赖关系进行有效建模;结合深度可分离卷积,实现轻量级的多尺度特征提取;同时利用白鹭群优化算法对模型超参数进行优化,从而进一步提升预测精度与模型鲁棒性。实验结果表明,该方法在多个公开电池数据集上均实现了优异的SOH估计性能,而且相比卷积神经网络(CNN)-Transforme、Transformer,训练时间分别降低了27.30%、10.29%,存储空间分别降低了21.59%、21.80%,具有良好的工程应用前景。
 
-作者：王振宇、郑俊超 | DOI：10.3969/j.issn.1002-087X.2024.08.030 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>王振宇</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.030</category>
+作者：杨世超、赵理 | DOI：10.3969/j.issn.1002-087X.2025.10.014</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>杨世超</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.014</category>
 </item>
 <item>
-<title>基于不同商业化炭黑的PEMFC微孔层的耐腐蚀性能</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/122</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/122</guid>
-<description>反极产生的高电位会对微孔层造成不可逆的碳腐蚀损伤,严重缩短了PEMFC的寿命,因此研究由反极引发的微孔层中的碳腐蚀问题对强化PEMFC耐久性具有重要的科学意义。选择4种不同石墨化程度的商业化炭黑制成微孔层,分析其高电位腐蚀前后的性能。结果表明提高炭黑的石墨化程度、降低其比表面积,腐蚀后GDL表面亲疏水性、表面形貌、孔结构等物理性质的退化程度有所缓解,单电池性能的衰退程度也减轻。四种炭黑的抗腐蚀强度为乙炔黑&gt;XC-72&gt;科琴黑&gt;BP2000,由乙炔黑制备的GDL经过电化学腐蚀后各项物理性质几乎没有退化,单电池性能衰退程度较低。这为开发具有优异抗反极能力的阳极微孔层,提高PEMFC耐久性提供重要的理论依据。
+<title>三种典型硬碳材料产品的性能表征</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2171</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2171</guid>
+<description>为了优化钠离子电池制备及提高硬碳负极材料性能,对主流厂家生产的3种硬碳产品(可乐丽、佰思格及贝特瑞)的形貌、颗粒尺寸、晶体结构、孔洞、压实密度、容量、循环性能、倍率性能、扩散性能等结构及电化学性能进行了分析。结果表明：可乐丽硬碳粒径及比表面积最小,孔径分布最集中,压实密度最高;佰思格硬碳晶体无序度最高;贝特瑞硬碳颗粒及比表面积最大;佰思格、可乐丽及贝特瑞硬碳首次可逆比容量分别为319.0、303.3和301.0mAh/g,且可乐丽硬碳循环250次后的容量保持率及10C下比容量最高,分别为95.7%和232.0mAh/g;电化学反应过程中,可乐丽硬碳易受表面控制,而贝特瑞及佰思格硬碳主要受扩散控制。
 
-作者：刘金鑫、张立昌、谭金婷 | DOI：10.3969/j.issn.1002-087X.2024.08.031 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>刘金鑫</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.031</category>
+作者：夏晶、高源、李枢相、李首毅、高隆、张大奎、张宝磊 | DOI：10.3969/j.issn.1002-087X.2025.10.015</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>夏晶</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.015</category>
 </item>
 <item>
-<title>共晶盐添加剂对NiF2正极材料性能的影响</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/123</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/123</guid>
-<description>氟化镍作为一种新型热电池正极材料,具有电压平台高、理论比容量高、热稳定性好的优点。但是,由于NiF2固有的离子导电特性差,造成其实际的放电性能并不理想。共晶盐是一种常见的正极添加剂,利用其在熔融态下的高离子导电特性,可以降低NiF2正极材料表面电解质离子的扩散阻力,进而提升电化学性能。通过微观结构分析和电性能测试,证明了LiF-LiCl-LiBr共晶盐添加剂可以显著提升NiF2正极的放电性能。通过调整LiF-LiCl-LiBr共晶盐的添加量,实现NiF2正极材料在500 mA/cm2条件下的稳定输出电性能。
+<title>Cu2Se纳米材料的制备及其储钠性能研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2172</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2172</guid>
+<description>近年来,过渡金属硒化物因其丰富的配位方式、较高的理论比容量和低成本在储能领域（如钠离子电池、钾离子电池、超级电容器）受到广泛关注。通过简单的溶剂热法,制备了纳米片状Cu2Se材料,并将其用于钠离子电池负极,结合各种表征手段以及电化学测试对其储钠性能进行了系统研究。实验结果表明,合成的Cu2Se材料在电化学性能方面表现出色,在0.5A/g电流密度下循环200次后,仍保持285.26mAh/g的可逆比容量,其库仑效率接近100%;在2A/g大电流密度下循环1000次后,仍保持258.26mAh/g的可逆比容量,容量保持率达到98.5%。同时,Cu2Se材料也表现出了良好的倍率性能和较低的阻抗。综上所述,Cu2Se纳米材料展现出了优异的储钠性能。
 
-作者：邢永慧、安建民、刘宇飞、原强、白鑫涛 | DOI：10.3969/j.issn.1002-087X.2024.08.032 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>邢永慧</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.032</category>
+作者：郭旭帆、王少兰、刘文飞、何庭龙、兰佳伟、何选盟、马栓 | DOI：10.3969/j.issn.1002-087X.2025.10.016</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>郭旭帆</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.016</category>
 </item>
 <item>
-<title>基于碳/MOFs及其衍生物复合材料在锂硫电池阴极中的应用</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/92</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/92</guid>
-<description>锂硫电池(lithium-sulfur batteries,LSBs)因其理论能量密度高、价格低廉而被认为是一种最具前景的新型电池体系之一。然而,实际应用中存在导电性差、体积易膨胀,以及循环稳定性差等问题。金属有机框架(metal organic frameworks,MOFs)因其高比表面积与孔隙率特性在LSBs中有效抑制硫溶解,提升硫利用率,实现高循环稳定性,而结合导电性优异的碳材料则进一步优化了整体导电性能。因此,基于碳/MOFs及其衍生物的复合物材料在LSBs阴极中的应用成为当前LSBs的研究热点。综述了近年来有关碳/MOFs及其衍生物的复合物材料在LSBs正极材料方面取得的一些研究进展,并对MOFs及其衍生物在LSBs电极中的应用进行了总结和展望。
+<title>N/P比对软包钠离子电池性能的影响</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2173</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2173</guid>
+<description>以O3型Na(NiFeMn)1/3O2 (NFM)为正极材料,硬炭(HC)为负极材料,通过调控正负极面密度参数,设计并制备了不同负极过量系数(N/P比,分别为1.01、1.06、1.10、1.16、1.25)的单层软包钠离子电池。采用三电极技术、恒流充放电和交流阻抗等方法,对其电化学性能进行分析比较。结果表明：当N/P比为1.16时,软包电池综合性能表现最佳,倍率循环测试后,可维持70mAh/g的可逆比容量;0.3C下经过200次循环后,仍保持75mAh/g的可逆比容量,容量保持率高达95.4%;同时,循环后负极材料展现出最优的结构完整性。三电极测试进一步表明：在充放电过程中,N/P比为1.16的体系电压曲线稳定,负极电位始终稳定在0V以上,有效避免了钠枝晶的生成。
 
-作者：辛娜、王亚平、王天鸶、栗欢欢 | DOI：10.3969/j.issn.1002-087X.2024.08.001 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>辛娜</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.001</category>
+作者：张桂芳、周靖渝、陈振磊、时志强 | DOI：10.3969/j.issn.1002-087X.2025.10.017</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>张桂芳</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.017</category>
 </item>
 <item>
-<title>无负极锂金属电池的挑战与发展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/93</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/93</guid>
-<description>无负极锂金属电池因极高的理论容量、能量密度和低成本的优势成为学术热点。但由于铜箔的疏锂性和金属锂的高活性,导致了锂沉积/剥离不均匀,从而产生锂枝晶和锂消耗过快等诸多问题,限制了实际应用。对无负极锂金属电池的优势、挑战以及解决方案进行了全面梳理,从修饰集流体、构筑稳定固态电解质界面(SEI)膜、引入补锂技术以及优化电解液四个改进策略进行了详细论述,并讨论了负极侧影响金属锂沉积/剥离的机制、正极额外锂源的优势以及电解液对无负极锂金属电池可逆性的影响,总结了四种策略的优缺点和未来的发展方向。
+<title>基于GS-LSTM-Attention的钠储能电池荷电状态估计</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2174</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2174</guid>
+<description>储能电池的荷电状态(SOC)具有波动性和非线性等特点,这给准确估计荷电状态带来了困难。为了解决这一问题,提出了一种网格搜索优化的结合注意力机制的长短期记忆网络(GS-LSTM-Attention)模型,通过注意力机制捕捉关键信息,通过网格搜索优化模型的关键超参数。实验结果表明,GS-LSTM-Attention模型在各个工况和各个指标上都优于LSTM模型和LSTM-Attention模型,各个工况下的决定系数(R2)都高于0.91,且在2A工况下,R2高达0.9771,比其它两种模型的R2分别提高了0.120 3和0.0763,均方误差和平均绝对误差也有不同程度的降低,验证了本文模型的高精度和应用价值。
 
-作者：孙培凇、郭玉香、罗大为、程化、丁志玉 | DOI：10.3969/j.issn.1002-087X.2024.08.002 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>孙培凇</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.002</category>
+作者：周刚、戴迎根、方浩、于天剑 | DOI：10.3969/j.issn.1002-087X.2025.10.018</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>周刚</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.018</category>
 </item>
 <item>
-<title>固态锂金属电池正极/电解质界面研究进展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/94</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/94</guid>
-<description>固态锂金属电池以其突出的安全性与高理论比容量成为目前最具发展前景的锂电池技术。在构建高比能固态锂电池体系时,如何较好地解决正极与固体电解质之间的界面问题以及二者之间的兼容性,是高安全性和高比能量固态锂电池技术的痛点之一。通过对固体电解质膜机械特性改性、正极/电解质界面特性改性及其一体化制备技术、界面理论计算等介绍,总结综述了如优化固态电解质与正极材料的物理接触、加强正极/电解质渗透性、改善界面兼容性和正极/电解质固体界面相构建等正极/电解质界面改性技术进展情况,并对固态锂金属电池界面改性技术的发展趋势做了展望。
+<title>NiCoLDH@超小尺寸石墨烯纳米片复合材料制备及其电化学性能</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2175</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2175</guid>
+<description>通过Fe3+/Fe2+离子介导的光催化“剪切”技术,制备了超小尺寸石墨烯纳米片,并以此为基底,原位生长阵列结构NiCo双金属氢氧化物。超小石墨烯基底不仅显著增强了体系导电性,同时其空间限域效应有效抑制了材料的团聚,暴露出了丰富的电化学活性位点。电化学测试表明,该复合材料的电子及离子传输性能均得到了显著优化,在1A/g电流密度下展现出281.3mAh/g的高质量比容量。以该材料为正极,组装得到的非对称超级电容器在5A/g大电流密度下循环10000次后仍具有88.91%的电容保持率,展现出良好的循环稳定性。
 
-作者：王冠华、张宇航、刘峰、李德平、吴禹翰 | DOI：10.3969/j.issn.1002-087X.2024.08.003 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>王冠华</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.003</category>
+作者：黄斌 | DOI：10.3969/j.issn.1002-087X.2025.10.019</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>黄斌</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.019</category>
 </item>
 <item>
-<title>蒙脱土基材料在锂金属电池中的应用研究进展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/95</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/95</guid>
-<description>锂金属电池作为下一代高能量密度电池的代表,近年来受到了广泛的关注和研究。然而,锂金属电池的商业化应用依然面临着重大的挑战,如锂枝晶的不可控生长和电解质界面稳定性差导致电池的循环性能较差,甚至引发严重的安全问题。蒙脱土因其独特的结构,大的比表面积以及良好的热稳定性,有望用于锂金属电池中来提高其电化学性能。因此,在锂金属电池中引入蒙脱土基材料被认为是解决上述问题最有效的方法之一。综述了用于高性能锂金属电池的蒙脱土基材料、改性策略等相关研究进展,并对其未来发展进行了展望。
+<title>MoS2基复合纳米材料的制备及其电化学性能研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2176</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2176</guid>
+<description>采用水热法制备出了花簇状结构的MoS2,并在氩气氛围中对其进行煅烧处理,煅烧温度选定为600、700、800和900℃。结果表明,随着煅烧温度的适当提高,模板F127的碳化分解使MoS2的颗粒外包覆一层薄碳层,得到MoS2/C复合材料。同时,高温煅烧使MoS2粒径变小,分布均匀,结晶程度提高。在MoS2和薄碳层的协同作用下,电化学性能有所提升。根据电化学测试结果,800℃下煅烧处理后得到的MoS2/C复合材料电化学性能最佳,在1A/g的电流密度下比电容高达335.4 F/g。选用该复合材料构筑了一种全对称的超级电容器,进行电化学测试,结果表明,该超级电容器展现出了较高的比能量(16.13Wh/kg)和比功率(6000W/kg),也展现出了优异的倍率性能和循环稳定性,在经过4000次充放电后,电容保持率为92%。这说明该方法制备的MoS2/C复合材料可以作为超级电容器的电极材料,有助于提升超级电容器的电化学性能。
 
-作者：贺明亮、邢艺博、裴依飞、柳勇 | DOI：10.3969/j.issn.1002-087X.2024.08.004 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>贺明亮</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.004</category>
+作者：张梦琦、蒲国宏、张军、欧阳丽霞 | DOI：10.3969/j.issn.1002-087X.2025.10.020</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>张梦琦</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.020</category>
 </item>
 <item>
-<title>锂金属电池三维集流体设计研究进展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/96</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/96</guid>
-<description>锂金属因其高理论容量,在能量储存领域极具潜力。然而,锂金属电池中锂金属不均匀沉积产生的锂枝晶,可能导致电池短路并引发安全问题,限制了其目前的实际应用。三维集流体因具有高比表面积和大量亲锂位点,通过动力学原理控制锂金属沉积,从而降低局部电流密度,提高锂离子传输速度和金属成核速率。从锂金属电池中金属基、碳基、复合材料三维集流体及其改性等方面,综述了近年来锂金属电池三维集流体领域的最新研究进展,并对领域内需要解决的问题和未来发展方向进行了展望。
+<title>银杏果壳基多孔碳材料的制备及储锌特性研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2177</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2177</guid>
+<description>碳材料作为锌离子混合电容器最常用的正极材料,对器件性能至关重要。以银杏果壳为原料,通过预碳化-KOH活化两步热解法成功制备了三维多孔碳材料。通过扫描电子显微镜、X射线衍射仪、电化学工作站等对材料的形貌特征、微观结构以及电化学性能进行了分析。结果表明,所制备的银杏果壳基碳材料具有相互连通孔道结构的3D块状结构,以及微孔为主同时具有一定量介孔/大孔的层次孔结构。所组装的锌离子混合电容器在比功率为203.39W/kg时,能输出高达189.83Wh/kg的比能量,并且在比功率为11172.41W/kg时,仍能保持106.76Wh/kg的比能量。
 
-作者：张琳曼、沈玉玺、张裕、武朋磊、李悦明 | DOI：10.3969/j.issn.1002-087X.2024.08.005 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>张琳曼</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.005</category>
+作者：胡燕辉、孙雅怡、王右军、李欣、盛喆 | DOI：10.3969/j.issn.1002-087X.2025.10.021</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>胡燕辉</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.021</category>
 </item>
 <item>
-<title>锂碳复合材料研究进展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/97</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/97</guid>
-<description>金属锂具有较高的理论比容量和较低的密度,将其作为负极材料,电池将获得较高的能量密度。然而,在实际应用中受不可控的锂枝晶、非活性锂的形成和积累、锂的体积膨胀及不稳定的固体电解质膜等因素的影响,限制了金属锂的商业化应用。将金属锂与碳材料复合制备锂碳材料可有效缓解上述问题。锂碳复合材料包括锂-石墨烯复合材料、锂-石墨复合材料、锂-碳纤维复合材料和锂-碳纳米管复合材料等。分类介绍了锂碳复合材料及其制备方法和电化学性能,并指出每类锂碳复合材料的优势和存在的问题,最后展望了未来锂碳材料的发展方向。
+<title>铁铬电池用MnOx活性石墨毡电极及其性能研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2178</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2178</guid>
+<description>为提高铁铬电池用石墨毡电极的电化学性能,利用高温固相反应法对石墨毡进行活化处理,研究了MnOx掺杂工艺对石墨毡性能的影响,以及MnOx活化后石墨毡作为铁铬电池电极的性能。结果表明,高温固相反应法制备的MnOx活性石墨毡电极比表面积增大、亲液性改善;电化学反应过程中的氧化还原峰电流值提高、电荷转移电阻降低;在120mA/cm2电流密度下,其铁铬电池的电压效率和能量效率最高可以达到96.22%、84.56%,比石墨毡(GF)分别提高4.11%、15.01%。本方法操作简便、易于工业化,为铁铬电池进一步商业化应用提供了新思路。
 
-作者：王维宙、陈子婵、孔德钰、郇庆娜、孙兆勇、陈强 | DOI：10.3969/j.issn.1002-087X.2024.08.006 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>王维宙</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.006</category>
+作者：赫赛龙、白家骏、陈娜、李宗彬、王立强 | DOI：10.3969/j.issn.1002-087X.2025.10.022</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>赫赛龙</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.022</category>
 </item>
 <item>
-<title>氟化碳(CFx)材料在锂原电池中的研究进展与应用</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/98</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/98</guid>
-<description>CFx作为一种重要的正极材料,在锂原电池中具有高能量密度、长贮存寿命和优异的安全性等优点。近年来,研究人员通过研究Li/CFx的工作机理,揭示了CFx材料目前存在的问题,并针对这些问题进行了一系列的改性处理,如等离子体处理、表面包覆、原子掺杂等。此外,研究人员还通过表面脱氟、纳米尺度工程等手段,改变表面结构从而提升导电性和锂离子传输速率,进一步提高了其能量密度。这些研究成果为CFx在锂原电池中的应用提供了新的思路和途径。主要介绍了Li/CFx电池的工作机理及CFx材料目前存在的问题,针对CFx材料的改性方法做了总结分析,并对Li/CFx电池在航空航天、国防军事等领域的应用做了详细介绍和展望。
+<title>基于全钒液流电池模拟的正负极浓度失衡研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2179</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2179</guid>
+<description>针对全钒液流电池长期循环中正负极电解液浓度失衡引发的电压效率衰减问题,基于COMSOL Multiphysics仿真软件,构建能斯特-普朗克方程与三次电流分布模块耦合的二维多物理场模型,解析浓度失衡-过电位分布-极化机制的动态关联。研究表明,浓度失衡导致电极入口5mm处电化学反应电流密度最大,诱发负极近膜侧局部放电过电位高达0.11V,且放电工况下该区域过电位较充电过程增加0.019V。在以正极为动力学约束的钒电池电化学反应中,浓度失衡导致充电时隔膜内H⁺浓度下降,使正极活化极化为主导。放电过程中膜内H⁺浓度随失衡加剧增大,进而增大负极的浓差极化。高电流密度下,沿电解液流动方向的浓度梯度明显增大,负极浓差极化增大导致电压效率最大衰减19.35%。本研究结果可为电解液使用策略研究及运行参数调整提供指导。
 
-作者：张洋、张雅婷、张泽峰、王九洲、付甜甜 | DOI：10.3969/j.issn.1002-087X.2024.08.007 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>张洋</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.007</category>
+作者：林永健、韩子娇、谢冰、胡姝博、李爱魁 | DOI：10.3969/j.issn.1002-087X.2025.10.023</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>林永健</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.023</category>
 </item>
 <item>
-<title>锂原电池的研究与发展</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/99</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/99</guid>
-<description>近年来,随着新能源汽车的蓬勃发展和逐步部署,锂离子电池(LIB)引起了研究者越来越多的关注。与蓬勃发展的锂电池相比,锂原电池在比能量和贮存性能方面具有优势,通常应用于医疗植入、航空航天和军事等特殊领域。鉴于此,综述了锂原电池的分类和基本原理。同时,基于现有锂原电池各类体系,综述了通过材料纳米化、表面处理及工艺优化设计等多种手段提升其电池性能的研究进展。最后,对后续发展进行了展望,现有电池体系的深入研究有助于挖掘出电池高功率特性潜力,并推动该领域的进一步发展。
+<title>无空穴传输层CsGeI3钙钛矿电池的性能模拟研究</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2180</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2180</guid>
+<description>无铅CsGeI3钙钛矿材料由于其较小的空穴有效质量等特性展现出良好的空穴传输潜力。这为进一步简化钙钛矿太阳电池结构、降低制作成本提供了新的可能性。对无空穴传输层CsGeI3钙钛矿太阳电池进行了电学仿真。通过对吸光层进行梯度掺杂的方式提升了器件的性能,并探讨了掺杂浓度梯度、平均掺杂浓度、子层数量等关键因素对太阳电池性能的影响。研究发现,梯度掺杂可以有效扩展吸收层中的内建电场,促进光生载流子的分离和传输,仅需两层子层即能实现理想的掺杂效果。同时,适当优化吸收层的电子亲和能和背电极功函数可进一步提升电池的性能。优化后的电池光电转换效率可从4.17%提升至16.9%。这为高效无空穴传输层钙钛矿电池的实验制备提供了新的思路。
 
-作者：张遥、黄振锵、张泽峰、张洋、付甜甜 | DOI：10.3969/j.issn.1002-087X.2024.08.008 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>张遥</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.008</category>
+作者：黄孝坤 | DOI：10.3969/j.issn.1002-087X.2025.10.024</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>黄孝坤</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.024</category>
 </item>
 <item>
-<title>低温锂离子电池的动力学挑战及解决策略</title>
-<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/100</link>
-<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/100</guid>
-<description>锂离子电池(LIB)应用领域广泛,但其在低温条件下容量、倍率和寿命等指标严重下降,极大限制了LIB在低温领域的应用。造成LIB低温性能差的因素有很多,其中发生在电极/电解质界面附近的微观过程,特别是低温下固态电解质界面(SEI)附近锂离子(Li+)脱溶剂化能垒增大以及Li+通过SEI的缓慢传输对LIB的低温性能起着决定性作用。因此,低温电解液的改进与发展对低温LIB的进一步应用具有重要意义。从限制低温LIB动力学的因素着手,分析其低温速控步骤,并探讨了溶剂、盐、添加剂在不同电池体系中改善低温性能的机制和规律,期望从电解液设计的角度为下一代低温LIB的研究提供借鉴。
+<title>基于MVMD-BKA-Transformer的短期光伏功率预测</title>
+<link>https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2181</link>
+<guid isPermaLink="true">https://manu70.magtech.com.cn/dyjs/CN/abstract/article/1002-087X/2181</guid>
+<description>针对传统分解预测方法忽略多元气象因素分解时自身在时域及频域上的耦合关系,及Transformer训练时间长、学习效率低等问题,提出基于多元变分模态分解(MVMD)和黑翅鸢优化算法(BKA)改进的Transformer的短期光伏功率预测方法。利用K-means算法,根据辐照度将数据分类为a类和b类,并使用MVMD将多元气象因素及光伏功率分解为频率对齐的多元本征模态函数,保留原始序列耦合性的基础上,提高气象因素的平稳性。针对多元本征模态函数,分别构建BKA改进过的Transformer预测模型。选用澳大利亚沙漠知识太阳能中心(DKASC)的数据集进行验证与对比。实验仿真结果显示,提出的模型各项误差指标表现最优,具有较高的预测精度。
 
-作者：段佳月、陈金秀、张晋豪、王芳芳、赵予生、夏威、孔龙 | DOI：10.3969/j.issn.1002-087X.2024.08.009 | 发布日期：2024-08-20</description>
-<pubDate>Tue, 20 Aug 2024 00:00:00 +0800</pubDate>
-<dc:creator>段佳月</dc:creator>
-<category>10.3969/j.issn.1002-087X.2024.08.009</category>
+作者：黄瑞承、成燕、查航伟、董国鹏 | DOI：10.3969/j.issn.1002-087X.2025.10.025</description>
+<pubDate>Fri, 11 Dec 2026 00:29:56 +0800</pubDate>
+<dc:creator>黄瑞承</dc:creator>
+<category>10.3969/j.issn.1002-087X.2025.10.025</category>
 </item>
 </channel>
 </rss>
