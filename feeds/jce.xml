@@ -5,7 +5,7 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:16:23 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 11:00:00 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Exploring Chemical Reactions through Basic Conceptions: A Classroom Activity Based on “Grundvorstellungen”</title>
@@ -294,17 +294,6 @@
 <category>10.1021/acs.jchemed.5c00721</category>
 </item>
 <item>
-<title>A Course-Based Undergraduate Research Experience in Nonaqueous Redox Flow Battery Chemistry</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01387</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01387</guid>
-<description>Abstract Teaching electrochemistry well requires conceptual understanding, practical experience with measurement and analysis, and opportunities to apply both to a real electrochemical problem. We developed a course-based undergraduate research experience (CURE) in which students investigated metal acetylacetonate complexes as candidates for nonaqueous redox flow batteries (NARFBs). Students began with a shared investigation of Fe(acac)3 before working in teams to select, prepare, characterize, and electrochemically evaluate candidate complexes. Teams used primary literature, experimental results, and practical constraints to defend a final NARFB design recommendation. Structured discussions provided opportunities to troubleshoot results and revise experimental plans as the work progressed. The project was implemented across two course offerings with 29 students. Assessment results supported learning across all eight outcomes, with the strongest evidence for research planning, integration of experimental evidence, and scientific communication. Student reflections emphasized the value of open-ended work, iteration, and ownership.
-
-作者：Duran Karla、Patel Dhvani、Fahrenkrug Eli | DOI：10.1021/acs.jchemed.6c01387 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Duran Karla</dc:creator>
-<category>10.1021/acs.jchemed.6c01387</category>
-</item>
-<item>
 <title>Electrochemical Production of High-Purity Hydrogen Peroxide: An Undergraduate Laboratory Experiment Using a Molecular Catalyst</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c00278</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00278</guid>
@@ -314,6 +303,17 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Jiang Qiu</dc:creator>
 <category>10.1021/acs.jchemed.6c00278</category>
+</item>
+<item>
+<title>A Course-Based Undergraduate Research Experience in Nonaqueous Redox Flow Battery Chemistry</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01387</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01387</guid>
+<description>Abstract Teaching electrochemistry well requires conceptual understanding, practical experience with measurement and analysis, and opportunities to apply both to a real electrochemical problem. We developed a course-based undergraduate research experience (CURE) in which students investigated metal acetylacetonate complexes as candidates for nonaqueous redox flow batteries (NARFBs). Students began with a shared investigation of Fe(acac)3 before working in teams to select, prepare, characterize, and electrochemically evaluate candidate complexes. Teams used primary literature, experimental results, and practical constraints to defend a final NARFB design recommendation. Structured discussions provided opportunities to troubleshoot results and revise experimental plans as the work progressed. The project was implemented across two course offerings with 29 students. Assessment results supported learning across all eight outcomes, with the strongest evidence for research planning, integration of experimental evidence, and scientific communication. Student reflections emphasized the value of open-ended work, iteration, and ownership.
+
+作者：Duran Karla、Patel Dhvani、Fahrenkrug Eli | DOI：10.1021/acs.jchemed.6c01387 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Duran Karla</dc:creator>
+<category>10.1021/acs.jchemed.6c01387</category>
 </item>
 <item>
 <title>Development of a Portable 3D-Printed Fluorescence Imager for Student-Centered Learning in an Open-Lab Course</title>
