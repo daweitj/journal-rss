@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>期刊 RSS 订阅源</title>
-    <dateCreated>Mon, 23 Nov 2026 16:00:00 +0800</dateCreated>
+    <dateCreated>Fri, 11 Dec 2026 12:15:00 +0800</dateCreated>
   </head>
   <body>
     <outline text="期刊论文" title="期刊论文">
@@ -28,6 +28,16 @@
       <outline type="rss" text="焊接学报" title="焊接学报" xmlUrl="https://daweitj.github.io/journal-rss/feeds/hjxb.xml" description="哈尔滨焊接研究所 · 每日更新"/>
       <outline type="rss" text="金属热处理" title="金属热处理" xmlUrl="https://daweitj.github.io/journal-rss/feeds/jsrcl.xml" description="每日更新"/>
       <outline type="rss" text="理化检验-物理分册" title="理化检验-物理分册" xmlUrl="https://daweitj.github.io/journal-rss/feeds/lhjywlfc.xml" description="上海材料研究所 · 每日更新"/>
+      <outline type="rss" text="Science China Mathematics" title="Science China Mathematics" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scm.xml" description="中国科学·数学(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science China Physics, Mechanics &amp; Astronomy" title="Science China Physics, Mechanics &amp; Astronomy" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scpma.xml" description="中国科学·物理力学天文(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science China Chemistry" title="Science China Chemistry" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scc.xml" description="中国科学·化学(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science China Life Sciences" title="Science China Life Sciences" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scls.xml" description="中国科学·生命科学(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science China Earth Sciences" title="Science China Earth Sciences" xmlUrl="https://daweitj.github.io/journal-rss/feeds/sces.xml" description="中国科学·地球科学(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science China Technological Sciences" title="Science China Technological Sciences" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scets.xml" description="中国科学·技术科学(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science China Information Sciences" title="Science China Information Sciences" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scis.xml" description="中国科学·信息科学(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science China Materials" title="Science China Materials" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scmats.xml" description="中国科学·材料科学(英文) · Crossref · 每日更新"/>
+      <outline type="rss" text="Science Bulletin" title="Science Bulletin" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scibulletin.xml" description="科学通报(英文) · Elsevier/Crossref · 每日更新"/>
+      <outline type="rss" text="科学通报" title="科学通报" xmlUrl="https://daweitj.github.io/journal-rss/feeds/csb-cn.xml" description="科学通报(中文) · Crossref · 每日更新"/>
     </outline>
   </body>
 </opml>
