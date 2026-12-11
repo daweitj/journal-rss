@@ -1,10 +1,341 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel>
-<title>Science China Life Sciences — 最新论文</title><link>https://api.crossref.org/journals/1674-7305/works</link><description>Science China Life Sciences（ISSN 1674-7305）最新收录论文，数据来自 Crossref 元数据。</description><language>en</language><lastBuildDate>Fri, 11 Dec 2026 12:05:00 +0800</lastBuildDate><ttl>360</ttl>
-<item><title>Comparative renal effectiveness of novel oral anticoagulants versus warfarin in adults with chronic kidney disease</title><link>https://doi.org/10.1007/s11427-026-3457-1</link><guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3457-1</guid><description>作者：Yang Yuqi、Zha Linjun、Li Qian 等 | DOI：10.1007/s11427-026-3457-1</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Fighting vulvovaginal candidiasis from pathogen-targeted therapy to vaginal microbiome homeostasis</title><link>https://doi.org/10.1007/s11427-026-3628-6</link><guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3628-6</guid><description>作者：Liao Hong、Wang Shaopu | DOI：10.1007/s11427-026-3628-6</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Macrophage GSDMD-mediated galectin-1 activates fibroblast NOX4 to promote pulmonary fibrosis</title><link>https://doi.org/10.1007/s11427-026-3483-1</link><guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3483-1</guid><description>作者：Wang Jiaxin、Song Meiyue、Wang Xue 等 | DOI：10.1007/s11427-026-3483-1</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Three-dimensional genome dynamics in development, aging, and disease</title><link>https://doi.org/10.1007/s11427-026-3650-0</link><guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3650-0</guid><description>作者：Yang Tao、Li Penghui、Su Kang 等 | DOI：10.1007/s11427-026-3650-0</description><pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Chromosome-level landscape genomics of the endangered epiphyte Phalaenopsis zhejiangensis</title><link>https://doi.org/10.1007/s11427-026-3447-4</link><guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3447-4</guid><description>作者：Lin Shengnan、Chen Xingyu、Peng Dan 等 | DOI：10.1007/s11427-026-3447-4</description><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>MTA drives CD8+ T cell exhaustion via activation of Notch pathway in MTAP-deficient tumors</title><link>https://doi.org/10.1007/s11427-026-3539-5</link><guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3539-5</guid><description>作者：Ge Minmin、Li Wenhui、Han Chenfeng 等 | DOI：10.1007/s11427-026-3539-5</description><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate></item>
-</channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Science China Life Sciences — 最新论文</title>
+<link>https://www.scichina.com/</link>
+<description>Science China Life Sciences（ISSN 1674-7305）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
+<language>en</language>
+<lastBuildDate>Sat, 12 Dec 2026 02:13:25 +0800</lastBuildDate>
+<ttl>360</ttl>
+<item>
+<title>Comparative renal effectiveness of novel oral anticoagulants versus warfarin in adults with chronic kidney disease: real-world evidence from target trial emulation study</title>
+<link>https://doi.org/10.1007/s11427-026-3457-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3457-1</guid>
+<description>
+
+作者：Yang Yuqi、Zha Linjun、Li Qian、Long Yanjun、Yuan Jing、Hou Fanfan、Zha Yan | DOI：10.1007/s11427-026-3457-1 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yang Yuqi</dc:creator>
+<category>10.1007/s11427-026-3457-1</category>
+</item>
+<item>
+<title>Fighting vulvovaginal candidiasis from pathogen-targeted therapy to vaginal microbiome homeostasis</title>
+<link>https://doi.org/10.1007/s11427-026-3628-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3628-6</guid>
+<description>
+
+作者：Liao Hong、Wang Shaopu | DOI：10.1007/s11427-026-3628-6 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liao Hong</dc:creator>
+<category>10.1007/s11427-026-3628-6</category>
+</item>
+<item>
+<title>Macrophage GSDMD-mediated galectin-1 activates fibroblast NOX4 to promote pulmonary fibrosis</title>
+<link>https://doi.org/10.1007/s11427-026-3483-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3483-1</guid>
+<description>
+
+作者：Wang Jiaxin、Song Meiyue、Wang Xue、Liu Yi、Wang Jixin、Bai Lu、Cui Siwen、Wang Aijia | DOI：10.1007/s11427-026-3483-1 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Jiaxin</dc:creator>
+<category>10.1007/s11427-026-3483-1</category>
+</item>
+<item>
+<title>Three-dimensional genome dynamics in development, aging, and disease</title>
+<link>https://doi.org/10.1007/s11427-026-3650-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3650-0</guid>
+<description>
+
+作者：Yang Tao、Li Penghui、Su Kang、He Yuancong、Ding Junjun | DOI：10.1007/s11427-026-3650-0 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yang Tao</dc:creator>
+<category>10.1007/s11427-026-3650-0</category>
+</item>
+<item>
+<title>Chromosome-level landscape genomics of the endangered epiphyte Phalaenopsis zhejiangensis reveals above- and below-ground adaptive evolution and symbiotic restructuring</title>
+<link>https://doi.org/10.1007/s11427-026-3447-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3447-4</guid>
+<description>
+
+作者：Lin Shengnan、Chen Xingyu、Peng Dan、Liu Huazheng、Wang Jie、Li Huayang、Wang Fuhua、Wang Xiaoyang | DOI：10.1007/s11427-026-3447-4 | 类型：journal-article</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Lin Shengnan</dc:creator>
+<category>10.1007/s11427-026-3447-4</category>
+</item>
+<item>
+<title>MTA drives CD8+ T cell exhaustion via activation of Notch pathway in MTAP-deficient tumors</title>
+<link>https://doi.org/10.1007/s11427-026-3539-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3539-5</guid>
+<description>
+
+作者：Ge Minmin、Li Wenhui、Han Chenfeng、Wang Wenjun、Ni Minju、Li Shicheng、Ma Kaili、Liu Xiaowei | DOI：10.1007/s11427-026-3539-5 | 类型：journal-article</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ge Minmin</dc:creator>
+<category>10.1007/s11427-026-3539-5</category>
+</item>
+<item>
+<title>Differential roles of calpain isoforms in paclitaxel-induced neuropathic pain: linking TRPV4 signaling and synaptic dysfunction</title>
+<link>https://doi.org/10.1007/s11427-026-3587-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3587-4</guid>
+<description>
+
+作者：Chen Shao-Xia、Zhang Ya-Ning、Gai Gao-Cheng、Li Qiao-Yun、Liu Qing-Bin、Cao Xu-Qin、You Jia-Qi、Xiang Qiu-Ling | DOI：10.1007/s11427-026-3587-4 | 类型：journal-article</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Shao-Xia</dc:creator>
+<category>10.1007/s11427-026-3587-4</category>
+</item>
+<item>
+<title>ENHO promotes triple-negative breast cancer progression via cholesterol biosynthesis</title>
+<link>https://doi.org/10.1007/s11427-025-3322-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-025-3322-9</guid>
+<description>
+
+作者：He Li-Hua、Gong Yue、Shao Zhi-Ming、Shen Minhong、Jiang Yi-Zhou | DOI：10.1007/s11427-025-3322-9 | 类型：journal-article</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>He Li-Hua</dc:creator>
+<category>10.1007/s11427-025-3322-9</category>
+</item>
+<item>
+<title>Intraspecific variation in arbuscular mycorrhizal fungal strains differentially affects hyphosphere bacterial community composition and function under contrasting soil management practices</title>
+<link>https://doi.org/10.1007/s11427-026-3415-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3415-9</guid>
+<description>Abstract Arbuscular mycorrhizal (AM) fungi are widespread and functionally important microorganisms whose hyphae connect plant roots with hyphospheric bacteria, forming a cross-kingdom continuum among plants, AM fungi, and bacteria. While AM fungi are well known to influence soil bacterial communities, the extent to which strains within a single AM fungal species modulate hyphospheric microbial assemblages, their functional potential, and associated plant responses remains poorly understood. Using soils from a long-term field experiment under organic and conventional farming systems, we investigated how AM fungi regulate tripartite interactions within the continuum and compared the functional strengths of multiple strains of Rhizophagus irregularis and the closely related species R. intraradices . Although all AM fungi exerted a consistently positive influence on bacterial communities and their functional profiles, they differed in the strength and specificity of these effects, primarily through preferentially influencing core bacterial taxa. These strain-dependent responses included variable enrichment of bacteria involved in organic carbon/nitrogen decomposition and organic phosphorus mineralization, as well as differences in the recruitment of nodulating bacteria and their hyphae-mediated migration toward legume roots, collectively promoting nodulation, plant nutrient acquisition, and continuum stability. These strain-associated differences were amplified in soils cultivat
+
+作者：Duan Shilong、Calonne-Salmon Maryline、Zhang Lin、Declerck Stéphane | DOI：10.1007/s11427-026-3415-9 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Duan Shilong</dc:creator>
+<category>10.1007/s11427-026-3415-9</category>
+</item>
+<item>
+<title>Opportunities for the development of Connectivity Map in the context of artificial intelligence</title>
+<link>https://doi.org/10.1007/s11427-025-3489-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-025-3489-8</guid>
+<description>
+
+作者：Zhou Yingxin、Cao Junxian、Deng Shiwen、Li Caifeng、Chen Peng、Yang Hongjun | DOI：10.1007/s11427-025-3489-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhou Yingxin</dc:creator>
+<category>10.1007/s11427-025-3489-8</category>
+</item>
+<item>
+<title>RNA therapeutics expanded: recent advances and emerging platforms</title>
+<link>https://doi.org/10.1007/s11427-026-3506-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3506-y</guid>
+<description>Abstract RNA therapeutics have undergone substantial expansion in recent years, building upon the clinical success of mRNA vaccines. Key advances include antibody-oligonucleotide conjugates (AOCs) for improved extrahepatic delivery, personalized mRNA vaccines for oncology and HIV, in vivo mRNA-based CAR T-cell engineering, and programmable RNA editing platforms that enable precise and reversible transcript correction. These developments highlight the versatility of RNA-based approaches, which combine target specificity with relatively rapid design and manufacturing cycles, offering potential utility across oncology, infectious diseases, genetic disorders, and autoimmune conditions. Integration of artificial intelligence and machine learning is further accelerating progress in delivery optimization and target prediction. This review provides an update on recent technological and clinical developments in RNA therapeutics, with emphasis on emerging platforms and the translational challenges that remain to be addressed.
+
+作者：Zhang Caroline、Zhang Biliang | DOI：10.1007/s11427-026-3506-y | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Caroline</dc:creator>
+<category>10.1007/s11427-026-3506-y</category>
+</item>
+<item>
+<title>Insights into overcoming translational bottlenecks of natural products for Alzheimer’s disease therapy</title>
+<link>https://doi.org/10.1007/s11427-026-3612-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3612-7</guid>
+<description>
+
+作者：Liu Huijie、Li Miao、Sailike Mulideer、Li Xiao、Zhang Aiqin、Shen Gangyi | DOI：10.1007/s11427-026-3612-7 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Huijie</dc:creator>
+<category>10.1007/s11427-026-3612-7</category>
+</item>
+<item>
+<title>Associations of genetic polymorphisms with efficacy of 0.01% atropine eye drops for myopia control</title>
+<link>https://doi.org/10.1007/s11427-026-3563-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3563-8</guid>
+<description>
+
+作者：Wei Shifei、Wang Siyu、An Wenzai、Xing Shilai、Yu Xiaoguang、Wang Ningli、Li Shi-Ming | DOI：10.1007/s11427-026-3563-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wei Shifei</dc:creator>
+<category>10.1007/s11427-026-3563-8</category>
+</item>
+<item>
+<title>Pro-tumorigenic niche in lung cancer is centered on transitional progenitor-like cells regulated by the KRAS-mTOR/ribosome-p53 axis</title>
+<link>https://doi.org/10.1007/s11427-026-3540-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3540-y</guid>
+<description>
+
+作者：Zhu Kangyi、Xia Zhuolan、Liu Zitao、Wang Xiao、Qin Yan | DOI：10.1007/s11427-026-3540-y | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhu Kangyi</dc:creator>
+<category>10.1007/s11427-026-3540-y</category>
+</item>
+<item>
+<title>Single-cell profiling identifies a gene module that predicts osteosarcoma prognosis in Chinese patients</title>
+<link>https://doi.org/10.1007/s11427-025-3410-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-025-3410-3</guid>
+<description>
+
+作者：Li Qianchen、Zang Jie、Sun Yi、Cheng Yaning、Zhan Jun、Zhu Chaoyang、Ren Ting-Ting、Tang Xiaodong | DOI：10.1007/s11427-025-3410-3 | 类型：journal-article</description>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Qianchen</dc:creator>
+<category>10.1007/s11427-025-3410-3</category>
+</item>
+<item>
+<title>An Editable-Oncopig platform for spatiotemporal tumor induction and iterative gene editing</title>
+<link>https://doi.org/10.1007/s11427-026-3476-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3476-3</guid>
+<description>
+
+作者：Hou Naipeng、Huang Jinfeng、Duan Xiaoyue、Yu Zhuoying、Chen Wenwen、Liu Ling、Gao Fei、Du Xuguang | DOI：10.1007/s11427-026-3476-3 | 类型：journal-article</description>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Hou Naipeng</dc:creator>
+<category>10.1007/s11427-026-3476-3</category>
+</item>
+<item>
+<title>Beyond GPX4: GPX1-OSBPL8 defines an ER phosphatidic acid checkpoint for noncanonical ferroptosis</title>
+<link>https://doi.org/10.1007/s11427-026-3474-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3474-6</guid>
+<description>
+
+作者：Chen Yaqin、Xiang Rong | DOI：10.1007/s11427-026-3474-6 | 类型：journal-article</description>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Yaqin</dc:creator>
+<category>10.1007/s11427-026-3474-6</category>
+</item>
+<item>
+<title>SesbaniaOmics: an integrated multi-omics database for functional genomics and abiotic stress research in Sesbania species</title>
+<link>https://doi.org/10.1007/s11427-026-3647-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3647-1</guid>
+<description>
+
+作者：Tian Dongmei、Luo Haofei、Huang Yuhan、Jia Yajun、Xiong Ziwen、Wu Xuedan、Luo Lilan、Guo Xueying | DOI：10.1007/s11427-026-3647-1 | 类型：journal-article</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tian Dongmei</dc:creator>
+<category>10.1007/s11427-026-3647-1</category>
+</item>
+<item>
+<title>Targeting Hif1a/Trpv2: quercetin suppresses inflammatory myeloid cell activation induced by spinal cord injury and its underlying mechanisms</title>
+<link>https://doi.org/10.1007/s11427-025-3361-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-025-3361-y</guid>
+<description>
+
+作者：Du Jiawei、Lv Yigang、Chen Junyu、Song Jiajun、Zhou Hengxing、Zhang Di、Feng Shiqing | DOI：10.1007/s11427-025-3361-y | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Du Jiawei</dc:creator>
+<category>10.1007/s11427-025-3361-y</category>
+</item>
+<item>
+<title>Efficient base editing in spermatogonial stem cells enables the establishment of a PSEN1M146V mutant tree shrew model</title>
+<link>https://doi.org/10.1007/s11427-026-3430-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3430-y</guid>
+<description>
+
+作者：Bi Rui、Li Lin、Duan Jun-Yi、Ma Yu-Hua、Kang Wei-Bo、Xie Lan-Ping、Li Yu、Zhang Deng-Feng | DOI：10.1007/s11427-026-3430-y | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bi Rui</dc:creator>
+<category>10.1007/s11427-026-3430-y</category>
+</item>
+<item>
+<title>Huangjing fructose-fructan composite: rethinking fructose in its carbohydrate context</title>
+<link>https://doi.org/10.1007/s11427-026-3577-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3577-7</guid>
+<description>
+
+作者：Shi Yan、Si Dun、Chen Donghong、Jiang Jianchun、Si Jinping | DOI：10.1007/s11427-026-3577-7 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shi Yan</dc:creator>
+<category>10.1007/s11427-026-3577-7</category>
+</item>
+<item>
+<title>Cisplatin sensitizes triple-negative breast cancers to anti-PD-L1 immunotherapy and inhibits RNFT1-mediated lysosomal degradation of PD-L1</title>
+<link>https://doi.org/10.1007/s11427-025-3482-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-025-3482-y</guid>
+<description>
+
+作者：Chu Jiahui、Mei Jie、Zhang Yifan、Li Xingwang、Yang Kai、Zhao Shuhan、Li Ao、Sun Yanting | DOI：10.1007/s11427-025-3482-y | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chu Jiahui</dc:creator>
+<category>10.1007/s11427-025-3482-y</category>
+</item>
+<item>
+<title>The central role of mitochondrial dysfunction in cardiovascular disease pathogenesis and therapy</title>
+<link>https://doi.org/10.1007/s11427-025-3379-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-025-3379-9</guid>
+<description>
+
+作者：Du Xiaotong、Hu Chengkai、Wang Lexin、Mo Fandi、Zhang Yuchong、Cao Genmao、Xie Chengzhi、Fang Hanji | DOI：10.1007/s11427-025-3379-9 | 类型：journal-article</description>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Du Xiaotong</dc:creator>
+<category>10.1007/s11427-025-3379-9</category>
+</item>
+<item>
+<title>Reconstructing enzyme engineering: an AI-driven paradigm shift in discovery, optimization, and creation</title>
+<link>https://doi.org/10.1007/s11427-026-3498-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3498-8</guid>
+<description>
+
+作者：Cheng Xiaoran、Bian Jiahao、Zheng Yaqin、Yu Yuanxi、Liu Qian、Yang Guang-Yu、Hong Liang | DOI：10.1007/s11427-026-3498-8 | 类型：journal-article</description>
+<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cheng Xiaoran</dc:creator>
+<category>10.1007/s11427-026-3498-8</category>
+</item>
+<item>
+<title>From morphological to physiological domestication: the HI1-BRR1 module orchestrates C/N partitioning to enhance harvest index in maize</title>
+<link>https://doi.org/10.1007/s11427-026-3580-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3580-3</guid>
+<description>
+
+作者：Guo Ting、Liu Xintong、Yang Fang | DOI：10.1007/s11427-026-3580-3 | 类型：journal-article</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Guo Ting</dc:creator>
+<category>10.1007/s11427-026-3580-3</category>
+</item>
+<item>
+<title>Home-based OCT-driven eye-as-a-window paradigm: a roadmap for proactive eye and systemic health management</title>
+<link>https://doi.org/10.1007/s11427-026-3613-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3613-3</guid>
+<description>
+
+作者：Xiao Peng、Zhang Jinze、Jin Kai、Wang Ningli、Yuan Jin | DOI：10.1007/s11427-026-3613-3 | 类型：journal-article</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xiao Peng</dc:creator>
+<category>10.1007/s11427-026-3613-3</category>
+</item>
+<item>
+<title>Evolving global spatiotemporal patterns of all cancers and eight early-onset cancers among females: a population-based study</title>
+<link>https://doi.org/10.1007/s11427-026-3392-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3392-0</guid>
+<description>Abstract Early-onset cancers are a growing global challenge and contribute substantially to premature mortality, with females experiencing a disproportionately higher incidence than males. In this paper, we examined the most recent global incidence and evolving spatiotemporal patterns of all early-onset cancers and eight cancer types among females. Using the national incidence estimates from GLOBOCAN 2022, we identified the seven most common cancers among females (colorectum, lung, breast, cervix uteri, corpus uteri, ovary, and thyroid), and included gallbladder cancer, given its female predominance. We described the global distribution and female-to-male age-standardised incidence rate (ASIR) ratios in 2022 for all cancers and these eight selected cancers from 1998 to 2017 based on an extraction of data from Cancer Incidence in Five Continents Plus (CI5 Plus) in 38 countries. Country-specific changes in ASIRs were estimated using joinpoint regression, and Bayesian spatiotemporal models were fitted to account for temporal and country effects. Hotspots were defined as countries with significantly higher incidence rates than average, identified using Bayesian spatiotemporal models. In 2022, an estimated 2,010,793 new cases of early-onset cancer occurred in females and 1,087,755 in males, yielding a female-to-male ASIR ratio of 1.9 for all cancers combined. Between 1998 and 2017, the female-to-male ASIR ratio increased from 1.5 to 1.7, and female ASIRs for all early-onset cancer
+
+作者：Liao Yilan、Chen Yuqi、Du Rui、Wang Yan、Du Wei、Xu Bing、Lu Lingeng、Yao Xing | DOI：10.1007/s11427-026-3392-0 | 类型：journal-article</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liao Yilan</dc:creator>
+<category>10.1007/s11427-026-3392-0</category>
+</item>
+<item>
+<title>OLR1 suppresses antitumor T-cell immunity to promote tumor immune evasion</title>
+<link>https://doi.org/10.1007/s11427-026-3448-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3448-3</guid>
+<description>
+
+作者：Du Yanyun、Wang Yiwei、Zeng Bo、Li Hexian、Wu Jiaqi、Li Yangyang、He Ruirui、Wang Heping | DOI：10.1007/s11427-026-3448-3 | 类型：journal-article</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Du Yanyun</dc:creator>
+<category>10.1007/s11427-026-3448-3</category>
+</item>
+<item>
+<title>TimeVault enables RNA memory for cell fate-guided retrospective transcriptomics</title>
+<link>https://doi.org/10.1007/s11427-026-3573-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3573-1</guid>
+<description>
+
+作者：Zhang Haoran、Cao Yuhong、Yuan Yingjin | DOI：10.1007/s11427-026-3573-1 | 类型：journal-article</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Haoran</dc:creator>
+<category>10.1007/s11427-026-3573-1</category>
+</item>
+<item>
+<title>Chromosomal inversion as a cause for speciation in an Asian treefrog</title>
+<link>https://doi.org/10.1007/s11427-026-3527-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3527-1</guid>
+<description>
+
+作者：Song Meng-Huan、Yan Chaochao、Lv Yunyun、Lu Ningning、Huang Gelin、Xie Liang、Xu Wenming、Navarro Arcadi | DOI：10.1007/s11427-026-3527-1 | 类型：journal-article</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Song Meng-Huan</dc:creator>
+<category>10.1007/s11427-026-3527-1</category>
+</item>
+</channel>
+</rss>

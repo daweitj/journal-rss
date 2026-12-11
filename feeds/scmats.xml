@@ -1,10 +1,341 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel>
-<title>Science China Materials — 最新论文</title><link>https://api.crossref.org/journals/2095-8226/works</link><description>Science China Materials（ISSN 2095-8226）最新收录论文，数据来自 Crossref 元数据。</description><language>en</language><lastBuildDate>Fri, 11 Dec 2026 12:10:00 +0800</lastBuildDate><ttl>360</ttl>
-<item><title>Ancient blue paint offers a new solution for perovskite photovoltaics</title><link>https://doi.org/10.1007/s40843-026-4689-4</link><guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4689-4</guid><description>作者：Chen Jinxi、Yang Shihe | DOI：10.1007/s40843-026-4689-4</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Chemical linkage engineering for controlled crystallization of multi-element chalcogenide photovoltaic materials</title><link>https://doi.org/10.1007/s40843-026-4692-x</link><guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4692-x</guid><description>作者：Zeng Qiang、Liu Fangyang | DOI：10.1007/s40843-026-4692-x</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Regulating oxygen anion redox via introducing B-O tetrahedral configuration for a 4.6 V LiCoO2 cathode</title><link>https://doi.org/10.1007/s40843-026-4507-5</link><guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4507-5</guid><description>作者：Zhang Yuduo、Zhang Jicheng、Kong Weijin 等 | DOI：10.1007/s40843-026-4507-5</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Stabilizing NiOx/perovskite interfaces through decoupled chemical passivation and energy-level alignment</title><link>https://doi.org/10.1007/s40843-026-4693-x</link><guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4693-x</guid><description>作者：Wang Yinke、Tan Hairen | DOI：10.1007/s40843-026-4693-x</description><pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Fold-clasping strengthens graphene films</title><link>https://doi.org/10.1007/s40843-026-4715-y</link><guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4715-y</guid><description>作者：Li Shengnan、Li Shanlin、Liu Bilu | DOI：10.1007/s40843-026-4715-y</description><pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Humidity-responsive self-healing metal-amino acid glass with reversible glass-gel-sol transition</title><link>https://doi.org/10.1007/s40843-026-4489-5</link><guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4489-5</guid><description>作者：Liu Zixuan、Han Ershuan、Sun Ruolun 等 | DOI：10.1007/s40843-026-4489-5</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-</channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Science China Materials — 最新论文</title>
+<link>https://www.scichina.com/</link>
+<description>Science China Materials（ISSN 2095-8226）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
+<language>en</language>
+<lastBuildDate>Sat, 12 Dec 2026 02:13:26 +0800</lastBuildDate>
+<ttl>360</ttl>
+<item>
+<title>Metal-organic frameworks for electromagnetic wave absorption: from derivatives to conductive frameworks</title>
+<link>https://doi.org/10.1007/s40843-026-4542-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4542-8</guid>
+<description>
+
+作者：Liu Haodong、Diao Ruixue、Han Mingrui、Li Yuanchen、Zhang Kaixuan、Zhu Zihan、Zhang Xuan、Pan Fei | DOI：10.1007/s40843-026-4542-8 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Haodong</dc:creator>
+<category>10.1007/s40843-026-4542-8</category>
+</item>
+<item>
+<title>Ancient blue paint offers a new solution for perovskite photovoltaics</title>
+<link>https://doi.org/10.1007/s40843-026-4689-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4689-4</guid>
+<description>
+
+作者：Chen Jinxi、Yang Shihe | DOI：10.1007/s40843-026-4689-4 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Jinxi</dc:creator>
+<category>10.1007/s40843-026-4689-4</category>
+</item>
+<item>
+<title>Chemical linkage engineering for controlled crystallization of multi-element chalcogenide photovoltaic materials</title>
+<link>https://doi.org/10.1007/s40843-026-4692-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4692-x</guid>
+<description>
+
+作者：Zeng Qiang、Liu Fangyang | DOI：10.1007/s40843-026-4692-x | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zeng Qiang</dc:creator>
+<category>10.1007/s40843-026-4692-x</category>
+</item>
+<item>
+<title>Layer-by-layer processing for morphology control in all-polymer solar cells: advantages, strategies, and challenges</title>
+<link>https://doi.org/10.1007/s40843-026-4597-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4597-6</guid>
+<description>
+
+作者：Du Xinyue、Fu Huiting、Zheng Qingdong | DOI：10.1007/s40843-026-4597-6 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Du Xinyue</dc:creator>
+<category>10.1007/s40843-026-4597-6</category>
+</item>
+<item>
+<title>Multiscale dynamic loss modulation in intelligent microwave absorbers</title>
+<link>https://doi.org/10.1007/s40843-026-4544-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4544-5</guid>
+<description>
+
+作者：Yang Lin、Qiu Weifang、Si Haoxu、Li Cuiping、Zhang Jingwei、Gong Chunhong | DOI：10.1007/s40843-026-4544-5 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yang Lin</dc:creator>
+<category>10.1007/s40843-026-4544-5</category>
+</item>
+<item>
+<title>Regulating oxygen anion redox via introducing B–O tetrahedral configuration for a 4.6 V LiCoO2 cathode with high rate and high stability</title>
+<link>https://doi.org/10.1007/s40843-026-4507-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4507-5</guid>
+<description>
+
+作者：Zhang Yuduo、Zhang Jicheng、Kong Weijin、Yu Yang、He Jia、Xu Zijian、Wong Deniz、Ma Xiaobai | DOI：10.1007/s40843-026-4507-5 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Yuduo</dc:creator>
+<category>10.1007/s40843-026-4507-5</category>
+</item>
+<item>
+<title>Stabilizing NiOx/perovskite interfaces through decoupled chemical passivation and energy-level alignment</title>
+<link>https://doi.org/10.1007/s40843-026-4693-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4693-x</guid>
+<description>
+
+作者：Wang Yinke、Tan Hairen | DOI：10.1007/s40843-026-4693-x | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Yinke</dc:creator>
+<category>10.1007/s40843-026-4693-x</category>
+</item>
+<item>
+<title>Fold-clasping strengthens graphene films</title>
+<link>https://doi.org/10.1007/s40843-026-4715-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4715-y</guid>
+<description>
+
+作者：Li Shengnan、Li Shanlin、Liu Bilu | DOI：10.1007/s40843-026-4715-y | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Shengnan</dc:creator>
+<category>10.1007/s40843-026-4715-y</category>
+</item>
+<item>
+<title>Humidity-responsive self-healing metal-amino acid glass with reversible glass-gel-sol transition and remarkable adhesive performance</title>
+<link>https://doi.org/10.1007/s40843-026-4489-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4489-5</guid>
+<description>
+
+作者：Liu Zixuan、Han Ershuan、Sun Ruolun、Qi Dongchen、Xu Jingsan | DOI：10.1007/s40843-026-4489-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Zixuan</dc:creator>
+<category>10.1007/s40843-026-4489-5</category>
+</item>
+<item>
+<title>Pt single atoms on SnOx-embedded carbon for direct-pathway methanol electrooxidation</title>
+<link>https://doi.org/10.1007/s40843-026-4541-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4541-7</guid>
+<description>
+
+作者：Zhang Zhiqi、Teng Zhen、Zhang Liqiong、Hao Chencun、Hou Yuzheng、Wang Yuhao、Ciucci Francesco、Ni Meng | DOI：10.1007/s40843-026-4541-7 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Zhiqi</dc:creator>
+<category>10.1007/s40843-026-4541-7</category>
+</item>
+<item>
+<title>Multifunctional integrated circuit fibers enabled by programmable microfluidic spinning</title>
+<link>https://doi.org/10.1007/s40843-026-4690-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4690-x</guid>
+<description>
+
+作者：Du Qinhao、Huang Ya、Chen Peining | DOI：10.1007/s40843-026-4690-x | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Du Qinhao</dc:creator>
+<category>10.1007/s40843-026-4690-x</category>
+</item>
+<item>
+<title>Protonation-mediated microstructure tuning of aramid nanofiber frameworks enabling crystallization-suppressed solid polymer electrolytes for lithium metal batteries</title>
+<link>https://doi.org/10.1007/s40843-026-4558-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4558-8</guid>
+<description>
+
+作者：Song Lizhi、Chen Wei-Jing、Li Siqi、Cao Zhongshuai、Jiang Tao、Zhang Meng、Liu Yumeng、Xu Pan | DOI：10.1007/s40843-026-4558-8 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Song Lizhi</dc:creator>
+<category>10.1007/s40843-026-4558-8</category>
+</item>
+<item>
+<title>Beyond photoelectrode optimization: bicarbonate as an active electrolyte mediator for biophotoelectrocatalytic C–H functionalization</title>
+<link>https://doi.org/10.1007/s40843-026-4678-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4678-1</guid>
+<description>
+
+作者：Cheng Suyuan、He Bing、Yang Yingkui | DOI：10.1007/s40843-026-4678-1 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cheng Suyuan</dc:creator>
+<category>10.1007/s40843-026-4678-1</category>
+</item>
+<item>
+<title>Research progress in multi-component organic photovoltaics: from photophysical mechanisms to industrial applications</title>
+<link>https://doi.org/10.1007/s40843-026-4456-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4456-1</guid>
+<description>
+
+作者：Huang Ying、Zhan Lingling、Yang Yaxin、Wei Lu、Zhou Meng、Yin Shouchun | DOI：10.1007/s40843-026-4456-1 | 类型：journal-article</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Huang Ying</dc:creator>
+<category>10.1007/s40843-026-4456-1</category>
+</item>
+<item>
+<title>Germanium-based key materials for potassium-ion batteries: storage mechanisms, performance enhancement, and advanced design strategies</title>
+<link>https://doi.org/10.1007/s40843-026-4344-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4344-5</guid>
+<description>
+
+作者：Yu Jingxian、Mo Fanglan、Li Hongyan | DOI：10.1007/s40843-026-4344-5 | 类型：journal-article</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yu Jingxian</dc:creator>
+<category>10.1007/s40843-026-4344-5</category>
+</item>
+<item>
+<title>Taming vacancies for enduring wurtzite ferroelectrics</title>
+<link>https://doi.org/10.1007/s40843-026-4671-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4671-y</guid>
+<description>
+
+作者：Yang Ziqi、Li Jing-Feng | DOI：10.1007/s40843-026-4671-y | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yang Ziqi</dc:creator>
+<category>10.1007/s40843-026-4671-y</category>
+</item>
+<item>
+<title>Lattice-interface interlocking enables robust perovskite nanocrystals with commercially viable stability</title>
+<link>https://doi.org/10.1007/s40843-026-4372-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4372-1</guid>
+<description>
+
+作者：Zhang Congyang、Zheng Zhixin、Lai Wen-Yong | DOI：10.1007/s40843-026-4372-1 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Congyang</dc:creator>
+<category>10.1007/s40843-026-4372-1</category>
+</item>
+<item>
+<title>2D organic van der Waals heterostructures: open opportunities</title>
+<link>https://doi.org/10.1007/s40843-026-4663-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4663-x</guid>
+<description>
+
+作者：He Daowei、Wang Xinran | DOI：10.1007/s40843-026-4663-x | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>He Daowei</dc:creator>
+<category>10.1007/s40843-026-4663-x</category>
+</item>
+<item>
+<title>Electrohydrodynamic printing of hierarchically assembled liquid crystal elastomer microfibers for bioinspired artificial muscles</title>
+<link>https://doi.org/10.1007/s40843-026-4437-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4437-1</guid>
+<description>Abstract Bioinspired artificial muscles remain significant challenges in soft robotics and smart materials, primarily due to the difficulty of replicating the hierarchical architecture and functional adaptability of natural muscle. Among emerging soft active materials, liquid crystal elastomers (LCEs) hold great promise but still face critical barriers in microscale fabrication, molecular alignment control, and continuous production. Here, we present a room-temperature electrohydrodynamic (EHD) printing strategy for the continuous fabrication of highly aligned LCE microfibers with precisely tunable diameters (5–105 µm) and well-ordered mesogenic orientation. By assembling multiple fibers into bundles, we constructed bioinspired artificial muscles. Furthermore, by introducing a carbon nanotube (CNT) coating, we achieved near-infrared (NIR) light-driven actuation with remotely controllable deformation. The resulting muscles exhibited a maximum work density of 273 J/kg and an actuation stress of 1.3 MPa under loads exceeding 10,000 times their own weight, along with a maximum actuation strain of 44%, while maintaining stable performance over 30,000 cycles. Leveraging these actuators, we demonstrated their versatility in powering grippers, biomimetic flapping wings, optical switches, and crawling robots. This work establishes a scalable biomimetic route for high-performance LCE artificial muscles, opening new opportunities for soft robotics, biomedical devices, and intelligent we
+
+作者：Wu Feifan、Feng Xueming、Xue Yuhang、Liu Pengchao、Wang Chengbao、Zhang Yaru、Ji Qianyu、Guo Wenhua | DOI：10.1007/s40843-026-4437-1 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wu Feifan</dc:creator>
+<category>10.1007/s40843-026-4437-1</category>
+</item>
+<item>
+<title>The solvation structure of multi-Li+ clusters</title>
+<link>https://doi.org/10.1007/s40843-026-4672-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4672-8</guid>
+<description>
+
+作者：Bi Wenchao、Cao Guozhong | DOI：10.1007/s40843-026-4672-8 | 类型：journal-article</description>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bi Wenchao</dc:creator>
+<category>10.1007/s40843-026-4672-8</category>
+</item>
+<item>
+<title>Low-temperature and low-cost synthesis of imide covalent organic frameworks for rare earth/uranium separation</title>
+<link>https://doi.org/10.1007/s40843-026-4670-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4670-y</guid>
+<description>
+
+作者：Cai Yawen、Tai Xishi、Hu Baowei | DOI：10.1007/s40843-026-4670-y | 类型：journal-article</description>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cai Yawen</dc:creator>
+<category>10.1007/s40843-026-4670-y</category>
+</item>
+<item>
+<title>High-entropy (5RE0.2)NbO4 ceramics: towards intrinsic/photochromic multichromatic modulation for erasable and rewritable displays</title>
+<link>https://doi.org/10.1007/s40843-026-4537-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4537-8</guid>
+<description>
+
+作者：Li Taihe、Xu Lurun、Cai Huangyue、Wang Ning、Li Zhuguo、Zhang Dongshi | DOI：10.1007/s40843-026-4537-8 | 类型：journal-article</description>
+<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Taihe</dc:creator>
+<category>10.1007/s40843-026-4537-8</category>
+</item>
+<item>
+<title>Electromagnetic wave absorbers based on nanofibers: foundation, preparation and application</title>
+<link>https://doi.org/10.1007/s40843-026-4415-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4415-3</guid>
+<description>
+
+作者：Sun Xiaotong、Wu Ze、Tan Xiuli、Liu Lei | DOI：10.1007/s40843-026-4415-3 | 类型：journal-article</description>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun Xiaotong</dc:creator>
+<category>10.1007/s40843-026-4415-3</category>
+</item>
+<item>
+<title>InAlZnO-based biomimetic visual system with multilevel storage and broadband sensing</title>
+<link>https://doi.org/10.1007/s40843-026-4475-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4475-9</guid>
+<description>
+
+作者：Yang Fan、Wang Cong、Feng Xiao、Guo Qikai、Li Yang | DOI：10.1007/s40843-026-4475-9 | 类型：journal-article</description>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yang Fan</dc:creator>
+<category>10.1007/s40843-026-4475-9</category>
+</item>
+<item>
+<title>A self-assembled molecular bilayer for stable p-i-n organic solar cells with an efficiency of 20.77%</title>
+<link>https://doi.org/10.1007/s40843-026-4503-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4503-x</guid>
+<description>
+
+作者：Han Changming、Shao Zhenxin、Liao Xiaochun、Ding Pengfei、Song Luyang、Sun He、Jin Cheng、Chen Yu | DOI：10.1007/s40843-026-4503-x | 类型：journal-article</description>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Han Changming</dc:creator>
+<category>10.1007/s40843-026-4503-x</category>
+</item>
+<item>
+<title>Metal-oxo clusters as proton conductors: a review of recent progress under hydrous and anhydrous conditions</title>
+<link>https://doi.org/10.1007/s40843-026-4353-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4353-x</guid>
+<description>
+
+作者：Li Xiao-Min、Zhou Haida、Long Xingyu、Li Ning、Liu Jiang、Lan Ya-Qian | DOI：10.1007/s40843-026-4353-x | 类型：journal-article</description>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Xiao-Min</dc:creator>
+<category>10.1007/s40843-026-4353-x</category>
+</item>
+<item>
+<title>Hydrophilic single-atom interface unlocks low-potential CO removal on Pt in PEMFCs</title>
+<link>https://doi.org/10.1007/s40843-026-4419-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4419-1</guid>
+<description>
+
+作者：Wang Kangcheng、Wei Kai、Gao Siming、Yang Tongtong、Tang Meijian、Hou Lina、Ge Junjie | DOI：10.1007/s40843-026-4419-1 | 类型：journal-article</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Kangcheng</dc:creator>
+<category>10.1007/s40843-026-4419-1</category>
+</item>
+<item>
+<title>A 3D-crosslinked gel polymer electrolyte with fluorinated components for stabilizing Li-rich Mn-based Li metal batteries</title>
+<link>https://doi.org/10.1007/s40843-026-4557-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4557-3</guid>
+<description>
+
+作者：Shen Xin、Niu Qun-Xing、Gao Chang、Zhang Dian、Qu Zhao-Yu、Shen Nai-Lu、Ren Ke-Feng、Zhang Rui | DOI：10.1007/s40843-026-4557-3 | 类型：journal-article</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shen Xin</dc:creator>
+<category>10.1007/s40843-026-4557-3</category>
+</item>
+<item>
+<title>Visualizing the evolution of atomic-scale Cu+ migration path in Cu2−xSe thermoelectric materials by in situ high-resolution neutron diffraction</title>
+<link>https://doi.org/10.1007/s40843-026-4420-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4420-7</guid>
+<description>
+
+作者：Huang Zhongyuan、Zhang Taolve、Zhu Weiming、Fang Hui、Li Shuankui、Wang Rui、Cho Kwanghee、Hagihala Masato | DOI：10.1007/s40843-026-4420-7 | 类型：journal-article</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Huang Zhongyuan</dc:creator>
+<category>10.1007/s40843-026-4420-7</category>
+</item>
+<item>
+<title>Bio-inspired floating materials: from evolutionary mechanisms to functional applications</title>
+<link>https://doi.org/10.1007/s40843-026-4400-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s40843-026-4400-y</guid>
+<description>
+
+作者：Zhao Tianhong、Bai Haoyu、Cao Moyuan | DOI：10.1007/s40843-026-4400-y | 类型：journal-article</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhao Tianhong</dc:creator>
+<category>10.1007/s40843-026-4400-y</category>
+</item>
+</channel>
+</rss>

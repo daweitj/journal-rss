@@ -1,23 +1,341 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Science China Chemistry — 最新论文</title>
-<link>https://api.crossref.org/journals/1674-7291/works</link>
-<description>Science China Chemistry（ISSN 1674-7291）最新收录论文，数据来自 Crossref 元数据。</description>
+<link>https://www.scichina.com/</link>
+<description>Science China Chemistry（ISSN 1674-7291）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 11:21:44 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 02:13:25 +0800</lastBuildDate>
 <ttl>360</ttl>
-<item><title>Revealing promoter effects on the synergy of ZnZrOx-SAPO-34 for CO2 hydrogenation to light olefins</title><link>https://doi.org/10.1007/s11426-026-3761-2</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3761-2</guid><description>作者：Jiang Sijing、Fang Dong、Zhang Jian、Yang Haiyan、Wang Changzhen、Gao Peng | DOI：10.1007/s11426-026-3761-2</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Jiang Sijing</dc:creator><category>10.1007/s11426-026-3761-2</category></item>
-<item><title>Molecule-bridged composite electrolytes for adaptive interfaces with high-voltage Ni-rich cathodes</title><link>https://doi.org/10.1007/s11426-026-3984-1</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3984-1</guid><description>作者：Wang Yan、Zhao Ning、Niu Wenjie、Hao Shuai、Liu Guixian、Wang Nan、Dou Shuming、Huo Hanyu | DOI：10.1007/s11426-026-3984-1</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Wang Yan</dc:creator><category>10.1007/s11426-026-3984-1</category></item>
-<item><title>Molecular patrol with a hydrogen-bond lock: a dynamic shield-and-repair electrolyte for wide-temperature Ah-scale zinc-ion batteries</title><link>https://doi.org/10.1007/s11426-026-3738-x</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3738-x</guid><description>作者：Tang Ling、Peng Zhongyou、Ye Chao、Yuan Xuehang、Li Shulong、Zheng Jingyang、Yao Hao、Tan Licheng | DOI：10.1007/s11426-026-3738-x</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Tang Ling</dc:creator><category>10.1007/s11426-026-3738-x</category></item>
-<item><title>Electrostatic selection of CO2 over C2 hydrocarbons in a soft porous crystal with a hydrogen-rich molecular pocket</title><link>https://doi.org/10.1007/s11426-026-3729-3</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3729-3</guid><description>作者：Wan Jingmeng、Yu Chunze、Zhou Hao-Long、Yin Lin、Liu Tingting、Krishna Rajamani、Duan Jingui、Jin Wanqin | DOI：10.1007/s11426-026-3729-3</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Wan Jingmeng</dc:creator><category>10.1007/s11426-026-3729-3</category></item>
-<item><title>A nickel-formate framework with commensurate isotope affinity for separation of deuterium from hydrogen at liquid nitrogen temperature</title><link>https://doi.org/10.1007/s11426-026-3767-9</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3767-9</guid><description>作者：Cha Guocai、Li Mingyu、Shi Hangrui、Sun Lei、Pan Qinhe、Li Jialu、Liu Jia、Zou Xiaoqin | DOI：10.1007/s11426-026-3767-9</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Cha Guocai</dc:creator><category>10.1007/s11426-026-3767-9</category></item>
-<item><title>Aggregation-induced emission molecules as solid additives enable binary organic solar cells with over 20% efficiency</title><link>https://doi.org/10.1007/s11426-026-3777-8</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3777-8</guid><description>作者：Liu Xin、Ge Sheng、Wang Zongtao、Dong Jingyan、Zhang Yi、Xu Yimo、Du Mengzhen、Wei Meng | DOI：10.1007/s11426-026-3777-8</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Liu Xin</dc:creator><category>10.1007/s11426-026-3777-8</category></item>
-<item><title>Achieving phase-matching behavior in salt-inclusion chalcogenides [ABa3Cl2][Ga5Q10] (A = K, Rb, Cs; Q = S/Se) through S/Se ratio modulation</title><link>https://doi.org/10.1007/s11426-026-3603-y</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3603-y</guid><description>作者：Jiang Lin-Tao、Pei Shao-Min、Jiang Xiao-Ming、Liu Bin-Wen、Guo Guo-Cong | DOI：10.1007/s11426-026-3603-y</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Jiang Lin-Tao</dc:creator><category>10.1007/s11426-026-3603-y</category></item>
-<item><title>Metal-organic cage sites anchored on redox-cycled vacant cerium dioxide nanosheets for enhanced piezo-photocatalytic H2O2 production</title><link>https://doi.org/10.1007/s11426-026-3823-9</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3823-9</guid><description>作者：Chen Qingpeng、Yang Xianyang、Li Jingying、Fu Meng、Li Shutao、Chen Fang、Wu Hao、Huang Hongwei | DOI：10.1007/s11426-026-3823-9</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Chen Qingpeng</dc:creator><category>10.1007/s11426-026-3823-9</category></item>
-<item><title>Full-color organic room-temperature phosphorescent materials: two-dimensional synergistic regulation via π-conjugation engineering and BF2 coordination topology</title><link>https://doi.org/10.1007/s11426-026-3786-1</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3786-1</guid><description>作者：Sun Yitong、Zhang Qiuyu、Zhong Ziyun、Ji Xinyu、Zheng Liyan、Shi Yonggang、Cao Qiue | DOI：10.1007/s11426-026-3786-1</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Sun Yitong</dc:creator><category>10.1007/s11426-026-3786-1</category></item>
-<item><title>Steric shielding via regioisomerization suppresses concentration quenching for efficient NIR TADF over 900 nm</title><link>https://doi.org/10.1007/s11426-026-3842-1</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3842-1</guid><description>作者：Dai Yu、Xu Jingyi、Qi Shu-Wei、Li Shaman、Meng Qing-Yu、Wen Xue-Liang、Shao Hao-Yun、Yao Cheng-Yu | DOI：10.1007/s11426-026-3842-1</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Dai Yu</dc:creator><category>10.1007/s11426-026-3842-1</category></item>
-<item><title>Mixed-solvent layer-by-layer approach engineering fibrous morphology for 19% efficiency organic solar cells using non-fused ring electron acceptors</title><link>https://doi.org/10.1007/s11426-026-3760-9</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3760-9</guid><description>作者：Jiang Xiaolin、Zheng Xinming、Xie Xianqiang、Cheng Yetai、Ran Guangliu、Shen Shuaishuai、Bian Ziqing、Li Hongxiang | DOI：10.1007/s11426-026-3760-9</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Jiang Xiaolin</dc:creator><category>10.1007/s11426-026-3760-9</category></item>
-<item><title>Oxygen-vacancy-engineered Sn-based perovskite oxides for selective and stable CO2 electroreduction in acidic media</title><link>https://doi.org/10.1007/s11426-026-3827-8</link><guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3827-8</guid><description>作者：Zhu Junjie、Lv Chunmei、Wang Qi、Zhang Zhenbao、Ye Ke、Jiang Heqing、Shi Lei、Zhu Jiawei | DOI：10.1007/s11426-026-3827-8</description><pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate><dc:creator>Zhu Junjie</dc:creator><category>10.1007/s11426-026-3827-8</category></item>
+<item>
+<title>A new noncentrosymmetric fluorooxoborate with short-wave UV phase-matching capability</title>
+<link>https://doi.org/10.1007/s11426-026-3843-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3843-6</guid>
+<description>
+
+作者：Niu Ruyi、Li Xiaona、Yang Zhihua、Han Shujuan、Pan Shilie | DOI：10.1007/s11426-026-3843-6 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Niu Ruyi</dc:creator>
+<category>10.1007/s11426-026-3843-6</category>
+</item>
+<item>
+<title>Revealing promoter effects on the synergy of ZnZrOx-SAPO-34 for CO2 hydrogenation to light olefins</title>
+<link>https://doi.org/10.1007/s11426-026-3761-2</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3761-2</guid>
+<description>
+
+作者：Jiang Sijing、Fang Dong、Zhang Jian、Yang Haiyan、Wang Changzhen、Gao Peng | DOI：10.1007/s11426-026-3761-2 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jiang Sijing</dc:creator>
+<category>10.1007/s11426-026-3761-2</category>
+</item>
+<item>
+<title>Molecule-bridged composite electrolytes for adaptive interfaces with high-voltage Ni-rich cathodes</title>
+<link>https://doi.org/10.1007/s11426-026-3984-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3984-1</guid>
+<description>
+
+作者：Wang Yan、Zhao Ning、Niu Wenjie、Hao Shuai、Liu Guixian、Wang Nan、Dou Shuming、Huo Hanyu | DOI：10.1007/s11426-026-3984-1 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Yan</dc:creator>
+<category>10.1007/s11426-026-3984-1</category>
+</item>
+<item>
+<title>Gradient orbital coupling triggers sustained hydrolysis and anti-scaling electrocatalysis in seawater</title>
+<link>https://doi.org/10.1007/s11426-026-3754-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3754-x</guid>
+<description>
+
+作者：Cui Tong、Zhu Jiawei、Mao Huimin、Wang Sailong、Kong Dongyang、Meng Qingguo、Guo Hailing、Wu Zexing | DOI：10.1007/s11426-026-3754-x | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cui Tong</dc:creator>
+<category>10.1007/s11426-026-3754-x</category>
+</item>
+<item>
+<title>Molecular patrol with a hydrogen-bond lock: a dynamic shield-and-repair electrolyte for wide-temperature Ah-scale zinc-ion batteries</title>
+<link>https://doi.org/10.1007/s11426-026-3738-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3738-x</guid>
+<description>
+
+作者：Tang Ling、Peng Zhongyou、Ye Chao、Yuan Xuehang、Li Shulong、Zheng Jingyang、Yao Hao、Tan Licheng | DOI：10.1007/s11426-026-3738-x | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tang Ling</dc:creator>
+<category>10.1007/s11426-026-3738-x</category>
+</item>
+<item>
+<title>Electrostatic selection of CO2 over C2 hydrocarbons in a soft porous crystal with a hydrogen-rich molecular pocket</title>
+<link>https://doi.org/10.1007/s11426-026-3729-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3729-3</guid>
+<description>
+
+作者：Wan Jingmeng、Yu Chunze、Zhou Hao-Long、Yin Lin、Liu Tingting、Krishna Rajamani、Duan Jingui、Jin Wanqin | DOI：10.1007/s11426-026-3729-3 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wan Jingmeng</dc:creator>
+<category>10.1007/s11426-026-3729-3</category>
+</item>
+<item>
+<title>A nickel-formate framework with commensurate isotope affinity for separation of deuterium from hydrogen at liquid nitrogen temperature</title>
+<link>https://doi.org/10.1007/s11426-026-3767-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3767-9</guid>
+<description>
+
+作者：Cha Guocai、Li Mingyu、Shi Hangrui、Sun Lei、Pan Qinhe、Li Jialu、Liu Jia、Zou Xiaoqin | DOI：10.1007/s11426-026-3767-9 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cha Guocai</dc:creator>
+<category>10.1007/s11426-026-3767-9</category>
+</item>
+<item>
+<title>Aggregation-induced emission molecules as solid additives enable binary organic solar cells with over 20% efficiency</title>
+<link>https://doi.org/10.1007/s11426-026-3777-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3777-8</guid>
+<description>
+
+作者：Liu Xin、Ge Sheng、Wang Zongtao、Dong Jingyan、Zhang Yi、Xu Yimo、Du Mengzhen、Wei Meng | DOI：10.1007/s11426-026-3777-8 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Xin</dc:creator>
+<category>10.1007/s11426-026-3777-8</category>
+</item>
+<item>
+<title>Achieving phase-matching behavior in salt-inclusion chalcogenides [ABa3Cl2][Ga5Q10] (A = K, Rb, Cs; Q = S/Se) through S/Se ratio modulation</title>
+<link>https://doi.org/10.1007/s11426-026-3603-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3603-y</guid>
+<description>
+
+作者：Jiang Lin-Tao、Pei Shao-Min、Jiang Xiao-Ming、Liu Bin-Wen、Guo Guo-Cong | DOI：10.1007/s11426-026-3603-y | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jiang Lin-Tao</dc:creator>
+<category>10.1007/s11426-026-3603-y</category>
+</item>
+<item>
+<title>Metal-organic cage sites anchored on redox-cycled vacant cerium dioxide nanosheets for enhanced piezo-photocatalytic H2O2 production</title>
+<link>https://doi.org/10.1007/s11426-026-3823-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3823-9</guid>
+<description>
+
+作者：Chen Qingpeng、Yang Xianyang、Li Jingying、Fu Meng、Li Shutao、Chen Fang、Wu Hao、Huang Hongwei | DOI：10.1007/s11426-026-3823-9 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Qingpeng</dc:creator>
+<category>10.1007/s11426-026-3823-9</category>
+</item>
+<item>
+<title>Full-color organic room-temperature phosphorescent materials: two-dimensional synergistic regulation via π-conjugation engineering and BF2 coordination topology</title>
+<link>https://doi.org/10.1007/s11426-026-3786-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3786-1</guid>
+<description>
+
+作者：Sun Yitong、Zhang Qiuyu、Zhong Ziyun、Ji Xinyu、Zheng Liyan、Shi Yonggang、Cao Qiue | DOI：10.1007/s11426-026-3786-1 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun Yitong</dc:creator>
+<category>10.1007/s11426-026-3786-1</category>
+</item>
+<item>
+<title>Steric shielding via regioisomerization suppresses concentration quenching for efficient NIR TADF over 900 nm</title>
+<link>https://doi.org/10.1007/s11426-026-3842-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3842-1</guid>
+<description>
+
+作者：Dai Yu、Xu Jingyi、Qi Shu-Wei、Li Shaman、Meng Qing-Yu、Wen Xue-Liang、Shao Hao-Yun、Yao Cheng-Yu | DOI：10.1007/s11426-026-3842-1 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Dai Yu</dc:creator>
+<category>10.1007/s11426-026-3842-1</category>
+</item>
+<item>
+<title>Mixed-solvent layer-by-layer approach engineering fibrous morphology for 19% efficiency organic solar cells using non-fused ring electron acceptors</title>
+<link>https://doi.org/10.1007/s11426-026-3760-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3760-9</guid>
+<description>
+
+作者：Jiang Xiaolin、Zheng Xinming、Xie Xianqiang、Cheng Yetai、Ran Guangliu、Shen Shuaishuai、Bian Ziqing、Li Hongxiang | DOI：10.1007/s11426-026-3760-9 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jiang Xiaolin</dc:creator>
+<category>10.1007/s11426-026-3760-9</category>
+</item>
+<item>
+<title>Oxygen-vacancy-engineered Sn-based perovskite oxides for selective and stable CO2 electroreduction in acidic media</title>
+<link>https://doi.org/10.1007/s11426-026-3827-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3827-8</guid>
+<description>
+
+作者：Zhu Junjie、Lv Chunmei、Wang Qi、Zhang Zhenbao、Ye Ke、Jiang Heqing、Shi Lei、Zhu Jiawei | DOI：10.1007/s11426-026-3827-8 | 类型：journal-article</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhu Junjie</dc:creator>
+<category>10.1007/s11426-026-3827-8</category>
+</item>
+<item>
+<title>Synergy of Co1-Mo dual-sites greatly boosts non-noble metal catalysis toward selective hydrogenation of nitroarenes</title>
+<link>https://doi.org/10.1007/s11426-026-3828-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3828-1</guid>
+<description>
+
+作者：Cao Yueling、Wu Xueting、Bai Weiwei、Wen Hao、Liu Yurong、Qiu Zegang、Han Bingying、Zhang Hepeng | DOI：10.1007/s11426-026-3828-1 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cao Yueling</dc:creator>
+<category>10.1007/s11426-026-3828-1</category>
+</item>
+<item>
+<title>Amino-functionalized ionic liquids as a versatile molecular booster for CO electrolysis to high-value n-propanol</title>
+<link>https://doi.org/10.1007/s11426-026-3803-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3803-9</guid>
+<description>
+
+作者：Li Jiaran、Ma Yushan、Ding Lingzhi、Qiu Rongxing、Wu Baowei、Wang Zhixuan、Ren Hang、Zhou Xin | DOI：10.1007/s11426-026-3803-9 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Jiaran</dc:creator>
+<category>10.1007/s11426-026-3803-9</category>
+</item>
+<item>
+<title>A broadband K-/Ka-band microwave rotational spectrometer for in situ detection of transient intermediates</title>
+<link>https://doi.org/10.1007/s11426-026-3824-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3824-y</guid>
+<description>
+
+作者：Gao Zhiwen、Li Weixing、Zhou Mingfei | DOI：10.1007/s11426-026-3824-y | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gao Zhiwen</dc:creator>
+<category>10.1007/s11426-026-3824-y</category>
+</item>
+<item>
+<title>Flexible and free-standing MXene/carbon nanotube interlayer enabling high-rate and long-life lithium–sulfur batteries</title>
+<link>https://doi.org/10.1007/s11426-026-3810-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3810-7</guid>
+<description>
+
+作者：Tang Guobing、Li Liyuan、Jiao Yaoming、Xu Haifeng、Zhang Zhiqi、Ma Lianbo | DOI：10.1007/s11426-026-3810-7 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tang Guobing</dc:creator>
+<category>10.1007/s11426-026-3810-7</category>
+</item>
+<item>
+<title>A crystal surface epitaxy strategy to stabilize breathing pores in flexible metal-organic frameworks</title>
+<link>https://doi.org/10.1007/s11426-026-3780-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3780-7</guid>
+<description>
+
+作者：Wang Su-Hang、Li Xu-Heng、Li Kai-Lei、Zhang Hong-Ru、Wang Yu、Chen Kai-Jie | DOI：10.1007/s11426-026-3780-7 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Su-Hang</dc:creator>
+<category>10.1007/s11426-026-3780-7</category>
+</item>
+<item>
+<title>Gradual bromination of conjugation-extended non-fullerene acceptors for optimized interactions and efficient organic solar cells</title>
+<link>https://doi.org/10.1007/s11426-026-3986-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3986-8</guid>
+<description>
+
+作者：Yan Ruirui、Qiu Dingding、Li Junbo、Zhao Qiming、Bi Huijuan、Li Jing、Tang Ailing、Zhang Jianqi | DOI：10.1007/s11426-026-3986-8 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yan Ruirui</dc:creator>
+<category>10.1007/s11426-026-3986-8</category>
+</item>
+<item>
+<title>Built-in electric field-driven photocarrier transfer dynamics for enhanced photoelectrochemical immunoassay using anisotropic SrTiO3 single crystals</title>
+<link>https://doi.org/10.1007/s11426-026-3908-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3908-9</guid>
+<description>
+
+作者：Tian Shuo、Chen Bingfeng、Wu Di、Qin Jiao、Wang Yunsen、Chen Shuyun、Tang Dianping | DOI：10.1007/s11426-026-3908-9 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tian Shuo</dc:creator>
+<category>10.1007/s11426-026-3908-9</category>
+</item>
+<item>
+<title>Anion coordination regulation enables reversible four-electron Sn4+/Sn0 anode for high-energy-density flow batteries</title>
+<link>https://doi.org/10.1007/s11426-026-4049-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4049-7</guid>
+<description>
+
+作者：Liu Kai、Fan Hao、Song Jiangxuan | DOI：10.1007/s11426-026-4049-7 | 类型：journal-article</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Kai</dc:creator>
+<category>10.1007/s11426-026-4049-7</category>
+</item>
+<item>
+<title>Multi-Li+ cluster: a missing solvation structure in lithium-ion battery electrolytes</title>
+<link>https://doi.org/10.1007/s11426-026-4030-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4030-9</guid>
+<description>
+
+作者：Sun Shu-Yu、Huang Xiaowei、Chen Xiang | DOI：10.1007/s11426-026-4030-9 | 类型：journal-article</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun Shu-Yu</dc:creator>
+<category>10.1007/s11426-026-4030-9</category>
+</item>
+<item>
+<title>A daisy-chain rotaxane conformational switch regulates transmembrane signal transduction</title>
+<link>https://doi.org/10.1007/s11426-026-3829-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3829-9</guid>
+<description>
+
+作者：Wang Chuantao、Gu Chenhua、Ye Kai、Dou Xinyi、Li Tianlong、Wang Chuyi、Zhao Li、Bao Chunyan | DOI：10.1007/s11426-026-3829-9 | 类型：journal-article</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Chuantao</dc:creator>
+<category>10.1007/s11426-026-3829-9</category>
+</item>
+<item>
+<title>Stabilizing caesium-formamidinium lead triiodide for perovskite-silicon tandem cells</title>
+<link>https://doi.org/10.1007/s11426-026-4050-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4050-8</guid>
+<description>
+
+作者：Li Peirou、Zheng Qingdong | DOI：10.1007/s11426-026-4050-8 | 类型：journal-article</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Peirou</dc:creator>
+<category>10.1007/s11426-026-4050-8</category>
+</item>
+<item>
+<title>Dual-adaptive COFs break uranium speciation barrier in complex waters</title>
+<link>https://doi.org/10.1007/s11426-026-4040-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4040-1</guid>
+<description>
+
+作者：Wang Suhua、Wang Qizhao、Wang Xiangke | DOI：10.1007/s11426-026-4040-1 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Suhua</dc:creator>
+<category>10.1007/s11426-026-4040-1</category>
+</item>
+<item>
+<title>Dynamic cation–carbon interactions unlock efficient heavy-metal-free adiponitrile electrosynthesis</title>
+<link>https://doi.org/10.1007/s11426-026-4029-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4029-6</guid>
+<description>
+
+作者：Liu Xiang、Duan Haohong | DOI：10.1007/s11426-026-4029-6 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Xiang</dc:creator>
+<category>10.1007/s11426-026-4029-6</category>
+</item>
+<item>
+<title>Water gating at working CO2 electrolysis interfaces</title>
+<link>https://doi.org/10.1007/s11426-026-4027-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4027-x</guid>
+<description>
+
+作者：Deng Wanyu、Lum Yanwei | DOI：10.1007/s11426-026-4027-x | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Deng Wanyu</dc:creator>
+<category>10.1007/s11426-026-4027-x</category>
+</item>
+<item>
+<title>Quantifying the quality of the solid-electrolyte interphase: enabling lean-electrolyte lithium metal batteries with long-cycle stability</title>
+<link>https://doi.org/10.1007/s11426-026-4012-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4012-4</guid>
+<description>
+
+作者：Hu Chenji、Chen Liwei | DOI：10.1007/s11426-026-4012-4 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Hu Chenji</dc:creator>
+<category>10.1007/s11426-026-4012-4</category>
+</item>
+<item>
+<title>Bifunctional polyimide-based conjugated porous organic polymers with abundant redox-active sites as dual-electrode materials for high-performance symmetric all-organic lithium-ion batteries</title>
+<link>https://doi.org/10.1007/s11426-026-3759-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3759-0</guid>
+<description>
+
+作者：Bai Qiaoshuang、Li Ji、Huang Kang、Wu Xinyuan、Zhu Youlong | DOI：10.1007/s11426-026-3759-0 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bai Qiaoshuang</dc:creator>
+<category>10.1007/s11426-026-3759-0</category>
+</item>
 </channel>
 </rss>

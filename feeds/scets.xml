@@ -1,10 +1,341 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel>
-<title>Science China Technological Sciences — 最新论文</title><link>https://api.crossref.org/journals/1674-7321/works</link><description>Science China Technological Sciences（ISSN 1674-7321）最新收录论文，数据来自 Crossref 元数据。</description><language>en</language><lastBuildDate>Fri, 11 Dec 2026 12:05:00 +0800</lastBuildDate><ttl>360</ttl>
-<item><title>Laboratory study of magnetic reconnection in Space Plasma Environment Research Facility (SPERF)</title><link>https://doi.org/10.1007/s11431-025-3572-1</link><guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3572-1</guid><description>作者：Huang Kai、Ling Wenbin、Tang Huibo 等 | DOI：10.1007/s11431-025-3572-1</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Magnetically responsive soft composites with bistable states enable information encryption and logic operations</title><link>https://doi.org/10.1007/s11431-025-3412-3</link><guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3412-3</guid><description>作者：Mou Lisheng、Yuan Shujin、Zhu Jiahao 等 | DOI：10.1007/s11431-025-3412-3</description><pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate></item>
-<item><title>Regulating current-carrying tribological performance of AgCuNi alloy via temporally shaped femtosecond laser shock peening</title><link>https://doi.org/10.1007/s11431-026-3485-x</link><guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3485-x</guid><description>作者：Zhao Xudong、Zhao Jianxun、Wu Junrui 等 | DOI：10.1007/s11431-026-3485-x</description><pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate></item>
-<item><title>Interactive learning with parameter-free attention for day-ahead EV charging load forecasting</title><link>https://doi.org/10.1007/s11431-025-3438-3</link><guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3438-3</guid><description>作者：Liu Yundi、Zhao Weiheng、Li Yuanzheng 等 | DOI：10.1007/s11431-025-3438-3</description><pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate></item>
-<item><title>Lightweight multi-granularity decentralized solid waste treatment data cleansing based on xLSTM</title><link>https://doi.org/10.1007/s11431-025-3385-4</link><guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3385-4</guid><description>作者：Han Honggui、Wang Wanqi、Li Fangyu | DOI：10.1007/s11431-025-3385-4</description><pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate></item>
-<item><title>Distributed Nash equilibrium seeking for HMASs with random attacks on topology and application to multi-UGVs</title><link>https://doi.org/10.1007/s11431-026-3391-3</link><guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3391-3</guid><description>作者：Zhang Meijie、Lin Hai、Yang Xinsong 等 | DOI：10.1007/s11431-026-3391-3</description><pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate></item>
-</channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Science China Technological Sciences — 最新论文</title>
+<link>https://www.scichina.com/</link>
+<description>Science China Technological Sciences（ISSN 1674-7321）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
+<language>en</language>
+<lastBuildDate>Sat, 12 Dec 2026 02:13:26 +0800</lastBuildDate>
+<ttl>360</ttl>
+<item>
+<title>High-temperature superconducting magnets: A revolutionary technology for future ultra-high-speed maglev systems</title>
+<link>https://doi.org/10.1007/s11431-026-3486-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3486-5</guid>
+<description>Abstract The pursuit of ground transportation capable of exceeding speeds of 600 km/h, and even 1000 km/h, has positioned maglev systems at the forefront of technological innovation. Among the most promising and scalable approaches is electrodynamic suspension (EDS), the core component of which is the on-board superconducting magnet. This field is currently undergoing a revolutionary upgrade: from complex low-temperature superconducting magnets (LTSMs) operating at liquid-helium temperatures of 4.2 K to high-temperature superconducting magnets (HTSMs) that utilize solid-nitrogen stored cold energy to achieve efficient, persistent current operation in the 30–50 K. This leap not only significantly enhances the thermal and mechanical stability but also dramatically reduces the weight, complexity, and cost of the system. Focusing on the revolutionary technology of HTSMs, this paper systematically reviews the global research landscape and development trends in maglev systems and on-board HTSMs. Key technologies and core challenges in engineering applications are summarized, including: (1) multi-field coupling behavior and structural stability of the magnet under dynamic electromechanical loads, (2) winding insulation and impregnation processes that achieve high mechanical strength and thermal stability, (3) precise electromagnetic modeling to achieve accurate prediction of electromagnetic and energy conversion behaviors, and (4) power-free and cold-source-free offline operation te
+
+作者：Liu Shixian、Wang Lei、Dong Fangliang、Chen Yong、Tian Xiaoyi、Hu Xinning、Wang Qiuliang | DOI：10.1007/s11431-026-3486-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Shixian</dc:creator>
+<category>10.1007/s11431-026-3486-5</category>
+</item>
+<item>
+<title>Laboratory study of magnetic reconnection in Space Plasma Environment Research Facility (SPERF)</title>
+<link>https://doi.org/10.1007/s11431-025-3572-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3572-1</guid>
+<description>
+
+作者：Huang Kai、Ling Wenbin、Tang Huibo、Guan Jian、Yang Jihua、Xie Jiayin、Peng Gaoyuan、Ma Hanru | DOI：10.1007/s11431-025-3572-1 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Huang Kai</dc:creator>
+<category>10.1007/s11431-025-3572-1</category>
+</item>
+<item>
+<title>Magnetically responsive soft composites with bistable states enable information encryption and logic operations</title>
+<link>https://doi.org/10.1007/s11431-025-3412-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3412-3</guid>
+<description>
+
+作者：Mou Lisheng、Yuan Shujin、Zhu Jiahao、Zhao Jinglei、Luo Jun、Pu Huayan | DOI：10.1007/s11431-025-3412-3 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mou Lisheng</dc:creator>
+<category>10.1007/s11431-025-3412-3</category>
+</item>
+<item>
+<title>Regulating current-carrying tribological performance of AgCuNi alloy via temporally shaped femtosecond laser shock peening</title>
+<link>https://doi.org/10.1007/s11431-026-3485-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3485-x</guid>
+<description>
+
+作者：Zhao Xudong、Zhao Jianxun、Wu Junrui、Zhao Qi、Wang Yunduo、Song Aisheng、Wu Shouyu、Zhao Liang | DOI：10.1007/s11431-026-3485-x | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhao Xudong</dc:creator>
+<category>10.1007/s11431-026-3485-x</category>
+</item>
+<item>
+<title>Interactive learning with parameter-free attention for day-ahead EV charging load forecasting</title>
+<link>https://doi.org/10.1007/s11431-025-3438-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3438-3</guid>
+<description>
+
+作者：Liu Yundi、Zhao Weiheng、Li Yuanzheng、Li Yang、Zheng Jiehui、Qie Zhaohui、Zeng Zhigang | DOI：10.1007/s11431-025-3438-3 | 类型：journal-article</description>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Yundi</dc:creator>
+<category>10.1007/s11431-025-3438-3</category>
+</item>
+<item>
+<title>Lightweight multi-granularity decentralized solid waste treatment data cleansing based on xLSTM</title>
+<link>https://doi.org/10.1007/s11431-025-3385-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3385-4</guid>
+<description>
+
+作者：Han Honggui、Wang Wanqi、Li Fangyu | DOI：10.1007/s11431-025-3385-4 | 类型：journal-article</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Han Honggui</dc:creator>
+<category>10.1007/s11431-025-3385-4</category>
+</item>
+<item>
+<title>Distributed Nash equilibrium seeking for HMASs with random attacks on topology and application to multi-UGVs</title>
+<link>https://doi.org/10.1007/s11431-026-3391-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3391-3</guid>
+<description>
+
+作者：Zhang Meijie、Lin Hai、Yang Xinsong、Xiang Zhengrong | DOI：10.1007/s11431-026-3391-3 | 类型：journal-article</description>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Meijie</dc:creator>
+<category>10.1007/s11431-026-3391-3</category>
+</item>
+<item>
+<title>15 Gbps D-band wireless signal transmission over 26 km based on FPGA implementation</title>
+<link>https://doi.org/10.1007/s11431-026-3415-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3415-1</guid>
+<description>
+
+作者：Wang Yikai、Zhu Min、Ding Junjie、Cai Yuancheng、Hua Bingchang、Zhang Jiao、Zhang Long、Lei Mingzheng | DOI：10.1007/s11431-026-3415-1 | 类型：journal-article</description>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Yikai</dc:creator>
+<category>10.1007/s11431-026-3415-1</category>
+</item>
+<item>
+<title>System demonstration of a 300-GHz 272-Gbps hybrid THz/FSO link featuring 2×4 MIMO-PDM and a shared transmitter</title>
+<link>https://doi.org/10.1007/s11431-026-3441-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3441-7</guid>
+<description>
+
+作者：Zhang Qinyi、Yu Jianjun、Chen Yifan、Chen Jiali、Bian Chengzhen、Zhang Long、Ding Junjie、Zhou Ye | DOI：10.1007/s11431-026-3441-7 | 类型：journal-article</description>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Qinyi</dc:creator>
+<category>10.1007/s11431-026-3441-7</category>
+</item>
+<item>
+<title>A novel feature-guided sparse representation framework for robust gear fault diagnosis</title>
+<link>https://doi.org/10.1007/s11431-026-3462-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3462-y</guid>
+<description>
+
+作者：Zhao Xinwei、Su Lei、Li Ke、Xue Zhigang、Li Fucai | DOI：10.1007/s11431-026-3462-y | 类型：journal-article</description>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhao Xinwei</dc:creator>
+<category>10.1007/s11431-026-3462-y</category>
+</item>
+<item>
+<title>Micrometeoroid impact on lunar regolith: Physicochemical evolution, simulation methods, and engineering protection</title>
+<link>https://doi.org/10.1007/s11431-025-3296-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3296-6</guid>
+<description>
+
+作者：Chen Yun、Guo Pengzhen、Li Lifang、Khant Zin Min、Wang Shuangyu、Li Linghao、Wang Yiqing、Tao Yuzhu | DOI：10.1007/s11431-025-3296-6 | 类型：journal-article</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Yun</dc:creator>
+<category>10.1007/s11431-025-3296-6</category>
+</item>
+<item>
+<title>Ground responses to coastal hydrodynamic forcing characterized by supratidal distributed acoustic sensing</title>
+<link>https://doi.org/10.1007/s11431-026-3470-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3470-1</guid>
+<description>
+
+作者：Tang Zhenyu、Tan Daoyuan、Zhu Honghu、Wang Jing、Yu Yang、Vahedifard Farshid、Tian Shihao、Wang Jinghua | DOI：10.1007/s11431-026-3470-1 | 类型：journal-article</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tang Zhenyu</dc:creator>
+<category>10.1007/s11431-026-3470-1</category>
+</item>
+<item>
+<title>A polyvinylidene fluoride (PVDF) flexible, lightweight sensor for space dust momentum measurement and mass-velocity decoupling solution</title>
+<link>https://doi.org/10.1007/s11431-025-3428-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3428-0</guid>
+<description>
+
+作者：Zhang Haiyan、Wang Xin、Zhao Jinwei、Dai Shengyuan、Chang Siyuan、Zhan Yongfu、Huang Zekai、Zhao Zhendong | DOI：10.1007/s11431-025-3428-0 | 类型：journal-article</description>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Haiyan</dc:creator>
+<category>10.1007/s11431-025-3428-0</category>
+</item>
+<item>
+<title>Design and evaluation of a miniature bidirectional hollow ultrasonic motor for optical focusing</title>
+<link>https://doi.org/10.1007/s11431-026-3465-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3465-x</guid>
+<description>
+
+作者：Li Jing、Yang Jiaxiu、Che Fang、Liu Junkao、Guo Hongwei、Liu Yingxiang | DOI：10.1007/s11431-026-3465-x | 类型：journal-article</description>
+<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Jing</dc:creator>
+<category>10.1007/s11431-026-3465-x</category>
+</item>
+<item>
+<title>Homotopy-based reinforcement learning for distributed optimal consensus of multi-agent systems under adversarial inputs and fuzzy imprecise topologies</title>
+<link>https://doi.org/10.1007/s11431-026-3426-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3426-6</guid>
+<description>
+
+作者：Wang Hai、Li Junmin、He Chao、Chen Jiaxi | DOI：10.1007/s11431-026-3426-6 | 类型：journal-article</description>
+<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Hai</dc:creator>
+<category>10.1007/s11431-026-3426-6</category>
+</item>
+<item>
+<title>Dual-mechanism vibration suppression in a nonlinear metamaterial hyperelastic pipe conveying fluid</title>
+<link>https://doi.org/10.1007/s11431-026-3395-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3395-7</guid>
+<description>
+
+作者：Chen Yao、Yang Jihou、Ye Yan、Zhang Weixing、Liang Feng、Yang Xiaodong | DOI：10.1007/s11431-026-3395-7 | 类型：journal-article</description>
+<pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Yao</dc:creator>
+<category>10.1007/s11431-026-3395-7</category>
+</item>
+<item>
+<title>Event-based fully distributed secure control of multiagent systems with asynchronous attacks</title>
+<link>https://doi.org/10.1007/s11431-026-3393-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3393-1</guid>
+<description>
+
+作者：Liu Yang、Zhao Wenyu、Wang Lijie、Chen C. L. Philip | DOI：10.1007/s11431-026-3393-1 | 类型：journal-article</description>
+<pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Yang</dc:creator>
+<category>10.1007/s11431-026-3393-1</category>
+</item>
+<item>
+<title>Experimental study on gas migration in saturated sands: From capillary invasion to channel dilation</title>
+<link>https://doi.org/10.1007/s11431-026-3443-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3443-1</guid>
+<description>
+
+作者：Long Yiwen、Zhu Bin、Wang Siliu、Wang Peng、Sun Weilun、Kong Deqiong | DOI：10.1007/s11431-026-3443-1 | 类型：journal-article</description>
+<pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Long Yiwen</dc:creator>
+<category>10.1007/s11431-026-3443-1</category>
+</item>
+<item>
+<title>Tubular Sr-doped g-C3N4 loading upconversion nanoparticles towards enhanced photocatalytic antibacterial properties of bone scaffold</title>
+<link>https://doi.org/10.1007/s11431-026-3449-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3449-5</guid>
+<description>
+
+作者：Jia Jiye、Lin Yun、Yang Feng、Xiao Yingang、Shuai Cijun、Wu Ping、Feng Pei | DOI：10.1007/s11431-026-3449-5 | 类型：journal-article</description>
+<pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jia Jiye</dc:creator>
+<category>10.1007/s11431-026-3449-5</category>
+</item>
+<item>
+<title>Machine learning modelling for directly identifying highly toxic organic contaminants from wastewater based on high-resolution mass spectrometry</title>
+<link>https://doi.org/10.1007/s11431-025-3429-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3429-9</guid>
+<description>
+
+作者：Wu Gang、Ying Ming、Shan Zongya、Wu Yufei、Feng Shuyang、Wang Wenna、Wu Tianshu、Wang Zihao | DOI：10.1007/s11431-025-3429-9 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wu Gang</dc:creator>
+<category>10.1007/s11431-025-3429-9</category>
+</item>
+<item>
+<title>An ultrafast response non-contact method based on flexible photovoltaic sensor for high-precision bridge deflection monitoring under low-frequency vibrations</title>
+<link>https://doi.org/10.1007/s11431-026-3377-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3377-4</guid>
+<description>
+
+作者：Huang Kangxu、Zhang He、Shen Xinyi、Lu Ming、Zhang Zhicheng、Zhang Cun、Yang Dawei | DOI：10.1007/s11431-026-3377-4 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Huang Kangxu</dc:creator>
+<category>10.1007/s11431-026-3377-4</category>
+</item>
+<item>
+<title>A surgical palpation probe with MEMS-based 3D force sensing for robot-assisted surgery</title>
+<link>https://doi.org/10.1007/s11431-025-3402-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3402-y</guid>
+<description>
+
+作者：Li Dongsheng、Sun Yuyang、Li Junyan、Wang Kaiyao、Hou Cheng、Zhang Hangwei、Sun Lining、Lu Bo | DOI：10.1007/s11431-025-3402-y | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Dongsheng</dc:creator>
+<category>10.1007/s11431-025-3402-y</category>
+</item>
+<item>
+<title>Uncertainty-aware physics-informed neural networks for the wear detection of friction pairs in axial piston pumps</title>
+<link>https://doi.org/10.1007/s11431-025-3370-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3370-6</guid>
+<description>
+
+作者：Hu Yong、Chao Qun、Wang Wentao、Liu Chengliang、Zhang Zhiqiang | DOI：10.1007/s11431-025-3370-6 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Hu Yong</dc:creator>
+<category>10.1007/s11431-025-3370-6</category>
+</item>
+<item>
+<title>KDF-Mimic: From kinematic retargeting to dynamic feasibility for robust humanoid motion imitation</title>
+<link>https://doi.org/10.1007/s11431-025-3430-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3430-1</guid>
+<description>
+
+作者：Cai Ruipeng、Li Qinchuan | DOI：10.1007/s11431-025-3430-1 | 类型：journal-article</description>
+<pubDate>Fri, 30 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cai Ruipeng</dc:creator>
+<category>10.1007/s11431-025-3430-1</category>
+</item>
+<item>
+<title>Regrowth behavior and tribological properties of sputtered molybdenum disulfide films in different polar media</title>
+<link>https://doi.org/10.1007/s11431-025-3446-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3446-0</guid>
+<description>
+
+作者：Dong Chunmeng、Li Zhaowang、Liu Luying、Fan Na、Ni Aiyun、Li Xiaoru、Zhou Shiyu、Liu Bin | DOI：10.1007/s11431-025-3446-0 | 类型：journal-article</description>
+<pubDate>Thu, 29 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>Dong Chunmeng</dc:creator>
+<category>10.1007/s11431-025-3446-0</category>
+</item>
+<item>
+<title>Finite-time adaptive output consensus of uncertain higher-order multi-agent systems under matched/mismatched disturbances</title>
+<link>https://doi.org/10.1007/s11431-026-3490-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3490-9</guid>
+<description>
+
+作者：Chen Jiaxi、Zhang Xingzheng、Zhang Junlin、Chen Weisheng、Li Junmin | DOI：10.1007/s11431-026-3490-9 | 类型：journal-article</description>
+<pubDate>Wed, 28 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Jiaxi</dc:creator>
+<category>10.1007/s11431-026-3490-9</category>
+</item>
+<item>
+<title>An intelligent perception–decision system for enhancing performance of underwater gliders under unknown three-dimensional shear flow fields</title>
+<link>https://doi.org/10.1007/s11431-026-3452-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3452-8</guid>
+<description>
+
+作者：Wang Zhen、Shen Xinrui、Wang Gongbo、Wang Yunfan、Chen Yue、Yang Ming | DOI：10.1007/s11431-026-3452-8 | 类型：journal-article</description>
+<pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Zhen</dc:creator>
+<category>10.1007/s11431-026-3452-8</category>
+</item>
+<item>
+<title>A wearable multifunctional liquid-metal sensory interface with multimodal and multi-target sensing capabilities for smart home applications</title>
+<link>https://doi.org/10.1007/s11431-026-3432-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3432-6</guid>
+<description>
+
+作者：Cai Qingdong、Chen Lifeng、Wu Hongya、Fu Xiaojian | DOI：10.1007/s11431-026-3432-6 | 类型：journal-article</description>
+<pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cai Qingdong</dc:creator>
+<category>10.1007/s11431-026-3432-6</category>
+</item>
+<item>
+<title>Event-based prescribed time inverse optimal control for multi-agent systems</title>
+<link>https://doi.org/10.1007/s11431-025-3437-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3437-3</guid>
+<description>
+
+作者：Zheng Xiaohong、Lin Wenshuai、Ma Hui、Li Hongyi | DOI：10.1007/s11431-025-3437-3 | 类型：journal-article</description>
+<pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zheng Xiaohong</dc:creator>
+<category>10.1007/s11431-025-3437-3</category>
+</item>
+<item>
+<title>Breathable sensing papers for human health multi-signal monitoring</title>
+<link>https://doi.org/10.1007/s11431-026-3392-2</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3392-2</guid>
+<description>
+
+作者：Liu Yuqing、Wang Zhengxiao、Han Dongdong、Zhang Yonglai | DOI：10.1007/s11431-026-3392-2 | 类型：journal-article</description>
+<pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Yuqing</dc:creator>
+<category>10.1007/s11431-026-3392-2</category>
+</item>
+</channel>
+</rss>

@@ -1,10 +1,341 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0"><channel>
-<title>Science China Information Sciences — 最新论文</title><link>https://api.crossref.org/journals/1674-733X/works</link><description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据。</description><language>en</language><lastBuildDate>Fri, 11 Dec 2026 12:05:00 +0800</lastBuildDate><ttl>360</ttl>
-<item><title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title><link>https://doi.org/10.1007/s11432-025-4978-2</link><guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4978-2</guid><description>作者：Qu Yun、Wang Boyuan、Jiang Yuhang 等 | DOI：10.1007/s11432-025-4978-2</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Social-guided conditional diffusion modeling for robust social recommendation</title><link>https://doi.org/10.1007/s11432-025-5184-8</link><guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid><description>作者：Xu Yanwei、Xia Yifei、Fu Fangcheng 等 | DOI：10.1007/s11432-025-5184-8</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title><link>https://doi.org/10.1007/s11432-025-5117-y</link><guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid><description>作者：Shi Shuang、Wang Zekun、Fei Zhongyang 等 | DOI：10.1007/s11432-025-5117-y</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>Stability analysis for hybrid systems with interaction between differential dynamics and evolutionary games</title><link>https://doi.org/10.1007/s11432-025-4896-4</link><guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4896-4</guid><description>作者：Xue Yuting、Sun Jitao | DOI：10.1007/s11432-025-4896-4</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title><link>https://doi.org/10.1007/s11432-025-4900-5</link><guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4900-5</description><description>作者：Wang Xiangbin、Wu Qiang、Yuan Meng 等 | DOI：10.1007/s11432-025-4900-5</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-<item><title>L1-norm quantile regression with double screening mechanisms of basis functions for model-free time-series data scheduling</title><link>https://doi.org/10.1007/s11432-025-5199-5</link><guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5199-5</description><pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate></item>
-</channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Science China Information Sciences — 最新论文</title>
+<link>https://www.scichina.com/</link>
+<description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
+<language>en</language>
+<lastBuildDate>Sat, 12 Dec 2026 02:13:26 +0800</lastBuildDate>
+<ttl>360</ttl>
+<item>
+<title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
+<link>https://doi.org/10.1007/s11432-025-4978-2</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4978-2</guid>
+<description>
+
+作者：Qu Yun、Wang Boyuan、Jiang Yuhang、Shao Jianzhun、Mao Yixiu、Zou Heming、Liu Chang、Wang Qi | DOI：10.1007/s11432-025-4978-2 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Qu Yun</dc:creator>
+<category>10.1007/s11432-025-4978-2</category>
+</item>
+<item>
+<title>Social-guided conditional diffusion modeling for robust social recommendation</title>
+<link>https://doi.org/10.1007/s11432-025-5184-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid>
+<description>
+
+作者：Xu Yanwei、Xia Yifei、Fu Fangcheng、Han Gaoyong、Lai Peichao、Cui Bin | DOI：10.1007/s11432-025-5184-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xu Yanwei</dc:creator>
+<category>10.1007/s11432-025-5184-8</category>
+</item>
+<item>
+<title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title>
+<link>https://doi.org/10.1007/s11432-025-5117-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid>
+<description>
+
+作者：Shi Shuang、Wang Zekun、Fei Zhongyang、Wu Zhengguang | DOI：10.1007/s11432-025-5117-y | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shi Shuang</dc:creator>
+<category>10.1007/s11432-025-5117-y</category>
+</item>
+<item>
+<title>Stability analysis for hybrid systems with interaction between differential dynamics and evolutionary games</title>
+<link>https://doi.org/10.1007/s11432-025-4896-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4896-4</guid>
+<description>
+
+作者：Xue Yuting、Sun Jitao | DOI：10.1007/s11432-025-4896-4 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xue Yuting</dc:creator>
+<category>10.1007/s11432-025-4896-4</category>
+</item>
+<item>
+<title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
+<link>https://doi.org/10.1007/s11432-025-4900-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4900-5</guid>
+<description>
+
+作者：Wang Xiangbin、Wu Qiang、Yuan Meng、Wang Ran、Tao Songjing、Zhang Hongke | DOI：10.1007/s11432-025-4900-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Xiangbin</dc:creator>
+<category>10.1007/s11432-025-4900-5</category>
+</item>
+<item>
+<title>L1-norm quantile regression with double screening mechanisms of basis functions for model-free time-series data scheduling</title>
+<link>https://doi.org/10.1007/s11432-025-5199-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5199-5</guid>
+<description>
+
+作者：He Yanyan、Liu Xiaoyi、Chen Duxin、Yu Wenwu、Zhao Yanlong | DOI：10.1007/s11432-025-5199-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>He Yanyan</dc:creator>
+<category>10.1007/s11432-025-5199-5</category>
+</item>
+<item>
+<title>Wavelet Kolmogorov-Arnold network for multimodal remote sensing image classification</title>
+<link>https://doi.org/10.1007/s11432-026-5161-2</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5161-2</guid>
+<description>
+
+作者：Deng Bin、Lu Xukun、Liu Wang、Duan Puhong、Yu Weikang、Kang Xudong | DOI：10.1007/s11432-026-5161-2 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Deng Bin</dc:creator>
+<category>10.1007/s11432-026-5161-2</category>
+</item>
+<item>
+<title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
+<link>https://doi.org/10.1007/s11432-025-5209-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5209-1</guid>
+<description>
+
+作者：Li Xinhao、Yan Ziang、Meng Desen、Dong Lu、Zeng Xiangyu、He Yinan、Wang Yali、Qiao Yu | DOI：10.1007/s11432-025-5209-1 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Xinhao</dc:creator>
+<category>10.1007/s11432-025-5209-1</category>
+</item>
+<item>
+<title>T3Bench: benchmarking current progress in text-to-3D generation</title>
+<link>https://doi.org/10.1007/s11432-025-5103-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5103-5</guid>
+<description>Abstract Recent methods in text-to-3D leverage powerful pretrained models to produce high-quality 3D generations. Due to the open-ended nature of the task, most studies evaluate their results with subjective case studies and user experiments, thereby presenting a challenge in quantitatively addressing the question: How has current progress in text-to-3D gone so far? In this paper, we introduce T 3 Bench, a comprehensive text-to-3D benchmark containing diverse text prompts of three increasing complexity levels that are specially designed for 3D generation. For a holistic evaluation, we introduce two automatic metrics based on multi-view images produced by the 3D content to assess both its subjective quality and its text alignment. The quality metric combines multi-view text-image scores and regional convolution to detect quality and view inconsistency. The alignment metric uses multi-view captioning and GPT-4 evaluation to measure text-3D consistency. Through manual verification, we find that both metrics closely correlate with different dimensions of human judgments, demonstrating the reliability of this evaluation paradigm. The benchmarking results reveal performance differences among 13 prevalent text-to-3D methods developed over the past two years. Our analysis further highlights the common struggles for current methods on generating surroundings and multi-object scenes, as well as the bottleneck of leveraging 2D guidance for 3D generation. Code and all test prompts are pu
+
+作者：He Yuze、Bai Yushi、Lin Matthieu、Wen Kairui、Zhao Wang、Hu Yubin、Sheng Jenny、Yi Ran | DOI：10.1007/s11432-025-5103-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>He Yuze</dc:creator>
+<category>10.1007/s11432-025-5103-5</category>
+</item>
+<item>
+<title>Radio-frequency parameter optimization for massive MIMO transmitters: a Sinkhorn imputation approach</title>
+<link>https://doi.org/10.1007/s11432-025-5011-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5011-5</guid>
+<description>
+
+作者：Chen Zhiwei、Cai Kai、Jia Shihao、Ge Xiaohu | DOI：10.1007/s11432-025-5011-5 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Zhiwei</dc:creator>
+<category>10.1007/s11432-025-5011-5</category>
+</item>
+<item>
+<title>User-level cooperative beam hopping and resource allocation in multi-layer LEO satellite networks</title>
+<link>https://doi.org/10.1007/s11432-026-5218-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5218-y</guid>
+<description>
+
+作者：Yao Zhuang、Xiao Lixia、Zhou Jiaxi、Cao Yue、Song Zhengyu、Jiang Tao | DOI：10.1007/s11432-026-5218-y | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yao Zhuang</dc:creator>
+<category>10.1007/s11432-026-5218-y</category>
+</item>
+<item>
+<title>Fusion sensing for cooperative heterogeneous ISAC framework in the low-altitude economy</title>
+<link>https://doi.org/10.1007/s11432-026-5128-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5128-1</guid>
+<description>
+
+作者：Xu Yining、Pan Cunhua、Tang Jun、Ren Hong、Zhang Zhenkun、Yu Yiming、Gao Songtao、Wang Jiangzhou | DOI：10.1007/s11432-026-5128-1 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xu Yining</dc:creator>
+<category>10.1007/s11432-026-5128-1</category>
+</item>
+<item>
+<title>On-orbit demonstration of co-frequency co-time full-duplex for satellite communications</title>
+<link>https://doi.org/10.1007/s11432-026-5130-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5130-7</guid>
+<description>
+
+作者：Jiao Bingli、Ding Jingze、Han Shihao、Lin Lifeng、Wang Chenbo、Zhou Zijian、Zheng Dongsheng、Li Wenyao | DOI：10.1007/s11432-026-5130-7 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jiao Bingli</dc:creator>
+<category>10.1007/s11432-026-5130-7</category>
+</item>
+<item>
+<title>On-demand transmission and uncertainty-aware fusion for robust multi-agent collaborative perception</title>
+<link>https://doi.org/10.1007/s11432-026-5266-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5266-0</guid>
+<description>
+
+作者：Fu Tiange、Luo Guiyang、Lin Yijing、Zhang Hui、Yuan Quan、Li Jinglin、Cheng Nan、Wang Shangguang | DOI：10.1007/s11432-026-5266-0 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Fu Tiange</dc:creator>
+<category>10.1007/s11432-026-5266-0</category>
+</item>
+<item>
+<title>Direct, confidential, and efficient LLM loading from cloud storage to NPU on CPU-NPU platforms</title>
+<link>https://doi.org/10.1007/s11432-026-5167-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5167-8</guid>
+<description>
+
+作者：Liu Honghao、Wang Bizhu、Jiang Weiyu、Zhang Lei、Chen Zhe、Xu Xiaodong、Han Shujun、Sun Mengying | DOI：10.1007/s11432-026-5167-8 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Honghao</dc:creator>
+<category>10.1007/s11432-026-5167-8</category>
+</item>
+<item>
+<title>Robonix: an agentic operating system for embodied artificial intelligence</title>
+<link>https://doi.org/10.1007/s11432-026-5252-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5252-4</guid>
+<description>
+
+作者：Han Yulong、Zhang Zhaobo、Chen Kang、Cao Donggang、Mei Hong | DOI：10.1007/s11432-026-5252-4 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Han Yulong</dc:creator>
+<category>10.1007/s11432-026-5252-4</category>
+</item>
+<item>
+<title>CID-Net: composite interference discrimination network for SAR images</title>
+<link>https://doi.org/10.1007/s11432-026-5195-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5195-0</guid>
+<description>
+
+作者：Wang Chongsong、Pu Wei、Gao Jie、Huang Yulin、Wu Junjie、Yang Jianyu | DOI：10.1007/s11432-026-5195-0 | 类型：journal-article</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Chongsong</dc:creator>
+<category>10.1007/s11432-026-5195-0</category>
+</item>
+<item>
+<title>Robust landing trajectory tracking control for quadrotors under uncertain disturbances</title>
+<link>https://doi.org/10.1007/s11432-025-5104-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5104-x</guid>
+<description>
+
+作者：Xu Zixuan、Tian Daxin、Zhou Jianshan、Duan Xuting、Qu Kaige、Ayaz Ferheen | DOI：10.1007/s11432-025-5104-x | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xu Zixuan</dc:creator>
+<category>10.1007/s11432-025-5104-x</category>
+</item>
+<item>
+<title>Dual-disturbance observer-based fully actuated anti-disturbance predictive control</title>
+<link>https://doi.org/10.1007/s11432-025-5207-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5207-3</guid>
+<description>
+
+作者：Zhang Da-Wei、Liu Guo-Ping | DOI：10.1007/s11432-025-5207-3 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Da-Wei</dc:creator>
+<category>10.1007/s11432-025-5207-3</category>
+</item>
+<item>
+<title>D3DM: high-fidelity image-to-3D generation with direct 3D diffusion model</title>
+<link>https://doi.org/10.1007/s11432-025-5115-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5115-3</guid>
+<description>
+
+作者：Liu Pengkun、Xiao Hang、Wang Yikai、Xue Hongxiang、Wang Ling、Wen Xiaofeng、Sun Fuchun | DOI：10.1007/s11432-025-5115-3 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Pengkun</dc:creator>
+<category>10.1007/s11432-025-5115-3</category>
+</item>
+<item>
+<title>Data-driven H∞ predictive control for constrained systems: a Lagrange duality approach</title>
+<link>https://doi.org/10.1007/s11432-025-5032-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5032-0</guid>
+<description>
+
+作者：Wu Wen-Huang、Guo Lu-Lu、Li Nan、Chen Hong | DOI：10.1007/s11432-025-5032-0 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wu Wen-Huang</dc:creator>
+<category>10.1007/s11432-025-5032-0</category>
+</item>
+<item>
+<title>Expertise-diverse teams have greater originality and long-term impact in science and technology</title>
+<link>https://doi.org/10.1007/s11432-025-5131-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5131-x</guid>
+<description>
+
+作者：Li Weihua、Zheng Hongwei、Dong Jin、Zheng Zhiming | DOI：10.1007/s11432-025-5131-x | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Weihua</dc:creator>
+<category>10.1007/s11432-025-5131-x</category>
+</item>
+<item>
+<title>Bearing-based formation control with unknown input delays: a switching predictor approach</title>
+<link>https://doi.org/10.1007/s11432-025-5143-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5143-y</guid>
+<description>
+
+作者：Piao Xianglin、Li Dongdong、Dong Jiuxiang | DOI：10.1007/s11432-025-5143-y | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Piao Xianglin</dc:creator>
+<category>10.1007/s11432-025-5143-y</category>
+</item>
+<item>
+<title>Implementation of concealable and reconfigurable physical unclonable functions based on gallium oxide memristors for hardware security applications</title>
+<link>https://doi.org/10.1007/s11432-026-5232-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5232-0</guid>
+<description>
+
+作者：Sun Jing、Wang Xingmeng、Wang Zhan、Liu Jiaming、Liu Yuan、Zhou Ying、He Yunlong、Zhong Peng | DOI：10.1007/s11432-026-5232-0 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun Jing</dc:creator>
+<category>10.1007/s11432-026-5232-0</category>
+</item>
+<item>
+<title>Room-temperature broadband mid-infrared photodetectors based on vertical metal-BP Schottky contacts</title>
+<link>https://doi.org/10.1007/s11432-026-4992-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-4992-7</guid>
+<description>
+
+作者：Wu Zhihao、Jiang Ruiqi、Dai Fuxing、Jia Yongfeng、Liu Zexi、Kao Qijun、Lv Xinyue、Ye Lei | DOI：10.1007/s11432-026-4992-7 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wu Zhihao</dc:creator>
+<category>10.1007/s11432-026-4992-7</category>
+</item>
+<item>
+<title>Event-driven learning for spiking neural networks</title>
+<link>https://doi.org/10.1007/s11432-025-5176-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5176-6</guid>
+<description>
+
+作者：Wei Wenjie、Zhang Malu、Zhang Jilin、Belatreche Ammar、Wu Jibin、Xu Zijing、Qiu Xuerui、Chen Hong | DOI：10.1007/s11432-025-5176-6 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wei Wenjie</dc:creator>
+<category>10.1007/s11432-025-5176-6</category>
+</item>
+<item>
+<title>A sampling efficient optimization method in constrained reinforcement learning for cyber-physical systems</title>
+<link>https://doi.org/10.1007/s11432-024-5222-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-024-5222-9</guid>
+<description>
+
+作者：Liu Siwei、Jia Qing-Shan | DOI：10.1007/s11432-024-5222-9 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Siwei</dc:creator>
+<category>10.1007/s11432-024-5222-9</category>
+</item>
+<item>
+<title>Benchmarking the semantic segmentation for Chinese murals</title>
+<link>https://doi.org/10.1007/s11432-025-5078-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5078-y</guid>
+<description>
+
+作者：Zhang Yupeng、Zhou Yanlin、Han Ruize、Shen Zhijing、Yu Tianxiu、Feng Wei、Wan Liang | DOI：10.1007/s11432-025-5078-y | 类型：journal-article</description>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Yupeng</dc:creator>
+<category>10.1007/s11432-025-5078-y</category>
+</item>
+<item>
+<title>Adapting to industrial demands: state-guided self-calibration conditional diffusion transformer for time series forecasting</title>
+<link>https://doi.org/10.1007/s11432-024-5009-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-024-5009-0</guid>
+<description>
+
+作者：Liu Diju、Wang Yalin、Liu Chenliang、Yang Chunhua、Gui Weihua | DOI：10.1007/s11432-024-5009-0 | 类型：journal-article</description>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Diju</dc:creator>
+<category>10.1007/s11432-024-5009-0</category>
+</item>
+<item>
+<title>In-situ real-time force monitoring in sprint start analysis using multiresonant fiber-optic grating sensors</title>
+<link>https://doi.org/10.1007/s11432-026-5179-0</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5179-0</guid>
+<description>
+
+作者：Yue Liang、Zhang Bingrui、Gao Ziyue、Yin Yuansheng、Liu Ze、Wei Xuebin、Han Xile、Shu Yang | DOI：10.1007/s11432-026-5179-0 | 类型：journal-article</description>
+<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yue Liang</dc:creator>
+<category>10.1007/s11432-026-5179-0</category>
+</item>
+</channel>
+</rss>

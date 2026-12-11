@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/amrcda</link>
 <description>Accounts of Materials Research（ISSN 2643-6728）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:59:56 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 01:44:19 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>“Living” 4D Printing: Toward Life-like Materials</title>
+<link>https://doi.org/10.1021/accountsmr.6c00317</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00317</guid>
+<description>Conspectus Natural systems are distinguished by their ability to respond to environmental changes and by their intrinsic capacities for growth, adaptation, and regeneration. Translating these principles into synthetic matter represents a longstanding challenge in materials science. The chemical versatility of polymers, together with the established toolbox of controlled polymerization methods for chain growth and postsynthetic functionalization, provides a powerful basis for introducing such dynamic capabilities into synthetic systems. From a processing perspective, additive manufacturing offers a route to structural complexity and spatial control. In particular, light-based 3D printing enables the rapid fabrication of intricate polymer architectures with high resolution under comparatively mild conditions. The combination of 3D printing with stimuli-responsive polymer chemistry provides a means to encode not only where functionality is located but also how a material evolves over time, underpinning the concept of 4D printing. Rather than remaining static after fabrication, 4D printed structures are designed to undergo controlled changes in shape or properties in response to external stimuli. A broad range of responsive materials and architectures has consequently been developed for applications spanning soft robotics, microfluidics, and biomedicine. These transformations, however, are encoded during fabrication, and the chemical composition of the material remains unchanged.
+
+作者：Markhart Johannes、Spiegel Christoph A.、Blasco Eva | DOI：10.1021/accountsmr.6c00317 | 类型：journal-article</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Markhart Johannes</dc:creator>
+<category>10.1021/accountsmr.6c00317</category>
+</item>
+<item>
+<title>Understanding the Electrochemical Impedance of Solid Electrolyte Interphase: From Physical Models to Experiments</title>
+<link>https://doi.org/10.1021/accountsmr.6c00176</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00176</guid>
+<description>Conspectus The solid-electrolyte interphase (SEI)─an evolving, nanoscale, heterogeneous, and buried entity─critically governs the cycle life, safety, and rate capability of lithium-ion batteries (LIBs), yet its mechanistic understanding remains elusive and challenging. Electrochemical impedance spectroscopy (EIS) stands out among various characterization techniques as an in-situ approach to study the structural, compositional, and ion transport properties of the SEI. However, interpreting EIS data is notoriously difficult, as spectra of similar shape can arise from distinct physical origins, and equivalent-circuit fitting alone seldom yields a unique mechanistic picture. This article discusses recent representative EIS studies on the SEI, with an emphasis on physics-based interpretation rather than empirical circuit fitting. First, we review the development of physical models for SEI impedance, including electroneutral continuum models, transmission line models, and nonelectroneutral Poisson–Nernst–Planck frameworks, and we propose a representative Nyquist plot under nonblocking conditions, illustrating how SEI transport, charge transfer, and solid-state diffusion manifest in the impedance spectrum. We also introduce three possible origins of the intermediate-frequency semicircle along with their distinct dependencies on electrode potential and electrolyte concentration. Second, a key challenge is identifying the SEI response from the overall EIS spectrum. We discuss three co
+
+作者：Qin Yupeng、Li Chenkun、Huang Jun、Peng Zhangquan | DOI：10.1021/accountsmr.6c00176 | 类型：journal-article</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Qin Yupeng</dc:creator>
+<category>10.1021/accountsmr.6c00176</category>
+</item>
 <item>
 <title>Macrophage Membrane Camouflage as a Therapeutic Interface: From Nanomedicine to Living Biotherapeutics</title>
 <link>https://doi.org/10.1021/accountsmr.6c00264</link>
@@ -314,28 +336,6 @@
 <pubDate>Thu, 08 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Sikdar Anirban</dc:creator>
 <category>10.1021/accountsmr.6c00209</category>
-</item>
-<item>
-<title>Biointerface Photocatalysis: Customized Porous Materials Enabling Synergy between Organic and Inorganic Systems</title>
-<link>https://doi.org/10.1021/accountsmr.6c00145</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00145</guid>
-<description>Conspectus Integrating biological systems with inorganic photocatalysis represents a transformative leap at the nexus of materials science and the life sciences, but it encounters a fundamental incompatibility: highly reactive photogenerated species often deactivate biological components that they are intended to assist. This Account elaborates on our attempts to handle this conflict by moving the design focus from seeking intrinsic catalytic activity to appropriate engineering of interfacial gradients. To achieve biointerface photocatalysis in practice, the electronic and structural properties of inorganic materials must be strictly matched to the specific kinetic constraints of biological targets. We demonstrate that customized porous materials serve as ideal platforms to support functional biointerfaces. This framework centers on the three key functional roles of materials in actively managing the mass, charge, and signal flows. (1) mesoporous confinement acts as a kinetic filter to modulate reactive species evolution and govern mass migration. (2) structural asymmetry generates built-in electric fields to facilitate directed charge movement to specific biological targets. (3) Tailored pore structure defects and surface chemistry regulate the transduction signals and chemical gradients. Leveraging these material-driven functions, we establish bioinorganic synergy across increasing levels of biological complexity. Molecularly, fragile enzymes are spatially isolated via prec
-
-作者：Kang Shifei、Hu Xiao、Xue Lingxiao、Deng Yonghui | DOI：10.1021/accountsmr.6c00145 | 类型：journal-article</description>
-<pubDate>Tue, 06 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Kang Shifei</dc:creator>
-<category>10.1021/accountsmr.6c00145</category>
-</item>
-<item>
-<title>Electrochemically Generated Single-Atom Centers of MXenes for Energy Conversion</title>
-<link>https://doi.org/10.1021/accountsmr.6c00164</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00164</guid>
-<description>Conspectus Single-atom catalysts (SACs) have attracted significant attention in electrocatalysis due to their ability to maximize atomic efficiency and provide well-defined active sites. However, their practical use is often limited by stability issues, since the anchored atom serving as the active site may dissolve or restructure under applied potential conditions. The material class of MXenes, two-dimensional transition-metal carbides and nitrides, offers a fundamentally different route toward SAC-like catalytic motifs. Under anodic polarization in aqueous environments, MXene basal planes can undergo water-mediated surface reconstruction to forms an electrochemically generated MXene–single-atom-center-like (MXene–SAC-like) motif in situ. These dynamically generated centers resemble archetypal SACs in their local coordination environment but differ fundamentally in that they are not created through synthetic anchoring strategies, but emerge directly under electrochemical operating conditions. In this Account, we summarize the progress of our group in understanding electrochemically generated MXene–SAC-like motifs for energy conversion processes using electronic structure theory. Pristine MXene basal planes are catalytically inactive under anodic polarization; reconstruction under applied bias generates isolated metal centers whose stability, activity, and selectivity we have mapped across the MXene compositional space. We discuss thermodynamic frameworks based on surface Pou
-
-作者：Singh Diwakar、Mondal Totan、Meng Ling、Viñes Francesc、Illas Francesc、Exner Kai S. | DOI：10.1021/accountsmr.6c00164 | 类型：journal-article</description>
-<pubDate>Mon, 05 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Singh Diwakar</dc:creator>
-<category>10.1021/accountsmr.6c00164</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Electrochemical Energy Reviews 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 11:05:15 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 01:50:16 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Irreversible Transfer Processes and Characterization and Simulation Techniques in Proton Exchange Membrane Water Electrolysis: A Review</title>
+<link>https://link.springer.com/article/10.1007/s41918-026-00300-4</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-026-00300-4</guid>
+<description>Proton exchange membrane (PEM) water electrolysis has notable advantages, including ultrarapid dynamic response, ultrahigh product gas purity, and excellen
+
+作者：Yuan, Menghui、Wu, Di、Duan, Xinying、Zhang, Jing、Wu, Zexuan、Chen, Xiaohong、Gu, Wenwen、Chen, Lei等 | DOI：10.1007/s41918-026-00300-4 | 发布日期：2026/12/11</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yuan, Menghui</dc:creator>
+<category>10.1007/s41918-026-00300-4</category>
+</item>
 <item>
 <title>Fine-Conditioning Electrolyte Engineering for Anode-Free Zinc Batteries</title>
 <link>https://link.springer.com/article/10.1007/s41918-026-00308-w</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 14 Jan 2026 00:00:00 +0800</pubDate>
 <dc:creator>He, Yi</dc:creator>
 <category>10.1007/s41918-025-00272-x</category>
-</item>
-<item>
-<title>Vacancy Engineering Strategies for Water Splitting Electrocatalysts</title>
-<link>https://link.springer.com/article/10.1007/s41918-025-00262-z</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-025-00262-z</guid>
-<description>With the increasing demand for sustainable energy solutions, electrocatalysis has become an essential technology for energy conversion and storage. Despite
-
-作者：Zhang, Qing、Dou, Yuhai、Liu, Cong、Fan, Haining、Cui, Mingjin、Liu, Porun、Liu, Hua Kun、Dou, Shi Xue等 | DOI：10.1007/s41918-025-00262-z | 发布日期：2025/12/27</description>
-<pubDate>Sat, 27 Dec 2025 00:00:00 +0800</pubDate>
-<dc:creator>Zhang, Qing</dc:creator>
-<category>10.1007/s41918-025-00262-z</category>
 </item>
 </channel>
 </rss>
