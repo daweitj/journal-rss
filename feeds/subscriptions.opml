@@ -2,7 +2,7 @@
 <opml version="2.0">
   <head>
     <title>期刊 RSS 订阅源</title>
-    <dateCreated>Fri, 11 Dec 2026 12:15:00 +0800</dateCreated>
+    <dateCreated>Fri, 11 Dec 2026 14:35:00 +0800</dateCreated>
   </head>
   <body>
     <outline text="期刊论文" title="期刊论文">
@@ -38,6 +38,13 @@
       <outline type="rss" text="Science China Materials" title="Science China Materials" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scmats.xml" description="中国科学·材料科学(英文) · Crossref · 每日更新"/>
       <outline type="rss" text="Science Bulletin" title="Science Bulletin" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scibulletin.xml" description="科学通报(英文) · Elsevier/Crossref · 每日更新"/>
       <outline type="rss" text="科学通报" title="科学通报" xmlUrl="https://daweitj.github.io/journal-rss/feeds/csb-cn.xml" description="科学通报(中文) · Crossref · 每日更新"/>
+      <outline type="rss" text="中国科学：数学（中文版）" title="中国科学：数学（中文版）" xmlUrl="https://daweitj.github.io/journal-rss/feeds/ssm-cn.xml" description="Scientia Sinica Mathematica · Crossref · 每日更新"/>
+      <outline type="rss" text="中国科学：物理学力学天文学（中文版）" title="中国科学：物理学力学天文学（中文版）" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scpma-cn.xml" description="Scientia Sinica Physica · Crossref · 每日更新"/>
+      <outline type="rss" text="中国科学：化学（中文版）" title="中国科学：化学（中文版）" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scc-cn.xml" description="Scientia Sinica Chimica · Crossref · 每日更新"/>
+      <outline type="rss" text="中国科学：生命科学（中文版）" title="中国科学：生命科学（中文版）" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scls-cn.xml" description="Scientia Sinica Vitae · Crossref · 每日更新"/>
+      <outline type="rss" text="中国科学：地球科学（中文版）" title="中国科学：地球科学（中文版）" xmlUrl="https://daweitj.github.io/journal-rss/feeds/sces-cn.xml" description="Scientia Sinica Terrae · Crossref · 每日更新"/>
+      <outline type="rss" text="中国科学：技术科学（中文版）" title="中国科学：技术科学（中文版）" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scets-cn.xml" description="Scientia Sinica Technologica · Crossref · 每日更新"/>
+      <outline type="rss" text="中国科学：信息科学（中文版）" title="中国科学：信息科学（中文版）" xmlUrl="https://daweitj.github.io/journal-rss/feeds/scis-cn.xml" description="Scientia Sinica Informationis · Crossref · 每日更新"/>
     </outline>
   </body>
 </opml>
