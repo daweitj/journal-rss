@@ -10,7 +10,8 @@ feedgen_journal.py 的 sitemap 版覆盖不到的站用它：
 反爬处理（2026-12 焊接学报 hjxb.hwi.com.cn 滑块验证事件后加固）：
   - 识别天爱滑块 / “安全验证”挑战页（HTTP 200 但正文是验证页），不把它当文章入库；
   - 命中挑战页时指数退避重试，多次仍失败则跳过该篇（宁可少条，不写垃圾条目）；
-  - 每篇请求前加随机小延迟，降低并发触发风控概率。
+  - 每篇请求前加随机小延迟，降低并发触发风控概率；
+  - 全部失败 / 0 条时不写空文件，保留上一版可用 feed，避免被清空。
 
 用法:
   python3 feedgen_list.py --site https://x.com --name "某刊" \
@@ -240,6 +241,10 @@ def main():
         cutoff = newest - timedelta(days=a.max_age_days)
         items = [x for x in items if not x["dt"] or x["dt"] >= cutoff]
         print(f"按 {cutoff:%Y-%m-%d} 之后过滤，剩余 {len(items)} 条", file=sys.stderr)
+    if not items:
+        # 全被验证页拦截 / 抓取失败时不写空文件，保留仓库里上一版可用 feed，避免被清空
+        print("未获取到有效条目（疑似持续被安全验证拦截），保留现有 feed 文件、不覆盖", file=sys.stderr)
+        sys.exit(1)
     n = build(items, name, a.site, a.out, a.limit)
     print(f"已生成 {a.out}，条目 {n}", file=sys.stderr)
     if n == 0:
