@@ -5,8 +5,52 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:29:04 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 10:16:22 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Discovery of Semiconductor Materials for Energy Applications: From Automated to Active-Learning-Driven Autonomous Workflows</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00421</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00421</guid>
+<description>Abstract The accelerating demand for advanced functional materials poses a fundamental challenge to the traditional human-driven research paradigm. Although high-throughput (HTP) experimentation and HTP computational screening have significantly augmented this paradigm, it struggles to keep pace with the rapidly increasing complexity of materials systems and material-to-device transfer. In this view, autonomous material discovery in robotized self-driving laboratories (SDLs) emerged as a powerful alternative, aiming to integrate experiments, decision-making, data infrastructure, and machine learning (ML). The versatility and complexity of SDLs are evolving rapidly, providing a strong rationale for a holistic review of the field’s current state and the key challenges shaping its progress. With this rationale in mind, we review the current state as perceived by a research team developing solution-processed, defect-tolerant semiconductor materials for energy-conversion applications. After a brief discussion of the history and methodology of ML approaches in materials science (Sections 1 and 2), we provide an overview of HTP experimentation as a foundation for the practical realization of the SDL concept (Section 3); discuss the current state of SDL development, focusing on autonomous workflows such as integrated robotic platforms (Section 4); and discuss the practical implementation of SDLs in exemplary cases of autonomous materials discovery workflows (Section 5), focused on or
+
+作者：Barabash Anastasia、Stroyuk Oleksandr、Wu Jianchang、Lüer Larry、Friederich Pascal、Brabec Christoph | DOI：10.1021/acs.chemrev.6c00421 | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Barabash Anastasia</dc:creator>
+<category>10.1021/acs.chemrev.6c00421</category>
+</item>
+<item>
+<title>Carbon Nitride-Supported Single-Atom Catalysts: Integration of Structure and Mechanisms in Catalytic Oxidation and Reduction Reactions</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00663</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00663</guid>
+<description>Abstract Single-atom catalysts (SACs) have redefined heterogeneous catalysis by enabling atomically distributed active sites on a support for maximum metal utilization. Graphitic carbon nitride (g-C3N4, CN), featuring a layered π-conjugated framework, tunable electronic structure, and abundant nitrogen coordination sites, has emerged as a distinctive platform for stabilizing and regulating isolated metal centers. Since the first demonstration of carbon nitride-supported SACs (CN-SACs) in 2015, this field has expanded from a proof-of-concept to a broad class of catalytic materials for photo-, electro-, and oxidant-assisted catalytic reactions. However, current understanding remains fragmented across reaction-specific studies, and a unified framework connecting atomic coordination, metal–support interactions, dynamic structural evolution and catalytic function is lacking. This review presents a mechanism-oriented perspective on CN-SACs, covering the structural chemistry of CN, synthetic approaches for isolated and multisite metal centers, and the fundamental principles governing catalytic behavior across diverse reaction systems. We further discuss the mechanisms of CN-SACs in regulating light harvesting, charge transfer, redox cycling, adsorbate activation, and reaction selectivity. Finally, we outline emerging opportunities in operando characterization, dynamic bonding, cooperative multisite catalysis, and scalable catalyst design, aiming to guide the development of CN-SACs f
+
+作者：Lin Jingkai、Tian Wenjie、Xu Hengyue、Sun Hongqi、Zhang Huayang、Wang Shaobin | DOI：10.1021/acs.chemrev.6c00663 | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Lin Jingkai</dc:creator>
+<category>10.1021/acs.chemrev.6c00663</category>
+</item>
+<item>
+<title>Parallel Nanopore Systems: Techniques and Applications</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00284</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00284</guid>
+<description>Abstract Nanopore sensing is a revolutionary technology for the analysis of single biomolecules by measuring their translocation through pores embedded in an insulating material. Applications include DNA and RNA sequencing as well as protein and small-molecule characterization. The ability to create parallel nanopore architectures, where many nanopores can measure a sample simultaneously, is a key determinant of statistical throughput and a major driver of progress in nanopore-based sensing technologies. As applications increasingly demand higher sensitivity, faster analysis, and robust quantification, parallelization offers a practical route to scaling performance without compromising the single-molecule resolution that makes nanopores so powerful. In this paper, we review examples of parallel nanopore systems and consider the challenges inherent in their implementation, including fabrication complexity, signal multiplexing, and maintaining uniform pore behavior across large arrays. We examine both solid-state and biological nanopores, highlighting how their distinct physical properties shape opportunities for parallel operation. In addition, we discuss ionic and optical detection schemes, comparing their suitability for high-density architectures and their potential to enable next-generation platforms for real-time, high-throughput molecular analysis.
+
+作者：Bell Nicholas A. W. | DOI：10.1021/acs.chemrev.6c00284 | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bell Nicholas A. W.</dc:creator>
+<category>10.1021/acs.chemrev.6c00284</category>
+</item>
+<item>
+<title>Carbonaceous Materials in Metal Halide Perovskite Photovoltaics: A Pathway to Stability and Commercial Viability</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00455</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00455</guid>
+<description>Abstract Metal halide perovskite photovoltaics have reached exceptional efficiencies, but their translation to durable, manufacturable modules remains limited by interfacial instability, ion redistribution, contact degradation, and process-induced heterogeneity. Carbonaceous materials offer more than a low-cost replacement for noble-metal electrodes: depending on their dimensionality, surface chemistry, network topology, and processing history, they can regulate charge extraction, defect activity, ionic transport, environmental shielding, and mechanical contact. This Review develops an architecture-conditioned causal framework that links material and process variables to intermediate interface–network states, direct transport and recombination constraints, and device-level performance. From this framework, five transferable design principles emerge: establish electronically active real contact, co-optimize carrier selectivity and defect regulation, maintain surface activation within a bounded window, preserve interfacial functionality during operation, and retain spatially uniform network connectivity. We further show that scale-up transforms carbon-electrode optimization from a mean-property problem into a distribution problem governed by spatial variations in contact and sheet resistance, morphology, adhesion, and degradation. Accordingly, progress toward commercialization requires stage-gated validation spanning reproducible feedstocks, interface physics, module-scale proc
+
+作者：Lee Seul-Yi、Park Byung-wook、Kumar Niraj、Padture Nitin P.、Seok Sang Il、Park Soo-Jin | DOI：10.1021/acs.chemrev.6c00455 | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Lee Seul-Yi</dc:creator>
+<category>10.1021/acs.chemrev.6c00455</category>
+</item>
 <item>
 <title>Bioinformatics of Nanopore Sequencing Data</title>
 <link>https://doi.org/10.1021/acs.chemrev.5c01058</link>
@@ -292,50 +336,6 @@
 <pubDate>Fri, 06 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Mondal Saptarsi</dc:creator>
 <category>10.1021/acs.chemrev.6c00269</category>
-</item>
-<item>
-<title>How to Engineer Biological Nanopores for Single-Molecule Capture and Discrimination</title>
-<link>https://doi.org/10.1021/acs.chemrev.5c00846</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.5c00846</guid>
-<description>Abstract Protein-based biological nanopores have emerged as versatile tools for sequencing biopolymers, identifying molecules, and probing reactions at the single-molecule level. Many biological nanopores have been characterized, revealing the significance of nanopore size, shape, and chemical composition in molecular detection and discrimination. Advancements in understanding the nanofluidic properties of nanopores have complemented engineering approaches expanding the possible applications of nanopore technology. Through a combination of structural insights, rational design, systematic screening, and molecular dynamics simulations, researchers have developed nanopores capable of distinguishing between ions, nucleic acids, peptides, and folded proteins with remarkable specificity and sensitivity. Building upon three decades of progress, this Review highlights recent engineering innovations, discusses ongoing challenges, and explores the prospects in the field.
-
-作者：Straathof Sabine、van den Noort Marco、Maglia Giovanni | DOI：10.1021/acs.chemrev.5c00846 | 类型：journal-article</description>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Straathof Sabine</dc:creator>
-<category>10.1021/acs.chemrev.5c00846</category>
-</item>
-<item>
-<title>Rearrangement Reactions in Polymers</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00545</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00545</guid>
-<description>Abstract Rearrangement reactions are critical transformations in organic synthesis, and a comprehensive look at how they have been utilized so far in polymeric contexts is missing. Historically, these transformations have been implemented within the polymer periphery (e.g., side chains), and recently, there has been an expanding effort to implement them into polymer backbones. Considering these efforts, we compile the history of rearrangement reactions as applied in polymer contexts, detailing mechanisms, reaction conditions, goals for implementation of rearrangement, and location of implementation (i.e., propagating species, side chains, polymer backbones). In organizing this work, we hope to guide the further development of rearrangements as general tools for polymer modification and design.
-
-作者：Jareczek Mark J.、Mondal Bhaskar D.、Abouelkheir Zuhair M.、Tonks Ian A.、Zhukhovitskiy Aleksandr V. | DOI：10.1021/acs.chemrev.6c00545 | 类型：journal-article</description>
-<pubDate>Fri, 30 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Jareczek Mark J.</dc:creator>
-<category>10.1021/acs.chemrev.6c00545</category>
-</item>
-<item>
-<title>Engineering Reversible Wet Adhesion: Physicochemical Principles from Molecular Interactions to Functional Biointerfaces</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00658</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00658</guid>
-<description>Abstract Interfacial hydration fundamentally constrains adhesion in aqueous and physiological environments by preventing intimate contact, competing for binding sites, and weakening the load-bearing interfaces. Although wet adhesives have been extensively designed for durable fixation, emerging technologies in soft robotics, wearable bioelectronics, and minimally invasive medicine require interfaces that can form adhesion, recover after reuse, or detach on-demand under hydrated conditions. This Review discusses reversible wet adhesion through two operational modes: Mode I, cyclic reusability through repeated restoration of adhesion over attachment-detachment cycles, and Mode II, on-demand detachability through trigger-induced conversion of a stable adhesive state into a weakly adherent state through a controlled, low-damage release pathway. We examine supramolecular interactions, dynamic covalent chemistry, mesoscale architectures, biomimetic designs, and hybrid strategies as complementary routes for regulating hydration, interfacial binding, mechanical dissipation, and adhesive state transitions at wet interfaces. We analyze how contact formation, hydration history, fracture pathways, loading history, test geometry, and biofluid exposure shape the measured performance. We further assess current methods for quantifying reusability, switching, durability, and biofluid tolerance, emphasizing failure mode-informed evaluation and standardized reporting criteria. Integrating hydra
-
-作者：Sun Hongrui、Deng Zexing、Yan Bingyu、Zhao Xin、Wu Zhengying、Gao Liang、Han Yong、Guo Baolin | DOI：10.1021/acs.chemrev.6c00658 | 类型：journal-article</description>
-<pubDate>Wed, 28 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Sun Hongrui</dc:creator>
-<category>10.1021/acs.chemrev.6c00658</category>
-</item>
-<item>
-<title>High-Entropy Materials for Electrochemical Gas Conversion</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00135</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00135</guid>
-<description>Abstract High-entropy materials (HEMs) are composed of multiple principal elements stabilized by the configurational entropy. They establish a new design paradigm in electrocatalysis by leveraging local disorder and multielement synergy to create diverse and tunable active site environments. While HEMs have been broadly reviewed, a focused and reaction-specific assessment of their role in gas-involved electrocatalysis is absent. This review fills that gap by examining entropy-driven design principles, entropy-guided synthesis, nanoscale structural control, and advanced characterization of HEMs and by linking these aspects to their reaction-specific catalytic behavior in gas-involved electrocatalysis. We build a unified framework linking high-entropy chemistry to catalytic function across five key reactions: the CO2 reduction reaction (CO2RR), hydrogen oxidation reaction (HOR), oxygen reduction reaction (ORR), nitrogen reduction reaction (NRR), and nitrogen oxidation reaction (NOR). We provide comprehensive coverage across all major HEM families, including high-entropy alloys, oxides, chalcogenides, hydroxides, fluorides, MXenes, and single-atom configurations, highlighting features unique to each system. Key challenges and future directions are outlined, including scalable synthesis, active-site identification, machine-learning-guided discovery, and interfacial engineering. This review provides a reaction-focused framework for advancing HEM-based electrocatalysis and offers g
-
-作者：Guo Hele、Gong Jiaming、Zhou Yazhou、Chu Kaibin、Liu Chaofan、Guan Yawen、Roeffaers Maarten B. J.、Hofkens Johan | DOI：10.1021/acs.chemrev.6c00135 | 类型：journal-article</description>
-<pubDate>Wed, 28 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Guo Hele</dc:creator>
-<category>10.1021/acs.chemrev.6c00135</category>
 </item>
 </channel>
 </rss>

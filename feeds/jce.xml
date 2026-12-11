@@ -5,7 +5,7 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:29:05 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 10:16:23 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Exploring Chemical Reactions through Basic Conceptions: A Classroom Activity Based on “Grundvorstellungen”</title>
@@ -294,17 +294,6 @@
 <category>10.1021/acs.jchemed.5c00721</category>
 </item>
 <item>
-<title>Electrochemical Production of High-Purity Hydrogen Peroxide: An Undergraduate Laboratory Experiment Using a Molecular Catalyst</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00278</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00278</guid>
-<description>Abstract The electrochemical production of high-purity hydrogen peroxide via the oxygen reduction reaction (ORR) offers a sustainable method for synthesizing this important chemical. This laboratory experiment, designed for undergraduate students, integrates fundamental chemistry, electrochemistry, and practical device fabrication knowledge. Using a molecular catalyst as a model, students explore catalyst preparation, electrochemical testing, and product quantification. The experiment covers key topics such as the mechanism of the ORR, the role of molecular catalysts, reaction pathways, and performance evaluation. Through hands-on experience in electrode fabrication and data analysis, students will develop a comprehensive understanding of how material properties influence electrochemical behavior and product yield. Students will be encouraged to critically identify sources of inefficiency and propose strategies for improving catalyst performance. By bridging theoretical knowledge with practical application, this experiment prepares students to contribute to the development of green chemistry solutions for the energy and chemical industries.
-
-作者：Jiang Qiu、Wang Jin-ge、Xia Chuan | DOI：10.1021/acs.jchemed.6c00278 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Jiang Qiu</dc:creator>
-<category>10.1021/acs.jchemed.6c00278</category>
-</item>
-<item>
 <title>A Course-Based Undergraduate Research Experience in Nonaqueous Redox Flow Battery Chemistry</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01387</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01387</guid>
@@ -314,6 +303,17 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Duran Karla</dc:creator>
 <category>10.1021/acs.jchemed.6c01387</category>
+</item>
+<item>
+<title>Electrochemical Production of High-Purity Hydrogen Peroxide: An Undergraduate Laboratory Experiment Using a Molecular Catalyst</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00278</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00278</guid>
+<description>Abstract The electrochemical production of high-purity hydrogen peroxide via the oxygen reduction reaction (ORR) offers a sustainable method for synthesizing this important chemical. This laboratory experiment, designed for undergraduate students, integrates fundamental chemistry, electrochemistry, and practical device fabrication knowledge. Using a molecular catalyst as a model, students explore catalyst preparation, electrochemical testing, and product quantification. The experiment covers key topics such as the mechanism of the ORR, the role of molecular catalysts, reaction pathways, and performance evaluation. Through hands-on experience in electrode fabrication and data analysis, students will develop a comprehensive understanding of how material properties influence electrochemical behavior and product yield. Students will be encouraged to critically identify sources of inefficiency and propose strategies for improving catalyst performance. By bridging theoretical knowledge with practical application, this experiment prepares students to contribute to the development of green chemistry solutions for the energy and chemical industries.
+
+作者：Jiang Qiu、Wang Jin-ge、Xia Chuan | DOI：10.1021/acs.jchemed.6c00278 | 类型：journal-article</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jiang Qiu</dc:creator>
+<category>10.1021/acs.jchemed.6c00278</category>
 </item>
 <item>
 <title>Development of a Portable 3D-Printed Fluorescence Imager for Student-Centered Learning in an Open-Lab Course</title>
