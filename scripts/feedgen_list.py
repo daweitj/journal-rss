@@ -7,20 +7,43 @@ feedgen_journal.py 的 sitemap 版覆盖不到的站用它：
   - 作者写在 citation_authors（复数，逗号分隔）
 其余同 feedgen_journal.py：详情页 citation_* 元信息 + 正文摘要兜底。
 
+反爬处理（2026-12 焊接学报 hjxb.hwi.com.cn 滑块验证事件后加固）：
+  - 识别天爱滑块 / “安全验证”挑战页（HTTP 200 但正文是验证页），不把它当文章入库；
+  - 命中挑战页时指数退避重试，多次仍失败则跳过该篇（宁可少条，不写垃圾条目）；
+  - 每篇请求前加随机小延迟，降低并发触发风控概率。
+
 用法:
   python3 feedgen_list.py --site https://x.com --name "某刊" \
       --list-url https://x.com/ --link-pattern "/article/doi/" --limit 30
 """
-import argparse, gzip, html, http.client, re, sys, time
+import argparse, gzip, html, http.client, random, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 from datetime import datetime, timezone, timedelta
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin
 from xml.sax.saxutils import escape
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
 TZ = timezone(timedelta(hours=8))
+
+
+class ChallengeError(Exception):
+    """目标站返回了滑块 / 安全验证页（HTTP 200 但不是文章正文）。"""
+
+
+def is_challenge(page):
+    if not page:
+        return False
+    head = page[:8000]
+    if re.search(r"<title>\s*安全验证\s*</title>", head, re.I):
+        return True
+    if "tianai-captcha" in page or "captcha-container" in page:
+        return True
+    # 小体积页面 + 验证特征（滑块页通常只有 5~15KB）
+    if len(page) < 20000 and ("安全验证" in page or "滑块" in page or "captcha" in page.lower()):
+        return True
+    return False
 
 
 def get(url, tries=3, timeout=30):
@@ -62,6 +85,8 @@ def meta(page, *names):
 
 def collect_list(list_url, pattern):
     page = get(list_url)
+    if is_challenge(page):
+        raise ChallengeError(list_url)
     out = []
     for href in re.findall(r'href=["\']([^"\'>]+)["\']', page):
         if pattern and not re.search(pattern, href):
@@ -75,6 +100,8 @@ def collect_list(list_url, pattern):
 
 def parse(url, date_fields):
     page = get(url)
+    if is_challenge(page):
+        raise ChallengeError(url)
     title = clean(meta(page, "citation_title", "og:title", "twitter:title")) or clean(
         (re.search(r"<title>([^<]*)</title>", page) or [None, ""])[1])
     desc = clean(meta(page, "citation_abstract", "description", "og:description", "dcterms.description"))
@@ -165,20 +192,48 @@ def main():
     name = a.name or a.site
     urls = []
     for lu in [x.strip() for x in a.list_url.split(",") if x.strip()]:
-        for u in collect_list(lu, a.link_pattern):
+        # 列表页本身也可能被滑块拦截，外层重试
+        for attempt in range(4):
+            try:
+                found = collect_list(lu, a.link_pattern)
+                break
+            except ChallengeError:
+                wait = 3 * (attempt + 1)
+                print(f"列表页被验证拦截，{wait}s 后重试({attempt + 1}/4): {lu}", file=sys.stderr)
+                time.sleep(wait)
+        else:
+            print("列表页持续被拦截，跳过:", lu, file=sys.stderr)
+            continue
+        for u in found:
             if u not in urls:
                 urls.append(u)
     print(f"列表页候选 {len(urls)} 条，抓取前 {a.limit} 篇…", file=sys.stderr)
 
     def one(u):
-        try:
-            return parse(u, a.date_fields.split(","))
-        except Exception as e:
-            print("跳过", u, str(e)[:60], file=sys.stderr)
-            return None
+        # 挑战页（滑块）重试：指数退避；网络异常由 parse 内 get 重试
+        for attempt in range(4):
+            try:
+                time.sleep(random.uniform(0.3, 1.2))  # 降速，降低触发风控概率
+                return parse(u, a.date_fields.split(","))
+            except ChallengeError:
+                wait = 2 * (attempt + 1) + random.uniform(0, 2)
+                print(f"  验证拦截，{wait:.0f}s 后重试({attempt + 1}/4): {u}", file=sys.stderr)
+                time.sleep(wait)
+            except Exception as e:
+                print("跳过", u, str(e)[:60], file=sys.stderr)
+                return None
+        print("放弃（持续安全验证）:", u, file=sys.stderr)
+        return None
 
-    with ThreadPoolExecutor(max_workers=max(1, a.workers)) as ex:
+    # 该脚本服务的 xml-journal / CMES 平台对并发敏感（滑块验证），并发封顶 2
+    eff_workers = max(1, min(a.workers, 2))
+    with ThreadPoolExecutor(max_workers=eff_workers) as ex:
         items = [x for x in ex.map(one, urls[:a.limit * 2]) if x]
+
+    # 保险：过滤任何漏网的验证页 / 空壳条目
+    items = [x for x in items
+             if x["title"] and x["title"] not in ("安全验证", "（无标题）")
+             and not is_challenge(x.get("desc", ""))]
     items.sort(key=lambda x: (x["dt"] or datetime.min.replace(tzinfo=TZ)), reverse=True)
     newest = max((x["dt"] for x in items if x["dt"]), default=None)
     if newest and a.max_age_days > 0:
