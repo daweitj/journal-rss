@@ -1,225 +1,281 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
-<channel>
-<title>焊接学报 — 最新发布</title>
-<link>https://hjxb.hwi.com.cn</link>
-<description>焊接学报 最新发布内容（标题、作者、摘要、DOI），由列表页与文章页元信息生成。</description>
-<language>zh-cn</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:44:37 +0800</lastBuildDate>
-<ttl>360</ttl>
-<item>
-<title>SiCf/SiC全陶瓷接头MAX相中间层设计及优化</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</guid>
-<description>连续碳化硅纤维增强碳化硅陶瓷基复合材料(SiCf/SiC)是新一代航空航天热端构件的核心候选材料，但可靠连接技术是制约其工程化应用的关键瓶颈. 为了突破瓶颈，文中提出Ti-Si-C体系直接反应合成Ti3SiC2 MAX相与Ti-Al-C前驱体体系转化形成Ti3SiC2 MAX相这两条技术路线，设计中间层体系，探究TiH2-SiC-C、表面覆碳Ti-Si共晶液相及Ti2AlC中间层 对接头微观组织与力学性能的影响规律.结果表明：Ti-Si-C体系受富Si环境制约，易生成Ti-Si脆性相，接头最大剪切强度仅32 MPa.Ti2AlC前驱体通过拓扑置换反应原位生成Ti3SiC2，可显著抑制脆性相产生，在1 250 ℃/5 min条件下获得接头剪切强度达52 MPa，组织致密、界面结合良好，更适合SiCf/SiC全陶瓷接头制备.可为MAX相中间层连接SiCf/SiC的工艺优化与机理分析提供理论依据与技术支撑.
-
-作者：路英瑶、马婷婷、陈新悦、刘善华、徐景亮、林盼盼、林铁松、何鹏 | DOI：10.12073/j.hjxb.20260430002</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>路英瑶</dc:creator>
-<category>10.12073/j.hjxb.20260430002</category>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260817003</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260817003</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260727002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260727002</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260107001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260107001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-<item>
-<title>安全验证</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</guid>
-<description></description>
-<pubDate>Fri, 11 Dec 2026 00:44:37 +0800</pubDate>
-</item>
-</channel>
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+  <channel>
+    <title>焊接学报 — 最新发布</title>
+    <link>https://hjxb.hwi.com.cn</link>
+    <description>焊接学报 最新发布内容（标题、作者、摘要、DOI），由列表页与文章页元信息生成。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Fri, 11 Dec 2026 10:13:05 +0800</lastBuildDate>
+    <ttl>360</ttl>
+    <item>
+      <title>BNi-2钎料真空钎焊Inconel625/ODS MoLa合金异种接头的界面组织演变及力学性能</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</guid>
+      <description>采用Ni基钎料BNi-2对氧化物弥散强化(oxide dispersion-strengthened，ODS) MoLa合金与Inconel 625镍基高温合金进行了真空钎焊连接，系统研究了钎焊温度对异种接头界面微观结构演化及力学性能的影响. 在1120 ~ 1210 ℃条件下制备 Inconel 625/ ODS MoLa合金钎焊接头，利用扫描电子显微镜(scanning electron microscopy，SEM)和能谱分析(energy dispersive spe…</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>赵玉敏</dc:creator>
+      <category>10.12073/j.hjxb.20260323001</category>
+    </item>
+    <item>
+      <title>SiCf/SiC全陶瓷接头MAX相中间层设计及优化</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</guid>
+      <description>连续碳化硅纤维增强碳化硅陶瓷基复合材料(SiCf/SiC)是新一代航空航天热端构件的核心候选材料，但可靠连接技术是制约其工程化应用的关键瓶颈. 为了突破瓶颈，文中提出Ti-Si-C体系直接反应合成Ti3SiC2 MAX相与Ti-Al-C前驱体体系转化形成Ti3SiC2 MAX相这两条技术路线，设计中间层体系，探究TiH2-SiC-C、表面覆碳Ti-Si共晶液相及Ti2AlC中间层 对接头微观组织与力学性能的影响规律.结果表明：Ti-Si-C体系受富Si环境制约，易生成Ti-S…</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>路英瑶</dc:creator>
+      <category>10.12073/j.hjxb.20260430002</category>
+    </item>
+    <item>
+      <title>NiCoMn中熵合金TIG焊接IN718高温合金接头组织与性能</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260107001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260107001</guid>
+      <description>IN718镍基高温合金因其优异的力学性能被广泛应用于航空航天等领域.然而，IN718合金在焊接热循环的作用下，熔池经历非平衡凝固，容易发生Nb元素的偏析，进而导致脆性有害Laves相在枝晶间的富集，严重降低了接头的力学性能，成为其结构完整性的技术制约.文中采用自主设计的NiCoMn中熵合金焊丝对IN718合金进行钨极惰性气体保护焊(tungsten-inert-gas welding, TIG)，系统研究了工艺参数对接头组织与性能的影响.结果表明，接头力学性能随焊接电流增加呈…</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>郁少毅</dc:creator>
+      <category>10.12073/j.hjxb.20260107001</category>
+    </item>
+    <item>
+      <title>Al-10Si-xNi钎料钎焊Al-Ce-La合金接头组织与性能</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260112002</guid>
+      <description>Al-RE铸造铝合金因其优异的耐热性、力学性能及耐腐蚀性能，被视为极具潜力的新型工程材料，其可靠连接技术是推动实际工程应用的关键.文中以Al-Ce-La铸造铝合金为研究对象，采用Al-10Si-xNi(x = 0, 1, 3, 5)系列钎料进行钎焊连接，系统探究Ni元素添加对钎焊接头综合性能的影响机制.通过差热分析表征钎料熔化特性，并结合扫描电子显微镜、能谱分析及X射线衍射等方法，深入分析了钎料微观组织、钎缝界面结构及反应产物的演变规律.结果表明，随着Ni含量的增加，钎料中A…</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>姚梦鸽</dc:creator>
+      <category>10.12073/j.hjxb.20260112002</category>
+    </item>
+    <item>
+      <title>金属超声波焊接分子动力学模拟研究进展</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</guid>
+      <description>超声波焊接技术具有过程短、接头力学性能好等优点，且具有绿色节能、环境友好的特性，目前在新能源车身及动力锂电池组和电气连接上得到广泛应用.然而，目前对于超声波机理的认识仍停留在宏观层面，对于界面上纳米尺寸的冶金机理认识有限.而分子动力学模拟能够在原子或分子层面直观呈现超声波焊接过程中材料相互作用及结构变化，不仅能够预测不同工艺参数对焊接质量的影响，还能帮助深入理解超声波焊接形成机制.文中对超声波焊接分子动力学模拟研究进行了全面综述，涵盖了国内外学者的最新进展，深入探讨了超声波焊…</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>李欢</dc:creator>
+      <category>10.12073/j.hjxb.20260117001</category>
+    </item>
+    <item>
+      <title>微沟槽辅助玻璃-黄铜纳秒激光微连接工艺及机理研究</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260104001</guid>
+      <description>石英玻璃与H62黄铜的异种材料微连接在光电子器件、微机电系统(micro-electro-mechanical system，MEMS)等领域具有重要应用价值，但玻璃激光吸收率低等问题导致常规激光焊接接头性能受限.文中提出一种基于玻璃微沟槽预处理的两步式焊接工艺，采用紫外激光在玻璃表面预制微沟槽后，进行加压无中间层激光透射焊接.研究分为两部分，第一部分通过单因素试验探究激光功率、重复频率、扫描速度及扫描次数对焊接接头强度的影响规律，确定最优工艺参数；第二部分引入玻璃微沟槽预处…</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>骆婧逸</dc:creator>
+      <category>10.12073/j.hjxb.20260104001</category>
+    </item>
+    <item>
+      <title>BCTW-GIA与双丝GMAW增材制造低碳钢/不锈钢双金属工艺对比</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260202001</guid>
+      <description>为改善电弧增材过程中沉积效率与热输入之间强耦合关联的问题，提出一种旁路耦合三丝间接电弧(bypass coupling triple-wire gas indirect arc, BCTW-GIA)增材制造方法，并将其应用于低碳钢/不锈钢双金属的增材制造领域.结果表明，BCTW-GIA工艺可以实现双金属的高效增材制造，沉积效率达到10.93 kg/h，相比于双丝熔化极气体保护焊(gas metal arc welding, GMAW)方法，效率提升了138.64%.在BCTW…</description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <dc:creator>巴现礼</dc:creator>
+      <category>10.12073/j.hjxb.20260202001</category>
+    </item>
+    <item>
+      <title>P92钢焊接接头蠕变微观组织演化及IV型裂纹形成机制</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</guid>
+      <description>针对P92钢焊接接头易发生IV型蠕变开裂的问题，以在605 ℃、25 MPa条件下服役70 000 h的P92钢主蒸汽管道为母材制备焊接接头，在650 ℃、55 MPa条件下开展分阶段蠕变试验，结合扫描电镜、电子背散射衍射及显微硬度测试，研究热影响区组织演化与蠕变损伤.结果表明：接头断裂寿命为7548 h，断裂发生于细晶热影响区(fine-grained heat-affected zone FGHAZ).该区蠕变孔洞在蠕变断裂时间的30%-40%阶段明显增多，蠕变断裂时间的…</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>车畅</dc:creator>
+      <category>10.12073/j.hjxb.20260520001</category>
+    </item>
+    <item>
+      <title>曲面电子装联的激光软钎焊机器人轨迹生成</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</guid>
+      <description>曲面电子装联广泛应用于飞行器智能蒙皮、电子皮肤及可穿戴器件等领域，但曲面多焊点机器人激光软钎焊过程中存在焊点空间分布离散、局部法向变化显著、末端姿态随动困难及连续作业节拍波动等问题.针对上述问题，文中构建面向曲面电子装联的机器人激光软钎焊系统，提出曲面焊点位姿获取与轨迹时间协同优化方法.结合RGB-D(red-green-blue plus depth)视觉、手眼标定及点云几何分析，实现曲面焊点三维位置获取、局部表面法向估计及激光器姿态构造；通过轨迹光顺、姿态连续插值及时间参…</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>李健轲</dc:creator>
+      <category>10.12073/j.hjxb.20260121001</category>
+    </item>
+    <item>
+      <title>石英玻璃/TC4钛合金脉冲串飞秒激光焊接接头组织及性能分析</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260620001</guid>
+      <description>为实现石英玻璃与TC4钛合金的高质量连接，采用脉冲串输出式飞秒激光对二者进行了焊接试验，重点考察脉冲串内所有单个脉冲能量的总和,即脉冲串能量，与一个脉冲串所包含的子脉冲数量，即子脉冲数两种工艺参数对焊接质量的影响.结果表明，脉冲串能量和子脉冲数主要影响激光对材料的局部热输入；热输入过高时，石英玻璃母材中会形成激光影响区，破坏其成分均一性.经工艺优化，确定最佳参数为脉冲串能量300 μJ、子脉冲数4.在此条件下，焊接界面形成连续、致密的熔合层，无气孔及未熔合缺陷，且此时接头抗剪…</description>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>王刚</dc:creator>
+      <category>10.12073/j.hjxb.20260620001</category>
+    </item>
+    <item>
+      <title>面向复杂曲面构件的电弧增材制造方法</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</guid>
+      <description>为解决承载曲面与附生薄壁结构共存的复杂曲面构件在电弧增材制造(wire arc additive manufacturing，WAAM)中区域几何差异大、姿态变化剧烈和连续成形稳定性不足的问题，提出一种分区路径规划与双轴变位机协同的制造方法.依据各区域曲率和材料沉积方向，采用差异化切片与路径规划策略，以改善路径连续性与层间沉积稳定性.在此基础上，利用离散焊道路径的空间几何关系，确定双轴变位机协同下的沉积姿态演化规律，实现沉积姿态的连续调节；同时结合工艺约束生成对应的沉积控制指…</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>王志丹</dc:creator>
+      <category>10.12073/j.hjxb.20260223001</category>
+    </item>
+    <item>
+      <title>YOLO-DCSM：融合多尺度特征提取的焊缝缺陷轻量化检测方法</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251231001</guid>
+      <description>针对传统焊缝缺陷检测算法在焊接过程中存在的检测精度不足、模型复杂度较高等问题，提出一种高效的轻量化焊缝缺陷检测算法—YOLO-DCSM.通过采用双卷积核下采样模块替代传统卷积下采样，增强网络特征提取能力.在C3K2模块中集成可切换空洞卷积，通过自适应调整空洞率来获取多尺度特征信息.在C2PSA模块中融合上下文锚框注意力机制，提高对缺陷的识别能力与定位精度.设计轻量化检测头Detect_MBC，实现参数量与计算复杂度的有效降低.试验结果表明，改进网络模型的参数量为2.09 M，…</description>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>徐鹏</dc:creator>
+      <category>10.12073/j.hjxb.20251231001</category>
+    </item>
+    <item>
+      <title>高熵合金绞镀缆丝激光熔覆工艺分析</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260817003</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260817003</guid>
+      <description>为了改善缆丝在激光熔覆过程中各组元熔化不同步、元素扩散不均匀的问题，并减少熔覆层出现偏析、裂纹、匙孔等缺陷，提出了一种绞制与电镀复合的绞镀缆丝激光熔覆工艺，系统开展了材料-工艺-组织-性能方面的研究工作. 结果表明，缆丝表面的镀层沿缆丝外轮廓连续均匀分布，厚度为22.7~26.99 μm. 采用绞镀缆丝激光熔覆制备的熔覆层，成形质量好，组织均匀致密，无明显的偏析、裂纹、匙孔等缺陷. 单道熔覆层平均显微硬度为544.89 HV，较采用无镀层缆丝制备的单道熔覆层提高48.5%.…</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>张凯华</dc:creator>
+      <category>10.12073/j.hjxb.20260817003</category>
+    </item>
+    <item>
+      <title>丝粉复合电弧增材梯度高强钢/高熵合金微观组织和力学性能</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260209001</guid>
+      <description>为解决极端海洋环境下结构材料强度、延展性难以兼顾的问题，采用丝粉复合电弧增材制造(wire powder hybrid arc additive manufacturing，WPHA-AM)技术制备FeCoCrNiMo0.2高熵合金(high-entropy alloy，HEA)/ER120S-G钢梯度结构，通过调控丝材与粉末的进料比例，制备出高熵合金相对含量从质量分数0%到100%平滑过渡的梯度结构材料.研究表明，随着高熵合金含量增加，材料微观组织从针状铁素体(BCC相)逐…</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>李佳斌</dc:creator>
+      <category>10.12073/j.hjxb.20260209001</category>
+    </item>
+    <item>
+      <title>铝合金电沉积焊接低温固相连接新方法</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</guid>
+      <description>面向集成电路封装中铝合金结构件对低热损伤、超薄板可靠连接的迫切需求，基于电化学原理提出了电沉积焊低温固相连接新方法，通过在铝合金待连接界面驱动铜离子定向还原与沉积，实现了厚度为500 μm的6061-T6铝合金低温固相焊接.研究了坡口角度分别为45°与70°，水浴温度分别为20 ℃、30 ℃、40 ℃和50 ℃对接头成形的影响，并重点分析了20 ℃、30 ℃和40 ℃下接头的微观组织及力学性能.结果表明，电化学毛化预处理在待连接区域表面形成了纳米多孔氧化层，通过界面互锁效应提…</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>王祎然</dc:creator>
+      <category>10.12073/j.hjxb.20260302001</category>
+    </item>
+    <item>
+      <title>摇动电弧窄间隙焊炬位置的被动视觉检测方法</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</guid>
+      <description>针对窄间隙焊接烟尘、弧光及飞溅等干扰引起焊接图像灰度分布不均，进而导致焊炬位置检测精度降低的问题，提出一种基于RANSAC双极性梯度极值(RANSAC bipolar gradient extrema, RANSAC-BGE)的焊丝图像分割与焊炬位置检测方法.该方法建立电弧位于坡口侧壁或中心的图像采集机制，研究焊丝ROI(region of interest)窗口尺寸对焊丝中心位置检测精度的影响规律，通过双极性梯度极值提取与双重极值过滤剔除由焊接干扰引起的异常边缘点，并基于R…</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>吴坤宇</dc:creator>
+      <category>10.12073/j.hjxb.20260703002</category>
+    </item>
+    <item>
+      <title>硅与蓝宝石的超快激光焊接工艺特性及机理分析</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</guid>
+      <description>为了实现硅(Si)与透明蓝宝石(Al2O3)的高精度可靠连接，采用波长为1 064 nm、脉宽为12 ps的超快激光系统开展异质焊接试验，系统探究激光功率、扫描速度、扫描间距对焊缝成形、界面结合及抗剪强度的影响规律.通过扫描电子显微镜(scanning electron microscope，SEM)及能谱仪(energy dispersive X-ray spectroscopy，EDS)分析了焊缝截面的微观结构及元素扩散行为.采用推拉力试验机定量评价了焊接接头的抗剪强度，…</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>黄怡晨</dc:creator>
+      <category>10.12073/j.hjxb.20260105001</category>
+    </item>
+    <item>
+      <title>超声振动作用下Inconel 690合金TIG熔敷层微观组织及力学性能研究</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260204001</guid>
+      <description>针对Inconel 690合金中高Ni-Cr成分在焊接时易产生晶界偏析严重及热裂纹等问题，设计了具备自动寻频功能的同轴复合超声-钨极惰性气体保护焊(ultrasonic-tungsten inert gas, U-TIG)焊接装备，并进行Inconel 690熔敷金属制备.同时，系统探究超声能量对熔覆层微观组织及力学性能的影响机理.结果表明，相比于传统TIG焊接，加入超声后，电弧发生收缩，焊缝熔宽增加，熔深降低，镍基合金湿润铺展获得大幅度提升.常规TIG熔敷层沿厚度方向存在明…</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>杨帆</dc:creator>
+      <category>10.12073/j.hjxb.20260204001</category>
+    </item>
+    <item>
+      <title>Cr-Nb与V增强铁基堆焊涂层组织及高温摩擦学性能</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</guid>
+      <description>为了明确不同合金化方式对铁基堆焊涂层高温摩擦磨损性能的影响，采用埋弧堆焊在Q235钢表面制备Cr-Nb和V涂层，分析其显微组织、室温硬度、高温硬度及600 ℃摩擦磨损性能，并通过XPS表征磨损表面化学状态.结果表明，2种涂层均含M7C3，并分别形成NbC和VC，碳化物体积分数分别为62.9% ± 4.2%和53.8% ± 1.8%；Cr-Nb涂层第2层室温基体区平均硬度为807.1 HV0.5，较V涂层高12.0%，V涂层在200 ~ 700 ℃下的硬度较高；600 ℃下，V…</description>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>姚鑫</dc:creator>
+      <category>10.12073/j.hjxb.20260615003</category>
+    </item>
+    <item>
+      <title>梯度结晶度导能筋对CF/PEEK超声波焊边缘效应的调控机制</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</guid>
+      <description>针对碳纤维增强热塑性复合材料超声波焊中的边缘过焊现象(即边缘效应)，以碳纤维增强聚醚醚酮(carbon fiber-reinforced polyetheretherketone, CF/PEEK)为对象，提出一种梯度结晶度导能筋(crystallinity-gradient energy director, CG-ED)界面调控方法.通过选区热处理构建边缘无定形区(non-crystalline region, NCR)和中心结晶区(crystalline region,…</description>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>杨苑铎</dc:creator>
+      <category>10.12073/j.hjxb.20260615002</category>
+    </item>
+    <item>
+      <title>融合传热机理的焊接温度场实时可计算方法</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260203001</guid>
+      <description>焊接温度场直接决定熔池演变与接头性能，是实现“形-性”协同控制的底层核心.然而，现有表征手段难以兼顾实时性与准确性，物理传感局限于表面二维信息，有限元模拟计算滞后，且纯数据驱动模型缺乏物理约束与时序动态响应能力.文中提出融合传热机理的温度场实时可计算方法，基于脉冲气体保护钨极电弧焊传热机理，通过Abaqus生成多工况温度场仿真数据，结合试验采集的电信号与熔池图像，构建物理-数据融合数据集；经图像处理提取熔池宽度特征，由液态神经网络(liquid neural network，…</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>董鑫源</dc:creator>
+      <category>10.12073/j.hjxb.20260203001</category>
+    </item>
+    <item>
+      <title>超声冲击处理对铝合金薄板激光焊接接头腐蚀疲劳寿命的影响</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260119001</guid>
+      <description>为了提高飞机铝合金焊接带筋整体壁板在腐蚀环境与疲劳载荷耦合作用下的服役安全性，采用超声冲击处理(ultrasonic impact treatment，UIT)铝合金薄板激光焊接T形接头，在质量分数为3.5%的NaCl溶液中开展三点弯曲疲劳试验，得到焊态和超声冲击态接头的S-N曲线，分析疲劳断口以及裂纹萌生和扩展规律.结果表明，两组接头的S-N曲线斜率相近，表明在不同应力水平下疲劳寿命的提升幅度基本一致；UIT仅使接头的疲劳寿命提高约1.46倍，显著小于空气环境下的疲劳延寿效…</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>张海</dc:creator>
+      <category>10.12073/j.hjxb.20260119001</category>
+    </item>
+    <item>
+      <title>热处理工艺对激光-CMT复合增材制造钛合金组织和性能影响</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260128001</guid>
+      <description>针对激光-冷金属过渡(cold metal transfer，CMT)复合增材制造TC4钛合金因快速凝固形成亚稳态α′马氏体组织，导致塑性差、残余应力高等问题，系统研究不同温度消应力热处理对合金微观组织演变与力学性能的影响规律.采用激光-CMT复合增材制造工艺制备TC4钛合金试样，并分别在600 ℃/4 h和850 ℃/2 h空冷条件下进行消应力热处理.利用光学显微镜、电子背散射衍射及力学性能测试等手段，对比分析沉积态及热处理态试样的晶粒形貌、织构特征、位错密度及拉伸性能.结…</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>张政</dc:creator>
+      <category>10.12073/j.hjxb.20260128001</category>
+    </item>
+    <item>
+      <title>脉冲电流处理对AZ91D超声波焊接接头组织及力学性能影响</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208002</guid>
+      <description>为改善AZ91D镁合金超声波焊接接头强度和塑性不足等问题，文中提出对超声波点焊接头施加高频脉冲电流处理(electropulsing treatment，EPT)的工艺.通过试验表征测试与COMSOL热-电耦合有限元仿真，系统探究了接头微区温升、微观组织演变及拉伸剪切性能.结果表明，EPT促使焊接界面电致塑性形变并再结晶结合.其中，焊齿下压区晶粒尺寸由38.67 μm显著细化至11.9 μm，接头硬度提升20%~25%，拉伸剪切载荷提高37.4%，断裂位移量增加33%，接…</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>申永和</dc:creator>
+      <category>10.12073/j.hjxb.20260208002</category>
+    </item>
+    <item>
+      <title>基于逆运动学的双臂类人焊接机器人</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</guid>
+      <description>为克服传统单臂焊接机器人在复杂姿态与多变轨迹作业适应能力方面的局限性，文中提出一种双臂类人焊接机器人系统.该系统能够执行类似焊工的操作，其左臂用于递送焊丝、右臂执行焊接操作；采用基于逆运动学的控制策略实现拟人化运动，防止因极端关节构型引起的碰撞；根据人工输入的焊缝起止位置与预设工具姿态，提出基于阻尼最小二乘的关节构型方法，并生成双臂运动轨迹.在固定工件及预设工艺参数条件下，开展304不锈钢平焊、对接焊和补片焊试验，以及Q355钢平焊试验.试验验证了所构建系统执行预设轨迹下双臂…</description>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>王振民</dc:creator>
+      <category>10.12073/j.hjxb.20260306002</category>
+    </item>
+    <item>
+      <title>3D组装中双面凸点转接板键合技术及可靠性</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</guid>
+      <description>为了满足电子设备小型化、高集成化及三维立体组装对高可靠垂直互连的需求，开展双面凸点转接板大尺寸焊球键合技术研究.采用重熔法制备1.2 mm和2.0 mm的Sn63Pb37焊球，并结合激光植球、热冲击(-55~125 ℃，200周期)与随机振动(15 g rms)试验及有限元分析开展研究.结果表明，所制备焊球组织致密，富Pb相均匀分布，焊点抗剪强度达25 MPa以上，界面形成约0.1 μm连续金属间化合物层；热冲击后，0.76 mm焊球焊点发生失效，而1.2 mm和2.0…</description>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>刘宝磊</dc:creator>
+      <category>10.12073/j.hjxb.20260413003</category>
+    </item>
+    <item>
+      <title>基于趋势分解与多尺度表征的系泊链闪光对焊异常检测方法</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</guid>
+      <description>闪光对焊是系泊链制造中最核心的工序，其过程同时涉及电、热、力及冶金耦合作用，具有强非平稳性、多阶段工艺演化以及多变量强耦合等特点，现有方法难以有效在线识别闪光对焊过程的异常.针对该问题，文中提出一种基于HP滤波分解与趋势支路Mamba增强的多尺度Transformer异常检测方法(TD-Mamba).首先，利用HP分解将系泊链闪光对焊过程中采集的原始多元时序信号解耦为反映预热循环、连续闪光及顶锻响应等阶段演化规律的趋势项，以及表征电流尖峰、位置抖动和压力突变等局部扰动的残差项…</description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>苏世杰</dc:creator>
+      <category>10.12073/j.hjxb.20260614001</category>
+    </item>
+    <item>
+      <title>振荡激光-TIG双丝复合焊制备异种钢窄间隙接头组织与性能分析</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</guid>
+      <description>低合金钢与奥氏体不锈钢的高质量连接是核电接管安全端制造的关键环节.两类材料理化性能差异显著，窄间隙多道焊热循环易加剧界面组织失配与应力集中，影响接头综合性能.文中围绕此问题开发了振荡激光-钨极氩弧焊(tungsten inert gas welding, TIG)双丝复合焊技术，以Inconel 52M镍基合金为填充金属、Inconel 690为过渡层，实现了40 mm厚SA508Ⅲ/316LN窄间隙接头高质量焊接.宏观成形方面，窄间隙接头无宏观焊接缺陷且异种金属界面间呈连续…</description>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>滕彬</dc:creator>
+      <category>10.12073/j.hjxb.20260617003</category>
+    </item>
+    <item>
+      <title>高温合金水导激光技术瓶颈问题突破路径与研究态势剖析</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260316001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260316001</guid>
+      <description>水导激光加工技术凭借加工距离长、精度高、热影响区小的优势，已成为加工高温合金气膜孔的有效手段. 然而，当前水导激光技术面临最大功率输出受限与高温合金加工时能量转化效率偏低的双重矛盾，严重制约了该技术的发展.文中系统梳理了水导激光加工高温合金领域的研究进展，重点围绕激光能量在耦合、传输、加工过程中的高效转化机制与工艺合理优化问题展开深入分析与评述. 结果表明，在耦合环节，光源选型、光束整形及耦合准精度对跨介质能量传递效率具有重要影响；传输阶段，激光在水射流中受吸收、散射及热效应…</description>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>孙谦</dc:creator>
+      <category>10.12073/j.hjxb.20260316001</category>
+    </item>
+    <item>
+      <title>马氏体耐热钢焊接中硼偏聚的原子尺度分析</title>
+      <link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260501001</link>
+      <guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260501001</guid>
+      <description>为揭示马氏体耐热钢焊接热影响区的晶界弱化机理，明确B元素晶界偏聚行为及其对晶界力学性能的调控规律，为焊接工艺优化与母材抗裂成分设计提供理论依据，采用光学显微分析、扫描电镜观测、电子探针元素表征结合第一性原理计算与热力学模拟的多尺度方法，对9Cr-3W-3Co马氏体耐热钢焊接接头开展系统研究. 结果表明，B在粗晶热影响区晶界发生显著偏聚，偏聚系数达3.81；B原子优先占据体心立方铁的八面体间隙位，偏聚能约为–0.35 eV，偏聚后B-p轨道与Fe-d轨道发生杂化，抑制Fe原子间…</description>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate>
+      <dc:creator>张玮</dc:creator>
+      <category>10.12073/j.hjxb.20260501001</category>
+    </item>
+  </channel>
 </rss>
