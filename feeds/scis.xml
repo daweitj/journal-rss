@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:13:26 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:15:54 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -52,6 +52,17 @@
 <category>10.1007/s11432-025-4896-4</category>
 </item>
 <item>
+<title>Type-specific prototype-enhanced heterogeneous graph learning for 3D scene graph prediction</title>
+<link>https://doi.org/10.1007/s11432-025-5174-2</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5174-2</guid>
+<description>
+
+作者：Ma Yanni、Liu Hao、Pei Yun、Guo Yulan、Gevers Theo、Oswald Martin R. | DOI：10.1007/s11432-025-5174-2 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ma Yanni</dc:creator>
+<category>10.1007/s11432-025-5174-2</category>
+</item>
+<item>
 <title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
 <link>https://doi.org/10.1007/s11432-025-4900-5</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4900-5</guid>
@@ -61,6 +72,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Xiangbin</dc:creator>
 <category>10.1007/s11432-025-4900-5</category>
+</item>
+<item>
+<title>Absolute pose estimation from line features by the intersections of tori in $${\mathbb S}^{3}$$</title>
+<link>https://doi.org/10.1007/s11432-026-5123-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5123-3</guid>
+<description>
+
+作者：Liu Yinlong、Wu Canyuan、Cao Hu | DOI：10.1007/s11432-026-5123-3 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Yinlong</dc:creator>
+<category>10.1007/s11432-026-5123-3</category>
 </item>
 <item>
 <title>L1-norm quantile regression with double screening mechanisms of basis functions for model-free time-series data scheduling</title>
@@ -314,28 +336,6 @@
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhang Yupeng</dc:creator>
 <category>10.1007/s11432-025-5078-y</category>
-</item>
-<item>
-<title>Adapting to industrial demands: state-guided self-calibration conditional diffusion transformer for time series forecasting</title>
-<link>https://doi.org/10.1007/s11432-024-5009-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-024-5009-0</guid>
-<description>
-
-作者：Liu Diju、Wang Yalin、Liu Chenliang、Yang Chunhua、Gui Weihua | DOI：10.1007/s11432-024-5009-0 | 类型：journal-article</description>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Diju</dc:creator>
-<category>10.1007/s11432-024-5009-0</category>
-</item>
-<item>
-<title>In-situ real-time force monitoring in sprint start analysis using multiresonant fiber-optic grating sensors</title>
-<link>https://doi.org/10.1007/s11432-026-5179-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5179-0</guid>
-<description>
-
-作者：Yue Liang、Zhang Bingrui、Gao Ziyue、Yin Yuansheng、Liu Ze、Wei Xuebin、Han Xile、Shu Yang | DOI：10.1007/s11432-026-5179-0 | 类型：journal-article</description>
-<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yue Liang</dc:creator>
-<category>10.1007/s11432-026-5179-0</category>
 </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Technological Sciences（ISSN 1674-7321）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:13:26 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:15:52 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>High-temperature superconducting magnets: A revolutionary technology for future ultra-high-speed maglev systems</title>
@@ -19,6 +19,17 @@
 <category>10.1007/s11431-026-3486-5</category>
 </item>
 <item>
+<title>A dynamic synergistic meta-framework guided by task variance metric for few-shot mechanical fault diagnosis</title>
+<link>https://doi.org/10.1007/s11431-026-3448-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3448-3</guid>
+<description>
+
+作者：Mu Mingzhe、Jiang Hongkai、Dong Yutong、Yang Qiao | DOI：10.1007/s11431-026-3448-3 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mu Mingzhe</dc:creator>
+<category>10.1007/s11431-026-3448-3</category>
+</item>
+<item>
 <title>Laboratory study of magnetic reconnection in Space Plasma Environment Research Facility (SPERF)</title>
 <link>https://doi.org/10.1007/s11431-025-3572-1</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3572-1</guid>
@@ -28,6 +39,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Huang Kai</dc:creator>
 <category>10.1007/s11431-025-3572-1</category>
+</item>
+<item>
+<title>Adaptive neural control for practical formation tracking of unmanned surface vehicles with marine disturbances</title>
+<link>https://doi.org/10.1007/s11431-026-3423-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3423-7</guid>
+<description>
+
+作者：Jiang Xiangli、Xia Guihua、Zhu Wenxu | DOI：10.1007/s11431-026-3423-7 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jiang Xiangli</dc:creator>
+<category>10.1007/s11431-026-3423-7</category>
 </item>
 <item>
 <title>Magnetically responsive soft composites with bistable states enable information encryption and logic operations</title>
@@ -314,28 +336,6 @@
 <pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Cai Qingdong</dc:creator>
 <category>10.1007/s11431-026-3432-6</category>
-</item>
-<item>
-<title>Event-based prescribed time inverse optimal control for multi-agent systems</title>
-<link>https://doi.org/10.1007/s11431-025-3437-3</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11431-025-3437-3</guid>
-<description>
-
-作者：Zheng Xiaohong、Lin Wenshuai、Ma Hui、Li Hongyi | DOI：10.1007/s11431-025-3437-3 | 类型：journal-article</description>
-<pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zheng Xiaohong</dc:creator>
-<category>10.1007/s11431-025-3437-3</category>
-</item>
-<item>
-<title>Breathable sensing papers for human health multi-signal monitoring</title>
-<link>https://doi.org/10.1007/s11431-026-3392-2</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3392-2</guid>
-<description>
-
-作者：Liu Yuqing、Wang Zhengxiao、Han Dongdong、Zhang Yonglai | DOI：10.1007/s11431-026-3392-2 | 类型：journal-article</description>
-<pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Yuqing</dc:creator>
-<category>10.1007/s11431-026-3392-2</category>
 </item>
 </channel>
 </rss>

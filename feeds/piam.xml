@@ -5,8 +5,41 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 12 Dec 2026 01:50:44 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 00:47:37 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>High-volume delithiated beta spodumene in 3D-printed concrete: fresh-state rheology, printability, and early-age performance</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02135-3</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02135-3</guid>
+<description>The rapid expansion of 3D-printed concrete (3DPC) is constrained by its cement-intensive composition, demanding a low-carbon cement substitute to reduce en
+
+作者：Safayet, Md Abu、Shaikh, Faiz Uddin Ahmed、Sarker, Prabir Kumar、Ahmed, Mizan | DOI：10.1007/s40964-026-02135-3 | 发布日期：2026/12/12</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Safayet, Md Abu</dc:creator>
+<category>10.1007/s40964-026-02135-3</category>
+</item>
+<item>
+<title>Mechanical characterization of Fused Deposition Modelling printed Acrylonitrile butadiene styrene parts using dynamic m​echanical analysis</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02138-0</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02138-0</guid>
+<description>As some of the Fused Deposition Modelling (FDM) printed parts are subject to structural loadings, their flexural strength can be ascertained through mechan
+
+作者：Jumle, P. N.、Ahuja, B. B.、Mulay, A. V.、Sonawane, B. U.、Chougule, V. N.、Kanake, Vikas | DOI：10.1007/s40964-026-02138-0 | 发布日期：2026/12/12</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jumle, P. N.</dc:creator>
+<category>10.1007/s40964-026-02138-0</category>
+</item>
+<item>
+<title>Integrating response surface methodology and artificial neural networks for response-specific optimization of FDM-printed PLA+ parts: insights into microstructure and mechanical properties</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02141-5</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02141-5</guid>
+<description>The mechanical performance of fused deposition modelling (FDM)-printed PLA+ parts is highly dependent on printing parameters, while the optimum conditions
+
+作者：Abdullah, Muhammad、Bukhari, Syed Masood Arif、Ali, Hafiz Liaqat、Husnain, Naveed、Anwar, Muhammad Tuoqeer、Sultan, Muhammad、Gohar, Ghulam Abbas、Khokhar, Masooma Amjad等 | DOI：10.1007/s40964-026-02141-5 | 发布日期：2026/12/12</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Abdullah, Muhammad</dc:creator>
+<category>10.1007/s40964-026-02141-5</category>
+</item>
 <item>
 <title>3D-printed palladated halloysite -polymer composite as an easily handled, separable and highly reusable catalyst for nitroarene hydrogenation</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02123-7</link>
@@ -303,39 +336,6 @@
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Vasilevskyi, Oleksandr</dc:creator>
 <category>10.1007/s40964-026-02117-5</category>
-</item>
-<item>
-<title>Laser powder bed fusion of functionally graded Ti–Nb alloys using a hybrid pre-alloyed and in-situ alloying approach: local structure–property relationships with potential biomedical relevance</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02091-y</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02091-y</guid>
-<description>Functionally graded Ti–Nb alloys are promising candidates for biomedical implants because they enable spatial tailoring of phase stability, elastic m
-
-作者：Leão, Lucas Acien Ruiz、Prandi, Gilberto Vicente、Valentim, Matheus、Sangali, Márcio、Rodrigues, João Felipe Queiroz、Alves da Silva, Carlos Samuel、Caram, Rubens、Contieri, Rodrigo José | DOI：10.1007/s40964-026-02091-y | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Leão, Lucas Acien Ruiz</dc:creator>
-<category>10.1007/s40964-026-02091-y</category>
-</item>
-<item>
-<title>Quantitative layer-thickness measurement in electron beam powder bed fusion using electron optical based surface reconstruction</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02070-3</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02070-3</guid>
-<description>Powder layer thickness in electron beam powder bed fusion (PBF-EB) is routinely assumed uniform at the nominal platform step. Yet, recoater mechanics and p
-
-作者：Alshammery, Omer A.、Lee, Kijoon、Truong, Dang Toan、You, Haojun、Taheri Andani, Mohsen | DOI：10.1007/s40964-026-02070-3 | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Alshammery, Omer A.</dc:creator>
-<category>10.1007/s40964-026-02070-3</category>
-</item>
-<item>
-<title>Dual-state fiber orientation architecture for short fiber composites: 3D printing and experimental validation</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02108-6</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02108-6</guid>
-<description>The design flexibility enabled by 3D printing is opening new opportunities for composite structures beyond the limitations of conventional manufacturing. H
-
-作者：Nuhoglu, Kaan、Yang, Qingda、Celik, Emrah | DOI：10.1007/s40964-026-02108-6 | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Nuhoglu, Kaan</dc:creator>
-<category>10.1007/s40964-026-02108-6</category>
 </item>
 </channel>
 </rss>

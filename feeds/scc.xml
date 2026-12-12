@@ -5,8 +5,30 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Chemistry（ISSN 1674-7291）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:13:25 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:15:51 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Controlling atomic separation for scalable alkaline water oxidation</title>
+<link>https://doi.org/10.1007/s11426-026-4047-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4047-8</guid>
+<description>
+
+作者：Cao Xuejie、Jiao Lifang | DOI：10.1007/s11426-026-4047-8 | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cao Xuejie</dc:creator>
+<category>10.1007/s11426-026-4047-8</category>
+</item>
+<item>
+<title>Advances and challenges in the asymmetric construction of chiral-at-metalloid and -metal centers</title>
+<link>https://doi.org/10.1007/s11426-026-4045-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4045-y</guid>
+<description>
+
+作者：Luo Xingjie、Cheng Lilei、Zheng Xingtao、Guo Yan、Wang Tianli | DOI：10.1007/s11426-026-4045-y | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Luo Xingjie</dc:creator>
+<category>10.1007/s11426-026-4045-y</category>
+</item>
 <item>
 <title>A new noncentrosymmetric fluorooxoborate with short-wave UV phase-matching capability</title>
 <link>https://doi.org/10.1007/s11426-026-3843-6</link>
@@ -294,17 +316,6 @@
 <category>10.1007/s11426-026-4040-1</category>
 </item>
 <item>
-<title>Dynamic cation–carbon interactions unlock efficient heavy-metal-free adiponitrile electrosynthesis</title>
-<link>https://doi.org/10.1007/s11426-026-4029-6</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4029-6</guid>
-<description>
-
-作者：Liu Xiang、Duan Haohong | DOI：10.1007/s11426-026-4029-6 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Xiang</dc:creator>
-<category>10.1007/s11426-026-4029-6</category>
-</item>
-<item>
 <title>Water gating at working CO2 electrolysis interfaces</title>
 <link>https://doi.org/10.1007/s11426-026-4027-x</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4027-x</guid>
@@ -316,26 +327,15 @@
 <category>10.1007/s11426-026-4027-x</category>
 </item>
 <item>
-<title>Quantifying the quality of the solid-electrolyte interphase: enabling lean-electrolyte lithium metal batteries with long-cycle stability</title>
-<link>https://doi.org/10.1007/s11426-026-4012-4</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4012-4</guid>
+<title>Dynamic cation–carbon interactions unlock efficient heavy-metal-free adiponitrile electrosynthesis</title>
+<link>https://doi.org/10.1007/s11426-026-4029-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4029-6</guid>
 <description>
 
-作者：Hu Chenji、Chen Liwei | DOI：10.1007/s11426-026-4012-4 | 类型：journal-article</description>
+作者：Liu Xiang、Duan Haohong | DOI：10.1007/s11426-026-4029-6 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Hu Chenji</dc:creator>
-<category>10.1007/s11426-026-4012-4</category>
-</item>
-<item>
-<title>Bifunctional polyimide-based conjugated porous organic polymers with abundant redox-active sites as dual-electrode materials for high-performance symmetric all-organic lithium-ion batteries</title>
-<link>https://doi.org/10.1007/s11426-026-3759-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3759-0</guid>
-<description>
-
-作者：Bai Qiaoshuang、Li Ji、Huang Kang、Wu Xinyuan、Zhu Youlong | DOI：10.1007/s11426-026-3759-0 | 类型：journal-article</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bai Qiaoshuang</dc:creator>
-<category>10.1007/s11426-026-3759-0</category>
+<dc:creator>Liu Xiang</dc:creator>
+<category>10.1007/s11426-026-4029-6</category>
 </item>
 </channel>
 </rss>

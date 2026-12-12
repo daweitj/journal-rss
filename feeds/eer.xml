@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Electrochemical Energy Reviews 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 12 Dec 2026 01:50:16 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 00:47:10 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Understanding the Stability of Cathode Materials in Advanced Proton Exchange Membrane Fuel Cells: From Principle to Application</title>
+<link>https://link.springer.com/article/10.1007/s41918-026-00301-3</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-026-00301-3</guid>
+<description>Proton exchange membrane fuel cells (PEMFCs) are widely recognized as sustainable energy conversion devices. Nevertheless, inadequate durability remains a
+
+作者：Li, Ruisong、Zhang, Xiaopeng、Chen, Min、Rao, Peng、Chen, Siwei、Wu, Bai、Zhong, Guotao、Miao, Zhengpei等 | DOI：10.1007/s41918-026-00301-3 | 发布日期：2026/12/11</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li, Ruisong</dc:creator>
+<category>10.1007/s41918-026-00301-3</category>
+</item>
 <item>
 <title>Irreversible Transfer Processes and Characterization and Simulation Techniques in Proton Exchange Membrane Water Electrolysis: A Review</title>
 <link>https://link.springer.com/article/10.1007/s41918-026-00300-4</link>
@@ -325,17 +336,6 @@
 <pubDate>Mon, 19 Jan 2026 00:00:00 +0800</pubDate>
 <dc:creator>Ghaffar, Soha</dc:creator>
 <category>10.1007/s41918-025-00275-8</category>
-</item>
-<item>
-<title>A Decade-Long Odyssey of “Rocking-Chair” Zinc-Ion Batteries</title>
-<link>https://link.springer.com/article/10.1007/s41918-025-00272-x</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-025-00272-x</guid>
-<description>Aqueous zinc-ion batteries (ZIBs) have emerged as promising candidates for safe and sustainable energy storage systems. However, conventional ZIBs face cri
-
-作者：He, Yi、Liu, Yongfu、Shang, Wenxu、Ma, Qianyi、Wei, Jing、Tan, Peng | DOI：10.1007/s41918-025-00272-x | 发布日期：2026/01/14</description>
-<pubDate>Wed, 14 Jan 2026 00:00:00 +0800</pubDate>
-<dc:creator>He, Yi</dc:creator>
-<category>10.1007/s41918-025-00272-x</category>
 </item>
 </channel>
 </rss>

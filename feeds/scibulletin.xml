@@ -5,19 +5,8 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:13:27 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:15:54 +0800</lastBuildDate>
 <ttl>360</ttl>
-<item>
-<title>Single-resonance coherent destruction of tunneling</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
-<description>
-
-作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yin Jun</dc:creator>
-<category>10.1016/j.scib.2026.12.006</category>
-</item>
 <item>
 <title>Intrinsic high-temperature-resistance aerospace fibers from structure to mission scenarios</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.019</link>
@@ -30,15 +19,15 @@
 <category>10.1016/j.scib.2026.12.019</category>
 </item>
 <item>
-<title>FormulaAgent: a model-agnostic self-optimizing agent for autonomous scientific formula discovery</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.008</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.008</guid>
+<title>Single-resonance coherent destruction of tunneling</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
 <description>
 
-作者：Song Zhilong、Zhou Qionghua、Ren Chunjin、Cao Zhipeng、Ju Minggang、Ling Chongyi、Wang Jinlan | DOI：10.1016/j.scib.2026.12.008 | 类型：journal-article</description>
+作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Song Zhilong</dc:creator>
-<category>10.1016/j.scib.2026.12.008</category>
+<dc:creator>Yin Jun</dc:creator>
+<category>10.1016/j.scib.2026.12.006</category>
 </item>
 <item>
 <title>Integrating multi-pathway accounting and topographic effects to reassess the greenhouse gas emission from hydropower</title>
@@ -52,15 +41,15 @@
 <category>10.1016/j.scib.2026.12.001</category>
 </item>
 <item>
-<title>IL-8–CXCR signaling mediates the protumorigenic functions of inflammation-induced intermediate basal cells and promotes antiandrogen resistance in prostate cancer</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.005</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.005</guid>
+<title>FormulaAgent: a model-agnostic self-optimizing agent for autonomous scientific formula discovery</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.008</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.008</guid>
 <description>
 
-作者：Zhang Xiaoyu、Zhang Xiaoqing、Shao Ruonan、Li Rong、Liu Lingrui、Song Cailu、Xie Xiaoming、Chen Dong | DOI：10.1016/j.scib.2026.12.005 | 类型：journal-article</description>
+作者：Song Zhilong、Zhou Qionghua、Ren Chunjin、Cao Zhipeng、Ju Minggang、Ling Chongyi、Wang Jinlan | DOI：10.1016/j.scib.2026.12.008 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Xiaoyu</dc:creator>
-<category>10.1016/j.scib.2026.12.005</category>
+<dc:creator>Song Zhilong</dc:creator>
+<category>10.1016/j.scib.2026.12.008</category>
 </item>
 <item>
 <title>A self-adaptive molecular-bridging cathode binder with mediated catalysis and enhanced Li+ transport enabling solid-state Li-S batteries</title>
@@ -83,6 +72,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhao Tong</dc:creator>
 <category>10.1016/j.scib.2026.12.017</category>
+</item>
+<item>
+<title>IL-8–CXCR signaling mediates the protumorigenic functions of inflammation-induced intermediate basal cells and promotes antiandrogen resistance in prostate cancer</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.005</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.005</guid>
+<description>
+
+作者：Zhang Xiaoyu、Zhang Xiaoqing、Shao Ruonan、Li Rong、Liu Lingrui、Song Cailu、Xie Xiaoming、Chen Dong | DOI：10.1016/j.scib.2026.12.005 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Xiaoyu</dc:creator>
+<category>10.1016/j.scib.2026.12.005</category>
 </item>
 <item>
 <title>AI-driven synthesis route prediction and design for inorganic crystalline materials: past, present, and future</title>
@@ -261,6 +261,17 @@
 <category>10.1016/j.scib.2026.12.024</category>
 </item>
 <item>
+<title>Associations of body shape, visceral adiposity, and metabolic function indices with risk of major noncommunicable diseases: evidence from a nationwide population cohort</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.007</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.007</guid>
+<description>
+
+作者：Wu Yi、Nie Limei、Cai Yue、Lin Chunying、Shen Yuan、Wang Zitong、Zhang Xiaoyan、Chen Bowang | DOI：10.1016/j.scib.2026.10.007 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wu Yi</dc:creator>
+<category>10.1016/j.scib.2026.10.007</category>
+</item>
+<item>
 <title>First determination of the full spin density matrix in ψ(3686)→ΛΛ¯</title>
 <link>https://doi.org/10.1016/j.scib.2026.09.056</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.09.056</guid>
@@ -283,17 +294,6 @@
 <category>10.1016/j.scib.2026.11.045</category>
 </item>
 <item>
-<title>Associations of body shape, visceral adiposity, and metabolic function indices with risk of major noncommunicable diseases: evidence from a nationwide population cohort</title>
-<link>https://doi.org/10.1016/j.scib.2026.10.007</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.007</guid>
-<description>
-
-作者：Wu Yi、Nie Limei、Cai Yue、Lin Chunying、Shen Yuan、Wang Zitong、Zhang Xiaoyan、Chen Bowang | DOI：10.1016/j.scib.2026.10.007 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wu Yi</dc:creator>
-<category>10.1016/j.scib.2026.10.007</category>
-</item>
-<item>
 <title>Agri-food connectivity drives the resurgence and geographic expansion of human brucellosis in China</title>
 <link>https://doi.org/10.1016/j.scib.2026.10.006</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.006</guid>
@@ -305,15 +305,15 @@
 <category>10.1016/j.scib.2026.10.006</category>
 </item>
 <item>
-<title>Complications and effectiveness at 3 years in women treated for pelvic organ prolapse with transvaginal mesh repair: results from the PRIMES Registry in China</title>
-<link>https://doi.org/10.1016/j.scib.2026.10.041</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.041</guid>
+<title>Ultra-stable and ultra-efficient quantum dot color conversion pixels enabled by ligand locking for full-color Micro-LEDs</title>
+<link>https://doi.org/10.1016/j.scib.2026.11.021</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.11.021</guid>
 <description>
 
-作者：Liang Shuo、Zhang Yiwei、Zhang Yuelun、Wang Liqun、Guo Jianbin、Liu Lubin、Han Chunhua、Hong Li | DOI：10.1016/j.scib.2026.10.041 | 类型：journal-article</description>
+作者：Long Rui、Deng Xiangzhen、Zhang Dengyin、Zhang Tonggui、Zhou Qipei、Wang Zhenhua、Qian Wenzhuo、Liu Xiangyu | DOI：10.1016/j.scib.2026.11.021 | 类型：journal-article</description>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liang Shuo</dc:creator>
-<category>10.1016/j.scib.2026.10.041</category>
+<dc:creator>Long Rui</dc:creator>
+<category>10.1016/j.scib.2026.11.021</category>
 </item>
 <item>
 <title>Resolving the scaling problem in proton-radius measurements of exotic nuclei</title>
@@ -327,15 +327,15 @@
 <category>10.1016/j.scib.2026.11.019</category>
 </item>
 <item>
-<title>Ultra-stable and ultra-efficient quantum dot color conversion pixels enabled by ligand locking for full-color Micro-LEDs</title>
-<link>https://doi.org/10.1016/j.scib.2026.11.021</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.11.021</guid>
+<title>Complications and effectiveness at 3 years in women treated for pelvic organ prolapse with transvaginal mesh repair: results from the PRIMES Registry in China</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.041</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.041</guid>
 <description>
 
-作者：Long Rui、Deng Xiangzhen、Zhang Dengyin、Zhang Tonggui、Zhou Qipei、Wang Zhenhua、Qian Wenzhuo、Liu Xiangyu | DOI：10.1016/j.scib.2026.11.021 | 类型：journal-article</description>
+作者：Liang Shuo、Zhang Yiwei、Zhang Yuelun、Wang Liqun、Guo Jianbin、Liu Lubin、Han Chunhua、Hong Li | DOI：10.1016/j.scib.2026.10.041 | 类型：journal-article</description>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Long Rui</dc:creator>
-<category>10.1016/j.scib.2026.11.021</category>
+<dc:creator>Liang Shuo</dc:creator>
+<category>10.1016/j.scib.2026.10.041</category>
 </item>
 </channel>
 </rss>

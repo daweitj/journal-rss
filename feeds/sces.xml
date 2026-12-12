@@ -5,8 +5,30 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Earth Sciences（ISSN 1674-7313）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:13:25 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:15:51 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>The engine of adaptive decision-making: Reinforcement learning in Earth system science</title>
+<link>https://doi.org/10.1360/s11430-026-2109-1</link>
+<guid isPermaLink="true">https://doi.org/10.1360/s11430-026-2109-1</guid>
+<description>
+
+作者：Yuan Shiwei、Lin Xin、Lu Yi、Meng Zhen、Du Erhu、Ding Lin、Li Xin | DOI：10.1360/s11430-026-2109-1 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yuan Shiwei</dc:creator>
+<category>10.1360/s11430-026-2109-1</category>
+</item>
+<item>
+<title>Microscopic hyperspectral imaging for fast detection of mineral phases in Chang’e-5 regolith sample</title>
+<link>https://doi.org/10.1360/s11430-025-2091-6</link>
+<guid isPermaLink="true">https://doi.org/10.1360/s11430-025-2091-6</guid>
+<description>
+
+作者：Wang Jiansheng、Lin Fanli、Dai Kaijie、Li Chunlai、He Zhiping、Li Qingli | DOI：10.1360/s11430-025-2091-6 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Jiansheng</dc:creator>
+<category>10.1360/s11430-025-2091-6</category>
+</item>
 <item>
 <title>Constructing a cross-scale framework to improve the Asian summer monsoon predictability on interdecadal scales</title>
 <link>https://doi.org/10.1360/s11430-026-2101-8</link>
@@ -28,6 +50,50 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Lintao</dc:creator>
 <category>10.1360/s11430-025-2076-6</category>
+</item>
+<item>
+<title>Evolutionary trend prediction and scenario simulation of urban-rural integrated development in China</title>
+<link>https://doi.org/10.1360/s11430-026-2083-6</link>
+<guid isPermaLink="true">https://doi.org/10.1360/s11430-026-2083-6</guid>
+<description>
+
+作者：Fang Chuanglin、Cui Xuegang、Wang Kewen、Chen Zehui、Liu Zhitao、Liu Menghang、Sun Biao、Liao Xia | DOI：10.1360/s11430-026-2083-6 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Fang Chuanglin</dc:creator>
+<category>10.1360/s11430-026-2083-6</category>
+</item>
+<item>
+<title>Early warning of bifurcation-induced critical transitions based on Kolmogorov entropy</title>
+<link>https://doi.org/10.1360/s11430-026-2099-4</link>
+<guid isPermaLink="true">https://doi.org/10.1360/s11430-026-2099-4</guid>
+<description>
+
+作者：Cai Chunhao、Wang Jiayu、Liu Qianze、He Wenping、Xie Xiaoqiang | DOI：10.1360/s11430-026-2099-4 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cai Chunhao</dc:creator>
+<category>10.1360/s11430-026-2099-4</category>
+</item>
+<item>
+<title>Comparative analysis of atmospheric sounding results from sounding rockets within a 4-hour interval</title>
+<link>https://doi.org/10.1360/s11430-025-2111-7</link>
+<guid isPermaLink="true">https://doi.org/10.1360/s11430-025-2111-7</guid>
+<description>
+
+作者：Cheng Huhua | DOI：10.1360/s11430-025-2111-7 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cheng Huhua</dc:creator>
+<category>10.1360/s11430-025-2111-7</category>
+</item>
+<item>
+<title>Low-Ti Ca-silicate inclusions in superdeep diamonds reveal carbon release from subducted slab harzburgite</title>
+<link>https://doi.org/10.1360/s11430-026-2081-5</link>
+<guid isPermaLink="true">https://doi.org/10.1360/s11430-026-2081-5</guid>
+<description>
+
+作者：Hao Xiaoshu、Zhang Yanfei、Wang Chao、Pan Fabin、Wu Xiang、Jin Zhenmin | DOI：10.1360/s11430-026-2081-5 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Hao Xiaoshu</dc:creator>
+<category>10.1360/s11430-026-2081-5</category>
 </item>
 <item>
 <title>From bulk water to water microdroplets: A new perspective on geological fluid research</title>
@@ -270,72 +336,6 @@
 <pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Hu Ruobai</dc:creator>
 <category>10.1007/s11430-025-2103-1</category>
-</item>
-<item>
-<title>Active penetration observations of Typhoon Wutip by the autonomous sailing vehicle Albatross</title>
-<link>https://doi.org/10.1007/s11430-025-2071-2</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11430-025-2071-2</guid>
-<description>
-
-作者：Li Yanjun、Li Peiliang | DOI：10.1007/s11430-025-2071-2 | 类型：journal-article</description>
-<pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Li Yanjun</dc:creator>
-<category>10.1007/s11430-025-2071-2</category>
-</item>
-<item>
-<title>Air-sea exchange of aromatic compounds under climate change: Implications for Southern Ocean carbon cycle</title>
-<link>https://doi.org/10.1007/s11430-025-2058-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11430-025-2058-0</guid>
-<description>
-
-作者：Liu Hanyang、Yue Fange、Cao Yue、Liu Hongwei、Chen Afeng、Xu Li、Gu Weihua、Kang Hui | DOI：10.1007/s11430-025-2058-0 | 类型：journal-article</description>
-<pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Hanyang</dc:creator>
-<category>10.1007/s11430-025-2058-0</category>
-</item>
-<item>
-<title>Exhumation history and growth of the Central Tibetan Plateau: Insights from low-temperature thermochronology of the Amdo Subterrane</title>
-<link>https://doi.org/10.1007/s11430-026-2057-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11430-026-2057-0</guid>
-<description>
-
-作者：Peng Heng、Wang Jianqiang、Wang Licheng、Zattin Massimiliano、Du Fangpeng、Zhang Hong、Chen Hongman、Wang Ping | DOI：10.1007/s11430-026-2057-0 | 类型：journal-article</description>
-<pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Peng Heng</dc:creator>
-<category>10.1007/s11430-026-2057-0</category>
-</item>
-<item>
-<title>Hydrogen occurrence and micropore-controlled adsorption in coals of different ranks: Implications for natural hydrogen in coal-bearing basins</title>
-<link>https://doi.org/10.1007/s11430-026-2054-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11430-026-2054-0</guid>
-<description>
-
-作者：Wang Lu、Jin Zhijun、Cai Yidong、Li Qian、Song Yu、Qiu Feng、Zhang Qian | DOI：10.1007/s11430-026-2054-0 | 类型：journal-article</description>
-<pubDate>Fri, 06 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Lu</dc:creator>
-<category>10.1007/s11430-026-2054-0</category>
-</item>
-<item>
-<title>Aridification in the Sichuan Basin during the 4.2 ka event: Multi-forcing mechanisms and its role in Baodun-Sanxingdui cultural transition</title>
-<link>https://doi.org/10.1007/s11430-026-2066-5</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11430-026-2066-5</guid>
-<description>
-
-作者：Zhao Bin、Wang Quan、He Chuntong、Shao Qingfeng、Zhao Kan、Liang Yijia、Wang Yongjin | DOI：10.1007/s11430-026-2066-5 | 类型：journal-article</description>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhao Bin</dc:creator>
-<category>10.1007/s11430-026-2066-5</category>
-</item>
-<item>
-<title>Spatial patterns and regional divergence of δ13C between CO2 and DIC across Chinese lakes</title>
-<link>https://doi.org/10.1007/s11430-026-2060-6</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11430-026-2060-6</guid>
-<description>
-
-作者：Liu Hu、Li Xiangzhong、Wang Huanye、Zhang Huan、Liu Zhonghui、Xiao Shangbin、Wang Zheng、Wang Zhoufeng | DOI：10.1007/s11430-026-2060-6 | 类型：journal-article</description>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Hu</dc:creator>
-<category>10.1007/s11430-026-2060-6</category>
 </item>
 </channel>
 </rss>

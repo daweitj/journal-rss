@@ -5,7 +5,7 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 01:44:21 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 00:37:46 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Introducing a Whey Protein Film for the Protection of Photonic Crystals: A Laboratory Teaching Case of a Multidisciplinary Experiment for Upper-Division Undergraduate</title>
@@ -28,6 +28,17 @@
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Bravo Moisés</dc:creator>
 <category>10.1021/acs.jchemed.6c00667</category>
+</item>
+<item>
+<title>A Smartphone-Based RGB Colorimetric Experiment for Fe(II) Quantitation: Integrating Digital Analysis into the Undergraduate Analytical Chemistry Curriculum</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00524</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00524</guid>
+<description>Abstract This laboratory experiment presents a smartphone-based RGB colorimetric method for the quantification of Fe(II) within the undergraduate analytical chemistry curriculum. The assay employs the well-established selective complexation of Fe2+ with 1,10-phenanthroline to form an orange-red complex, substituting the conventional spectrophotometer with a smartphone camera and a student-built, light-tight detection box fabricated from repurposed shipping materials. Quantitative analysis is achieved by measuring the blue channel (B) intensity of images captured from samples in a 96-well plate. The optimized linear range is determined to be 2–20 μmol/L, with a limit of detection (LOD) of 0.308 μmol/L and a limit of quantification (LOQ) of 1.03 μmol/L. Results obtained for standard samples demonstrate agreement with UV–visible spectrophotometry, yielding a relative error (RE) of ∼±6%. The uniqueness of this experiment resides not in the Fe(II)–1,10-phenanthroline chemistry or the general objective of teaching quantitative analysis, both of which are well established and achievable through conventional UV–vis experiments, but in the integration of smartphone-based digital image colorimetry with a low-cost, repurposed detection device and inquiry-based optimization of chromogenic conditions. This approach provides an accessible alternative for resource-limited laboratories while actively engaging students in digital data acquisition, method validation, and sustainable analytical
+
+作者：Chen Bei-Ni、Li Xi-Meng、Yang Tong、Liang Yue、Sun Yue、Zhang Jin | DOI：10.1021/acs.jchemed.6c00524 | 类型：journal-article</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Bei-Ni</dc:creator>
+<category>10.1021/acs.jchemed.6c00524</category>
 </item>
 <item>
 <title>Exploring Chemical Reactions through Basic Conceptions: A Classroom Activity Based on “Grundvorstellungen”</title>
@@ -314,17 +325,6 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zaki Syazwani Mohd</dc:creator>
 <category>10.1021/acs.jchemed.5c00721</category>
-</item>
-<item>
-<title>Electrochemical Production of High-Purity Hydrogen Peroxide: An Undergraduate Laboratory Experiment Using a Molecular Catalyst</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00278</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00278</guid>
-<description>Abstract The electrochemical production of high-purity hydrogen peroxide via the oxygen reduction reaction (ORR) offers a sustainable method for synthesizing this important chemical. This laboratory experiment, designed for undergraduate students, integrates fundamental chemistry, electrochemistry, and practical device fabrication knowledge. Using a molecular catalyst as a model, students explore catalyst preparation, electrochemical testing, and product quantification. The experiment covers key topics such as the mechanism of the ORR, the role of molecular catalysts, reaction pathways, and performance evaluation. Through hands-on experience in electrode fabrication and data analysis, students will develop a comprehensive understanding of how material properties influence electrochemical behavior and product yield. Students will be encouraged to critically identify sources of inefficiency and propose strategies for improving catalyst performance. By bridging theoretical knowledge with practical application, this experiment prepares students to contribute to the development of green chemistry solutions for the energy and chemical industries.
-
-作者：Jiang Qiu、Wang Jin-ge、Xia Chuan | DOI：10.1021/acs.jchemed.6c00278 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Jiang Qiu</dc:creator>
-<category>10.1021/acs.jchemed.6c00278</category>
 </item>
 <item>
 <title>A Course-Based Undergraduate Research Experience in Nonaqueous Redox Flow Battery Chemistry</title>
