@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Earth Sciences（ISSN 1674-7313）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 01:15:51 +0800</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:07:45 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>The engine of adaptive decision-making: Reinforcement learning in Earth system science</title>
@@ -52,17 +52,6 @@
 <category>10.1360/s11430-025-2076-6</category>
 </item>
 <item>
-<title>Evolutionary trend prediction and scenario simulation of urban-rural integrated development in China</title>
-<link>https://doi.org/10.1360/s11430-026-2083-6</link>
-<guid isPermaLink="true">https://doi.org/10.1360/s11430-026-2083-6</guid>
-<description>
-
-作者：Fang Chuanglin、Cui Xuegang、Wang Kewen、Chen Zehui、Liu Zhitao、Liu Menghang、Sun Biao、Liao Xia | DOI：10.1360/s11430-026-2083-6 | 类型：journal-article</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Fang Chuanglin</dc:creator>
-<category>10.1360/s11430-026-2083-6</category>
-</item>
-<item>
 <title>Early warning of bifurcation-induced critical transitions based on Kolmogorov entropy</title>
 <link>https://doi.org/10.1360/s11430-026-2099-4</link>
 <guid isPermaLink="true">https://doi.org/10.1360/s11430-026-2099-4</guid>
@@ -72,6 +61,17 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Cai Chunhao</dc:creator>
 <category>10.1360/s11430-026-2099-4</category>
+</item>
+<item>
+<title>Evolutionary trend prediction and scenario simulation of urban-rural integrated development in China</title>
+<link>https://doi.org/10.1360/s11430-026-2083-6</link>
+<guid isPermaLink="true">https://doi.org/10.1360/s11430-026-2083-6</guid>
+<description>
+
+作者：Fang Chuanglin、Cui Xuegang、Wang Kewen、Chen Zehui、Liu Zhitao、Liu Menghang、Sun Biao、Liao Xia | DOI：10.1360/s11430-026-2083-6 | 类型：journal-article</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Fang Chuanglin</dc:creator>
+<category>10.1360/s11430-026-2083-6</category>
 </item>
 <item>
 <title>Comparative analysis of atmospheric sounding results from sounding rockets within a 4-hour interval</title>
