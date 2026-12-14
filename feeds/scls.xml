@@ -5,8 +5,41 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Life Sciences（ISSN 1674-7305）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:07:45 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:24:37 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Leucine-rich α-2 glycoprotein 1 independently predicts adverse clinical events in acute coronary syndrome</title>
+<link>https://doi.org/10.1007/s11427-026-3641-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3641-3</guid>
+<description>
+
+作者：Li Kuibao、Zhang Zhiyong、Wang Xinyu、Luo Yuanhanyu、Hou Congcong、Liang Changzai、Gao Side、Li Long | DOI：10.1007/s11427-026-3641-3 | 类型：journal-article</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Kuibao</dc:creator>
+<category>10.1007/s11427-026-3641-3</category>
+</item>
+<item>
+<title>Geographic structuring of the soybean root rot pathobiome reveals region-specific assemblages and Phytophthora sojae-centric co-infection signatures across China</title>
+<link>https://doi.org/10.1007/s11427-026-3646-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3646-7</guid>
+<description>Abstract Complex crop diseases are increasingly recognized as pathobiome-level systems shaped by pathogen composition, abundance, geography, and polymicrobial interactions. Here, we developed soybean pathogenic microorganism quantification (SPM-quant), a crop-specific shotgun metagenomic framework integrating a curated database of 235 soybean pathogens, host-similarity masking, optimized taxonomic classification, and normalized pathogen-load estimation. In simulated pathogen communities, SPM-quant achieved higher taxon recovery and F1 scores and lower abundance-estimation error than an NCBI nt-based workflow, while reducing runtime and memory requirements by approximately 17.4- and 48.5-fold, respectively. Quantitative PCR further supported the semi-quantitative reliability of SPM-quant-derived pathogen loads. Application of SPM-quant to soybean root rot samples from three major production regions in China revealed pronounced geographic structuring of the pathobiome. The Northeast region harbored a relatively stable and high-load pathogen assemblage, whereas pathogen occurrence was more heterogeneous in the Huang-Huai-Hai and Southern regions. In the Northeast, diseased roots showed increased pathogen richness and total pathogen load, and machine-learning analysis identified Phytophthora sojae as the strongest disease- associated marker. Co-occurrence analysis and co-inoculation assays further prioritized an experimentally supported P. sojae - Alternaria co-infection signatur
+
+作者：Gao Long、Zhang Zhichao、Li Kainan、Gan Jiewen、Xie Xiaoying、Li Hangye、Zhang Xiaoyi、Jiao Xiaodan | DOI：10.1007/s11427-026-3646-7 | 类型：journal-article</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gao Long</dc:creator>
+<category>10.1007/s11427-026-3646-7</category>
+</item>
+<item>
+<title>CD34+CD73+ fibroblasts prevent Crohn’s disease progression by supporting stem cell function</title>
+<link>https://doi.org/10.1007/s11427-026-3542-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3542-1</guid>
+<description>
+
+作者：Lin Qiaowen、Wang Zhengting、Zhao Han、Li Jingcong、Tan Jianmei、Duan Zhenglan、Zhang Chen、Zhang Jiawei | DOI：10.1007/s11427-026-3542-1 | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Lin Qiaowen</dc:creator>
+<category>10.1007/s11427-026-3542-1</category>
+</item>
 <item>
 <title>Targeting STRA8 functionally restricts germline maturation without impairing early chimeric competence</title>
 <link>https://doi.org/10.1007/s11427-026-3504-y</link>
@@ -303,39 +336,6 @@
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Xiao Peng</dc:creator>
 <category>10.1007/s11427-026-3613-3</category>
-</item>
-<item>
-<title>Evolving global spatiotemporal patterns of all cancers and eight early-onset cancers among females: a population-based study</title>
-<link>https://doi.org/10.1007/s11427-026-3392-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3392-0</guid>
-<description>Abstract Early-onset cancers are a growing global challenge and contribute substantially to premature mortality, with females experiencing a disproportionately higher incidence than males. In this paper, we examined the most recent global incidence and evolving spatiotemporal patterns of all early-onset cancers and eight cancer types among females. Using the national incidence estimates from GLOBOCAN 2022, we identified the seven most common cancers among females (colorectum, lung, breast, cervix uteri, corpus uteri, ovary, and thyroid), and included gallbladder cancer, given its female predominance. We described the global distribution and female-to-male age-standardised incidence rate (ASIR) ratios in 2022 for all cancers and these eight selected cancers from 1998 to 2017 based on an extraction of data from Cancer Incidence in Five Continents Plus (CI5 Plus) in 38 countries. Country-specific changes in ASIRs were estimated using joinpoint regression, and Bayesian spatiotemporal models were fitted to account for temporal and country effects. Hotspots were defined as countries with significantly higher incidence rates than average, identified using Bayesian spatiotemporal models. In 2022, an estimated 2,010,793 new cases of early-onset cancer occurred in females and 1,087,755 in males, yielding a female-to-male ASIR ratio of 1.9 for all cancers combined. Between 1998 and 2017, the female-to-male ASIR ratio increased from 1.5 to 1.7, and female ASIRs for all early-onset cancer
-
-作者：Liao Yilan、Chen Yuqi、Du Rui、Wang Yan、Du Wei、Xu Bing、Lu Lingeng、Yao Xing | DOI：10.1007/s11427-026-3392-0 | 类型：journal-article</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liao Yilan</dc:creator>
-<category>10.1007/s11427-026-3392-0</category>
-</item>
-<item>
-<title>OLR1 suppresses antitumor T-cell immunity to promote tumor immune evasion</title>
-<link>https://doi.org/10.1007/s11427-026-3448-3</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3448-3</guid>
-<description>
-
-作者：Du Yanyun、Wang Yiwei、Zeng Bo、Li Hexian、Wu Jiaqi、Li Yangyang、He Ruirui、Wang Heping | DOI：10.1007/s11427-026-3448-3 | 类型：journal-article</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Du Yanyun</dc:creator>
-<category>10.1007/s11427-026-3448-3</category>
-</item>
-<item>
-<title>TimeVault enables RNA memory for cell fate-guided retrospective transcriptomics</title>
-<link>https://doi.org/10.1007/s11427-026-3573-1</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3573-1</guid>
-<description>
-
-作者：Zhang Haoran、Cao Yuhong、Yuan Yingjin | DOI：10.1007/s11427-026-3573-1 | 类型：journal-article</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Haoran</dc:creator>
-<category>10.1007/s11427-026-3573-1</category>
 </item>
 </channel>
 </rss>

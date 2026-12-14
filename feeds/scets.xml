@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Technological Sciences（ISSN 1674-7321）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:07:46 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:24:38 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>High-temperature superconducting magnets: A revolutionary technology for future ultra-high-speed maglev systems</title>
@@ -50,6 +50,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Jiang Xiangli</dc:creator>
 <category>10.1007/s11431-026-3423-7</category>
+</item>
+<item>
+<title>A study of feature analysis, optimized configuration, and dynamic collaborative regulation based on multi-type energy storages in the new generation of distribution network</title>
+<link>https://doi.org/10.1007/s11431-026-3496-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3496-5</guid>
+<description>Abstract This review aims to provide a structured analysis of mainstream multi-type energy storage technologies within the “source–grid–load–storage” new generation distribution network. Emphasis is placed on the technological characteristics, deployment status, and research progress in both China and abroad. First, the key features of representative thermal, electrochemical, and mechanical energy storage systems are summarized, together with an overview of domestic and international installation scales. The complementary advantages of long-duration thermal storage and short-duration electrochemical storage are discussed to highlight the potential of hybrid energy storage systems. Second, for islanded distribution networks, three major scientific issues associated with multi-type energy storage are examined: the performance enhancement and system optimization mechanisms of phase change thermal storage systems, the performance characterization and optimal configuration methodologies of vanadium redox flow batteries, and the screening, configuration, and coordinated regulation strategies of hybrid energy storage systems. Third, for grid-connected distribution networks, recent advances in digital twin technology for energy storage systems and energy optimization scheduling methods for the new-generation distribution network are reviewed. Finally, recommendations are proposed to support the multi-scenario application, planning, configuration, and operational management of energy 
+
+作者：Li Mingjia、Wang Rui、Tao Wenquan、Wang Ruilong、Mohamad Abdulmajeed A.、Ni Jingwei、Li Mengjie | DOI：10.1007/s11431-026-3496-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Mingjia</dc:creator>
+<category>10.1007/s11431-026-3496-5</category>
 </item>
 <item>
 <title>Magnetically responsive soft composites with bistable states enable information encryption and logic operations</title>
@@ -325,17 +336,6 @@
 <pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Zhen</dc:creator>
 <category>10.1007/s11431-026-3452-8</category>
-</item>
-<item>
-<title>A wearable multifunctional liquid-metal sensory interface with multimodal and multi-target sensing capabilities for smart home applications</title>
-<link>https://doi.org/10.1007/s11431-026-3432-6</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11431-026-3432-6</guid>
-<description>
-
-作者：Cai Qingdong、Chen Lifeng、Wu Hongya、Fu Xiaojian | DOI：10.1007/s11431-026-3432-6 | 类型：journal-article</description>
-<pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Cai Qingdong</dc:creator>
-<category>10.1007/s11431-026-3432-6</category>
 </item>
 </channel>
 </rss>

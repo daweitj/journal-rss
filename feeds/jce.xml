@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 23:39:46 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:58:00 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>From Carbon-Dot Fluorescence to Evidence-Based Evaluation of Green Chemistry and Sustainability: An Activity for Non-Chemistry Undergraduates</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01326</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01326</guid>
+<description>Abstract This article describes an 85 min informal chemistry activity that uses preprepared Common Cnidium Fruit-derived carbon dots (CCF-CDs) to connect fluorescence observation, accessible chemical explanation, and critical consideration of green chemistry and sustainability. The activity was designed for nonchemistry undergraduates and requires no student synthesis or instrumental characterization. Students articulate their existing associations with chemistry, observe CCF-CD samples under daylight and 365 nm ultraviolet light, connect the unfamiliar nanomaterial with familiar fluorescent objects, and evaluate the preparation and potential applications using criteria including feedstock, solvent, energy, purification, waste, safety, and scale-up. The activity was implemented with 50 students; open-ended responses and follow-up interviews with nine students were used to document student reactions and identify implementation issues. Students commonly recognized the visual appeal of the material, but their explanations and attitudes varied. Many also identified both favorable features and limitations of describing the preparation as green or sustainable. These observations are interpreted as feedback from one implementation rather than evidence of causal effectiveness. The article provides a revised, reproducible activity sequence, an instructor guide, student worksheets, discussion prompts, and evaluation materials.
+
+作者：Zhang Zengdong、Ouyang Meixuan、Pei Hebing、Guo Ruibin、Liu Nijuan、Mo Zunli | DOI：10.1021/acs.jchemed.6c01326 | 类型：journal-article</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Zengdong</dc:creator>
+<category>10.1021/acs.jchemed.6c01326</category>
+</item>
+<item>
+<title>Continuous-Flow Synthesis of Aromatic Amines in a Fixed-Bed Reactor Packed with a Carbocatalyst</title>
+<link>https://doi.org/10.1021/acs.jchemed.5c01637</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01637</guid>
+<description>Abstract The heterogeneous catalytic synthesis of high-value chemicals constitutes an essential pillar of undergraduate Applied Chemistry curricula. Although carbocatalysts, particularly graphene-based materials, have emerged as promising green catalysts for organic transformations, experimental modules that enable students to explore their practical applications remain notably underrepresented. In response, we have developed a comprehensive, research-oriented laboratory experiment for undergraduates, guided by an integrated teaching-research philosophy that prioritizes interdisciplinary thinking and engineering applicability. The experiment addresses a current topic of catalytic research: continuous-flow reduction of nitroaromatics using a metal-free CMFs@NHG carbocatalyst (N-doped holey graphene assembled on cotton microfibers). Through this module, students are introduced to foundational concepts in green carbocatalysis, fixed-bed reactor design, and flow chemistry. The experimental apparatus is both cost-effective and user-friendly, enabling interesting operation and facile data collection. Moreover, the employment of a metal-free catalytic system reinforces the principles of sustainability and waste minimization, key tenets of green chemistry. This research-embedded experiment fosters the development of students’ scientific reasoning, innovative problem-solving, and experimental proficiency. Moreover, this laboratory module effectively bridges the gap between academic re
+
+作者：Xi Jiangbo、Qiu Yuan、He Zhao-Lin、Wang Gang、Sun Qi、Xue Wenxuan、Chen Wei | DOI：10.1021/acs.jchemed.5c01637 | 类型：journal-article</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xi Jiangbo</dc:creator>
+<category>10.1021/acs.jchemed.5c01637</category>
+</item>
 <item>
 <title>Introducing a Whey Protein Film for the Protection of Photonic Crystals: A Laboratory Teaching Case of a Multidisciplinary Experiment for Upper-Division Undergraduate</title>
 <link>https://doi.org/10.1021/acs.jchemed.5c01267</link>
@@ -79,7 +101,7 @@
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01173</guid>
 <description>Abstract This study compared the effectiveness of virtual laboratories, simulations, and conventional teaching in improving secondary school students’ analytical chemistry practical skills. A quasi-experimental pretest–post-test nonequivalent control group design was employed. The study involved 187 Senior secondary school II (SS II) chemistry students selected from public and private secondary schools in Abuja Municipal Area Council, Nigeria. Students were assigned to three instructional groups: conventional teaching (n = 62), virtual laboratory instruction (n = 62), and simulation-based instruction (n = 63). Data were collected using the Analytical Chemistry Practical Skills Assessment (ACPSA) and the Students’ Perception Questionnaire (SPQ). Analysis of Covariance (ANCOVA), independent-samples t test, Pearson correlation, and Bonferroni post hoc comparisons were used for data analysis. The findings revealed significant differences among the instructional methods after control of the pretest scores [F(2,183) = 156.507, p &amp;lt; 0.001, and partial η2 = 0.631]. Virtual laboratory instruction produced the highest adjusted performance score (M = 34.908), which was significantly higher than both simulation-based instruction (M = 33.859; p = 0.031) and conventional teaching (M = 28.252; p &amp;lt; 0.001). The school type had no significant main effect on students’ practical skills [F(1,184) = 1.333, p = 0.250, and partial η2 = 0.007). Students in the virtual laboratory group had signif
 
-作者：Barnabas Joseph Nifu、Aransiol Sesan Abiodun、Chukwuyenu Asuai Nelson | DOI：10.1021/acs.jchemed.6c01173 | 类型：journal-article</description>
+作者：Barnabas Joseph Nifu、Aransiola Sesan Abiodun、Chukwuyenum Asuai Nelson | DOI：10.1021/acs.jchemed.6c01173 | 类型：journal-article</description>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Barnabas Joseph Nifu</dc:creator>
 <category>10.1021/acs.jchemed.6c01173</category>
@@ -314,28 +336,6 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Ding Bo</dc:creator>
 <category>10.1021/acs.jchemed.5c01701</category>
-</item>
-<item>
-<title>Integrating Innovative Assessment in Polymer Course: A Polymer Timeline Challenge of Polymer History</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c00721</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c00721</guid>
-<description>Abstract Teaching the history of polymer science is often challenging because students tend to perceive historical developments as isolated facts rather than as interconnected scientific advances that shape modern materials. To address this challenge, an interactive instructional activity known as “Polymer Timeline Challenge”, was implemented in the Polymer course for Materials Engineering Programme at the International Islamic University Malaysia (IIUM). The activity requires students to work collaboratively in small groups to construct digital timelines that illustrates major milestones in Polymer Science, from natural polymers to contemporary developments in smart and sustainable polymers. Using digital platforms such as Canva, Padlet, Google Slides, and Animaker, students integrated historical events, key scientists, polymer structures, processing methods, applications, and societal impacts into interactive multimedia presentations. The activity culminated in group presentations and class discussions that connected historical breakthroughs with modern challenges in sustainability, materials innovation, and engineering applications. Several groups further enhanced engagement through creative approaches, including role-play and multimedia storytelling. Instructor observations and student reflections indicated that the timeline format encouraged students to view polymer science as an evolving discipline rather than a collection of disconnected concepts. Students reported imp
-
-作者：Zaki Syazwani Mohd | DOI：10.1021/acs.jchemed.5c00721 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zaki Syazwani Mohd</dc:creator>
-<category>10.1021/acs.jchemed.5c00721</category>
-</item>
-<item>
-<title>A Course-Based Undergraduate Research Experience in Nonaqueous Redox Flow Battery Chemistry</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01387</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01387</guid>
-<description>Abstract Teaching electrochemistry well requires conceptual understanding, practical experience with measurement and analysis, and opportunities to apply both to a real electrochemical problem. We developed a course-based undergraduate research experience (CURE) in which students investigated metal acetylacetonate complexes as candidates for nonaqueous redox flow batteries (NARFBs). Students began with a shared investigation of Fe(acac)3 before working in teams to select, prepare, characterize, and electrochemically evaluate candidate complexes. Teams used primary literature, experimental results, and practical constraints to defend a final NARFB design recommendation. Structured discussions provided opportunities to troubleshoot results and revise experimental plans as the work progressed. The project was implemented across two course offerings with 29 students. Assessment results supported learning across all eight outcomes, with the strongest evidence for research planning, integration of experimental evidence, and scientific communication. Student reflections emphasized the value of open-ended work, iteration, and ownership.
-
-作者：Duran Karla、Patel Dhvani、Fahrenkrug Eli | DOI：10.1021/acs.jchemed.6c01387 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Duran Karla</dc:creator>
-<category>10.1021/acs.jchemed.6c01387</category>
 </item>
 </channel>
 </rss>

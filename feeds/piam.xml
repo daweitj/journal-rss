@@ -5,8 +5,30 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sun, 13 Dec 2026 23:46:01 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:02:28 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Characterisation of skeletal gyroid architectures fabricated via metal-Fused Filament Fabrication</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02132-6</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02132-6</guid>
+<description>This work explores AISI 316L skeletal gyroid architectures manufactured via metal-Fused Filament Fabrication. The designed cellular structures, with a targ
+
+作者：Polte, Julian、Del Conte, Erik Gustavo、Myrtaj, Altina、Paffetti, Andrea、de Sousa, Rogerio Ramos、Masoumi, Mohammad、Mele, Mattia | DOI：10.1007/s40964-026-02132-6 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Polte, Julian</dc:creator>
+<category>10.1007/s40964-026-02132-6</category>
+</item>
+<item>
+<title>Correction: Process parameter effects on melt pool dimensions along the build height and multi-criteria optimization in LPBF of M300 maraging steel</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02142-4</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02142-4</guid>
+<description>
+
+作者：Öztürk, Hakan Rasim、Redlich, Tobias、Wulfsberg, Jens Peter | DOI：10.1007/s40964-026-02142-4 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Öztürk, Hakan Rasim</dc:creator>
+<category>10.1007/s40964-026-02142-4</category>
+</item>
 <item>
 <title>High-volume delithiated beta spodumene in 3D-printed concrete: fresh-state rheology, printability, and early-age performance</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02135-3</link>
@@ -314,28 +336,6 @@
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Danish, Md Meraj</dc:creator>
 <category>10.1007/s40964-026-02102-y</category>
-</item>
-<item>
-<title>3D printed Voronoi hydroxyapatite scaffolds with engineered trabecular orientation for strength control</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02093-w</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02093-w</guid>
-<description>Recent advances in 3D printing technologies enable the fabrication of these kinds of structures with high precision. In the present work, Voronoi-based sca
-
-作者：D’Andrea, Luca、Verlato, Giulia、Olivera Jurjo, Nerea、Zamengo, Elisa、Bernardo, Enrico、Elsayed, Hamada、Vena, Pasquale | DOI：10.1007/s40964-026-02093-w | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>D’Andrea, Luca</dc:creator>
-<category>10.1007/s40964-026-02093-w</category>
-</item>
-<item>
-<title>Classification indicators of laser powder bed fusion process quality based on different 316L stainless steel powder conditions</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02117-5</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02117-5</guid>
-<description>Powder condition is one of the key factors influencing melt pool behavior and defect formation during laser powder bed fusion (LPBF). However, quantitative
-
-作者：Vasilevskyi, Oleksandr、Jones, Matthew、Cullinan, Michael | DOI：10.1007/s40964-026-02117-5 | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Vasilevskyi, Oleksandr</dc:creator>
-<category>10.1007/s40964-026-02117-5</category>
 </item>
 </channel>
 </rss>

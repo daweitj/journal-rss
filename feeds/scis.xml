@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:07:46 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:24:39 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -63,6 +63,17 @@
 <category>10.1007/s11432-025-5174-2</category>
 </item>
 <item>
+<title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
+<link>https://doi.org/10.1007/s11432-026-5287-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5287-8</guid>
+<description>
+
+作者：Han Guangyi、Zhai Wei、Yang Yuhang、Wang Zining、Cao Yang、Zha Zheng-Jun | DOI：10.1007/s11432-026-5287-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Han Guangyi</dc:creator>
+<category>10.1007/s11432-026-5287-8</category>
+</item>
+<item>
 <title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
 <link>https://doi.org/10.1007/s11432-025-4900-5</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4900-5</guid>
@@ -72,6 +83,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Xiangbin</dc:creator>
 <category>10.1007/s11432-025-4900-5</category>
+</item>
+<item>
+<title>Recursive binary identification with differential privacy and data tampering attacks</title>
+<link>https://doi.org/10.1007/s11432-026-5254-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5254-x</guid>
+<description>
+
+作者：Wang Jimin、Ke Jieming、Guo Jin、Zhao Yanlong | DOI：10.1007/s11432-026-5254-x | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Jimin</dc:creator>
+<category>10.1007/s11432-026-5254-x</category>
 </item>
 <item>
 <title>Absolute pose estimation from line features by the intersections of tori in $${\mathbb S}^{3}$$</title>
@@ -314,28 +336,6 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wei Wenjie</dc:creator>
 <category>10.1007/s11432-025-5176-6</category>
-</item>
-<item>
-<title>A sampling efficient optimization method in constrained reinforcement learning for cyber-physical systems</title>
-<link>https://doi.org/10.1007/s11432-024-5222-9</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-024-5222-9</guid>
-<description>
-
-作者：Liu Siwei、Jia Qing-Shan | DOI：10.1007/s11432-024-5222-9 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Siwei</dc:creator>
-<category>10.1007/s11432-024-5222-9</category>
-</item>
-<item>
-<title>Benchmarking the semantic segmentation for Chinese murals</title>
-<link>https://doi.org/10.1007/s11432-025-5078-y</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5078-y</guid>
-<description>
-
-作者：Zhang Yupeng、Zhou Yanlin、Han Ruize、Shen Zhijing、Yu Tianxiu、Feng Wei、Wan Liang | DOI：10.1007/s11432-025-5078-y | 类型：journal-article</description>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Yupeng</dc:creator>
-<category>10.1007/s11432-025-5078-y</category>
 </item>
 </channel>
 </rss>

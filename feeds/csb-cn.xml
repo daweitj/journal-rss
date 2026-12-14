@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>科学通报（ISSN 0023-074X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:07:55 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:24:40 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Cross-empowerment and boundary-breaking symbiosis: advancing theoretical innovation and technology translation of traditional Chinese medicine</title>
@@ -184,6 +184,17 @@
 <category>10.1360/csb-2026-1373</category>
 </item>
 <item>
+<title>From male sterility to targeted design: 60 years of technological leap and industrial transformation in hybrid rice</title>
+<link>https://doi.org/10.1360/csb-2026-1829</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1829</guid>
+<description>
+
+作者：Qian Qian、Bai Lianyang | DOI：10.1360/csb-2026-1829 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Qian Qian</dc:creator>
+<category>10.1360/csb-2026-1829</category>
+</item>
+<item>
 <title>From Subspecific Heterosis Utilization to Genome Intelligent Design: Development Vision for Northern Japonica Rice</title>
 <link>https://doi.org/10.1360/csb-2026-1500</link>
 <guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1500</guid>
@@ -193,28 +204,6 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Sun Jian</dc:creator>
 <category>10.1360/csb-2026-1500</category>
-</item>
-<item>
-<title>From Male Sterility to Targeted Design: 60 Years of Technological Leap and Industrial Transformation in Hybrid Rice</title>
-<link>https://doi.org/10.1360/csb-2026-1829</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1829</guid>
-<description>
-
-作者：Qian Qian、Bo Lianyang | DOI：10.1360/csb-2026-1829 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Qian Qian</dc:creator>
-<category>10.1360/csb-2026-1829</category>
-</item>
-<item>
-<title>The Succinate-&amp;alpha;-Ketoglutarate Axis Rewires Hematopoietic Stem Cell Fate and Offers New Therapeutic Clues for MDS</title>
-<link>https://doi.org/10.1360/csb-2026-1035</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1035</guid>
-<description>
-
-作者：Zhang Lingling、Wang Aoxue、Zhao Yuzheng、Ju Zhenyu | DOI：10.1360/csb-2026-1035 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Lingling</dc:creator>
-<category>10.1360/csb-2026-1035</category>
 </item>
 <item>
 <title>External-field coupling effects in altermagnets</title>
@@ -228,15 +217,26 @@
 <category>10.1360/csb-2026-1431</category>
 </item>
 <item>
-<title>Effects of MRI Scanning Protocols on Brain PET Radiomic Features in Simultaneous PET/MR Imaging</title>
-<link>https://doi.org/10.1360/csb-2026-1232</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1232</guid>
+<title>The Succinate-&amp;alpha;-Ketoglutarate Axis Rewires Hematopoietic Stem Cell Fate and Offers New Therapeutic Clues for MDS</title>
+<link>https://doi.org/10.1360/csb-2026-1035</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1035</guid>
 <description>
 
-作者：Zhang Tianhao、Wang Jingjuan、Cui Bixiao、Nie Binbin、Yang Hongwei、Zhou Qi、Lu Tao、Lu Jie | DOI：10.1360/csb-2026-1232 | 类型：journal-article</description>
+作者：Zhang Lingling、Wang Aoxue、Zhao Yuzheng、Ju Zhenyu | DOI：10.1360/csb-2026-1035 | 类型：journal-article</description>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Tianhao</dc:creator>
-<category>10.1360/csb-2026-1232</category>
+<dc:creator>Zhang Lingling</dc:creator>
+<category>10.1360/csb-2026-1035</category>
+</item>
+<item>
+<title>Photothermal Excitation and Thermoreflectance Detection for Micro- and Nanoscale Thermophysical Property Measurements: Principles, Methods, and Recent Advances</title>
+<link>https://doi.org/10.1360/csb-2026-1467</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1467</guid>
+<description>
+
+作者：Jiang Puqing、Chen Shanshan、Li Xiaobo、Yang Ronggui | DOI：10.1360/csb-2026-1467 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jiang Puqing</dc:creator>
+<category>10.1360/csb-2026-1467</category>
 </item>
 <item>
 <title>Analysis of Patent-Based Antibody Drugs for Alzheimer's Disease</title>
@@ -250,6 +250,39 @@
 <category>10.1360/csb-2026-1043</category>
 </item>
 <item>
+<title>Effects of MRI Scanning Protocols on Brain PET Radiomic Features in Simultaneous PET/MR Imaging</title>
+<link>https://doi.org/10.1360/csb-2026-1232</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1232</guid>
+<description>
+
+作者：Zhang Tianhao、Wang Jingjuan、Cui Bixiao、Nie Binbin、Yang Hongwei、Zhou Qi、Lu Tao、Lu Jie | DOI：10.1360/csb-2026-1232 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Tianhao</dc:creator>
+<category>10.1360/csb-2026-1232</category>
+</item>
+<item>
+<title>ATLAS实验上HH&amp;rarr;bb&amp;tau;&amp;tau;的研究</title>
+<link>https://doi.org/10.1360/csb-2026-1353</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1353</guid>
+<description>
+
+作者：Liu Yanlin | DOI：10.1360/csb-2026-1353 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Yanlin</dc:creator>
+<category>10.1360/csb-2026-1353</category>
+</item>
+<item>
+<title>Sixty years of a seed &amp;mdash;&amp;mdash;On the 60th anniversary of the publication of the distinguished scientist Yuan Longping&amp;rsquo;s Male Sterility in Rice and upon the release of this special section</title>
+<link>https://doi.org/10.1360/csb-2026-1906</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1906</guid>
+<description>
+
+作者：Gao Fu | DOI：10.1360/csb-2026-1906 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gao Fu</dc:creator>
+<category>10.1360/csb-2026-1906</category>
+</item>
+<item>
 <title>From atomic-scale images to public knowledge: Reflections on the standardization of transmission electron microscopy data</title>
 <link>https://doi.org/10.1360/csb-2026-1349</link>
 <guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1349</guid>
@@ -259,17 +292,6 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Shanshan</dc:creator>
 <category>10.1360/csb-2026-1349</category>
-</item>
-<item>
-<title>Divergent responses of ecological stoichiometric homeostasis to salinity between Phragmites australis leaves and soil microorganisms in estuarine marshes</title>
-<link>https://doi.org/10.1360/csb-2026-0970</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-0970</guid>
-<description>
-
-作者：Mi Mengbo、Liu Na、Zhan Pengfei、Huang Jiafang、Zhang Fengjiao、Tong Chuan | DOI：10.1360/csb-2026-0970 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Mi Mengbo</dc:creator>
-<category>10.1360/csb-2026-0970</category>
 </item>
 <item>
 <title>有机&amp;ndash;无机固废协同资源化：有机质&amp;ndash;铝硅反应界面组装与污染物转化调控</title>
@@ -283,6 +305,17 @@
 <category>10.1360/csb-2026-1283</category>
 </item>
 <item>
+<title>Divergent responses of ecological stoichiometric homeostasis to salinity between Phragmites australis leaves and soil microorganisms in estuarine marshes</title>
+<link>https://doi.org/10.1360/csb-2026-0970</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-0970</guid>
+<description>
+
+作者：Mi Mengbo、Liu Na、Zhan Pengfei、Huang Jiafang、Zhang Fengjiao、Tong Chuan | DOI：10.1360/csb-2026-0970 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mi Mengbo</dc:creator>
+<category>10.1360/csb-2026-0970</category>
+</item>
+<item>
 <title>Pump-intensity-induced nonlinear absorption transition of Te nanofilms</title>
 <link>https://doi.org/10.1360/csb-2026-1082</link>
 <guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1082</guid>
@@ -294,48 +327,15 @@
 <category>10.1360/csb-2026-1082</category>
 </item>
 <item>
-<title>Superfluid stiffness and phase coherence in superconducting KTaO&amp;lt;sub&amp;gt;3&amp;lt;/sub&amp;gt; interfaces</title>
-<link>https://doi.org/10.1360/csb-2026-1450</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1450</guid>
+<title>Research Progress on the Molecular Mechanisms and Targeted Intervention of SRC-Mediated Cardiovascular Aging</title>
+<link>https://doi.org/10.1360/csb-2026-1108</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1108</guid>
 <description>
 
-作者：Cheng Xiangbo、Pang Zhihong、Wu Jie | DOI：10.1360/csb-2026-1450 | 类型：journal-article</description>
+作者：Wang Linghuan、Han Dong | DOI：10.1360/csb-2026-1108 | 类型：journal-article</description>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Cheng Xiangbo</dc:creator>
-<category>10.1360/csb-2026-1450</category>
-</item>
-<item>
-<title>Exploring and Tuning Correlated Flat bands in Graphene systems</title>
-<link>https://doi.org/10.1360/csb-2026-1084</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1084</guid>
-<description>
-
-作者：Zhang Hongyun、Zhou Shuyun | DOI：10.1360/csb-2026-1084 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Hongyun</dc:creator>
-<category>10.1360/csb-2026-1084</category>
-</item>
-<item>
-<title>Mechanisms and Research Progress of Lactic Acid Bacteria-Derived Extracellular Vesicles in Regulating Intestinal Immune Homeostasis</title>
-<link>https://doi.org/10.1360/csb-2026-1056</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1056</guid>
-<description>
-
-作者：Wang Jialu、Hu Yongfei | DOI：10.1360/csb-2026-1056 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Jialu</dc:creator>
-<category>10.1360/csb-2026-1056</category>
-</item>
-<item>
-<title>A Turning Point in Fungal Sepsis: Why Does METRNL Deserve Attention?</title>
-<link>https://doi.org/10.1360/csb-2026-1287</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1287</guid>
-<description>
-
-作者：He Yueyue、Lai Xiaofei、Cao Ju | DOI：10.1360/csb-2026-1287 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>He Yueyue</dc:creator>
-<category>10.1360/csb-2026-1287</category>
+<dc:creator>Wang Linghuan</dc:creator>
+<category>10.1360/csb-2026-1108</category>
 </item>
 </channel>
 </rss>
