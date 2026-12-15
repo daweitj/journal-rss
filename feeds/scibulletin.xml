@@ -5,7 +5,7 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 01:24:39 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:44:58 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Single-resonance coherent destruction of tunneling</title>
@@ -19,17 +19,6 @@
 <category>10.1016/j.scib.2026.12.006</category>
 </item>
 <item>
-<title>Outdoor-to-indoor transport modifies toxicity of outdoor-origin PM2.5 across urban China</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.033</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.033</guid>
-<description>
-
-作者：Wang Zhuohan、Han Dongjia、Wang Shuxiao、Zhao Bin | DOI：10.1016/j.scib.2026.12.033 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Zhuohan</dc:creator>
-<category>10.1016/j.scib.2026.12.033</category>
-</item>
-<item>
 <title>Intrinsic high-temperature-resistance aerospace fibers from structure to mission scenarios</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.019</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.019</guid>
@@ -39,6 +28,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhu Ziyuan</dc:creator>
 <category>10.1016/j.scib.2026.12.019</category>
+</item>
+<item>
+<title>Outdoor-to-indoor transport modifies toxicity of outdoor-origin PM2.5 across urban China</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.033</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.033</guid>
+<description>
+
+作者：Wang Zhuohan、Han Dongjia、Wang Shuxiao、Zhao Bin | DOI：10.1016/j.scib.2026.12.033 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Zhuohan</dc:creator>
+<category>10.1016/j.scib.2026.12.033</category>
 </item>
 <item>
 <title>FormulaAgent: a model-agnostic self-optimizing agent for autonomous scientific formula discovery</title>
@@ -63,15 +63,15 @@
 <category>10.1016/j.scib.2026.12.001</category>
 </item>
 <item>
-<title>IL-8–CXCR signaling mediates the protumorigenic functions of inflammation-induced intermediate basal cells and promotes antiandrogen resistance in prostate cancer</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.005</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.005</guid>
+<title>Catalyst-free upcycling of plastics via microdroplets</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.067</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.067</guid>
 <description>
 
-作者：Zhang Xiaoyu、Zhang Xiaoqing、Shao Ruonan、Li Rong、Liu Lingrui、Song Cailu、Xie Xiaoming、Chen Dong | DOI：10.1016/j.scib.2026.12.005 | 类型：journal-article</description>
+作者：Dong Xixi、Liu Haihui、Li Jian | DOI：10.1016/j.scib.2026.10.067 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Xiaoyu</dc:creator>
-<category>10.1016/j.scib.2026.12.005</category>
+<dc:creator>Dong Xixi</dc:creator>
+<category>10.1016/j.scib.2026.10.067</category>
 </item>
 <item>
 <title>A self-adaptive molecular-bridging cathode binder with mediated catalysis and enhanced Li+ transport enabling solid-state Li-S batteries</title>
@@ -85,6 +85,17 @@
 <category>10.1016/j.scib.2026.12.007</category>
 </item>
 <item>
+<title>IL-8–CXCR signaling mediates the protumorigenic functions of inflammation-induced intermediate basal cells and promotes antiandrogen resistance in prostate cancer</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.005</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.005</guid>
+<description>
+
+作者：Zhang Xiaoyu、Zhang Xiaoqing、Shao Ruonan、Li Rong、Liu Lingrui、Song Cailu、Xie Xiaoming、Chen Dong | DOI：10.1016/j.scib.2026.12.005 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Xiaoyu</dc:creator>
+<category>10.1016/j.scib.2026.12.005</category>
+</item>
+<item>
 <title>Dietary alkaloid engages a Muribaculum intestinale–melatonin axis to suppress intestinal tumorigenesis</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.017</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.017</guid>
@@ -94,6 +105,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhao Tong</dc:creator>
 <category>10.1016/j.scib.2026.12.017</category>
+</item>
+<item>
+<title>Endothelial BACE1 impairs insulin signaling to drive cerebral small vessel disease and stroke</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.030</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.030</guid>
+<description>
+
+作者：Li Jianyu、Lin Tingting、Long Zhenyu、Lin Jun、Gao Feng、Shen Yong | DOI：10.1016/j.scib.2026.10.030 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Jianyu</dc:creator>
+<category>10.1016/j.scib.2026.10.030</category>
 </item>
 <item>
 <title>Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters</title>
@@ -107,6 +129,17 @@
 <category>10.1016/j.scib.2026.12.028</category>
 </item>
 <item>
+<title>ROMO1 loss in cholinergic neurons induces mitochondrial ultrastructural damage and ALS-like neuromuscular degeneration</title>
+<link>https://doi.org/10.1016/j.scib.2026.08.063</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.08.063</guid>
+<description>
+
+作者：Nie Wei、Jing Zhiwen、Cheng Linling、Li Lin-Lin、Bai Yuxiao、Xu Fengli、Li Sihan、Lin Limei | DOI：10.1016/j.scib.2026.08.063 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Nie Wei</dc:creator>
+<category>10.1016/j.scib.2026.08.063</category>
+</item>
+<item>
 <title>AI-driven synthesis route prediction and design for inorganic crystalline materials: past, present, and future</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.003</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.003</guid>
@@ -116,6 +149,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Liu Chang</dc:creator>
 <category>10.1016/j.scib.2026.12.003</category>
+</item>
+<item>
+<title>Gate-reconfigurable vertical photodetectors enabled by field-permeable carbon nanotube array electrodes</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.029</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.029</guid>
+<description>
+
+作者：Wang Zhongpu、Wang Tianyu、Han Yanxin、Li Baini、Xia Ming、Shen Hongzhi、Li Yahui、Sheng Xin | DOI：10.1016/j.scib.2026.12.029 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Zhongpu</dc:creator>
+<category>10.1016/j.scib.2026.12.029</category>
 </item>
 <item>
 <title>Stability, not just crisis: a long-term view of climate and society</title>
@@ -129,6 +173,50 @@
 <category>10.1016/j.scib.2026.12.004</category>
 </item>
 <item>
+<title>MeCP2 stabilizes the glucocorticoid system in active chromatin regions</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.066</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.066</guid>
+<description>
+
+作者：Liu Daiyuan、Chen Jianhui、Wang Xueyi、Zhang Xudong、Wang Renying、Yang Lei、Rao Xinyu、Zheng Xinyue | DOI：10.1016/j.scib.2026.10.066 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Daiyuan</dc:creator>
+<category>10.1016/j.scib.2026.10.066</category>
+</item>
+<item>
+<title>AI-powered earthquake detection uncovers hidden active faults spanning the eastern Qinghai-Xizang Plateau to North China</title>
+<link>https://doi.org/10.1016/j.scib.2026.05.042</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.05.042</guid>
+<description>
+
+作者：Wang Shiguang、Wang Weilai、Fang Lihua、Replumaz Anne、Hong Shunying、Wang Dun、Zheng Wenjun、Li Haibing | DOI：10.1016/j.scib.2026.05.042 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Shiguang</dc:creator>
+<category>10.1016/j.scib.2026.05.042</category>
+</item>
+<item>
+<title>Exploiting nano-deliquescence for ambient dry welding of gold nanostructures</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.044</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.044</guid>
+<description>
+
+作者：Peng Xudong、He Jingyi、Wu Juanshu、Su An、He Guangyu、Wu Jie、Chen Hongyu | DOI：10.1016/j.scib.2026.10.044 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Peng Xudong</dc:creator>
+<category>10.1016/j.scib.2026.10.044</category>
+</item>
+<item>
+<title>Multiscale molecular engineering of a thermogelling polymer integrating quantum mechanics, polymer chemistry and artificial intelligence</title>
+<link>https://doi.org/10.1016/j.scib.2026.08.067</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.08.067</guid>
+<description>
+
+作者：Sun Tao、Rao Weihan、Li Junyi、Li Lingxi、Wei Yiman、Cui Shuquan、Li Wenqian、Zhang Yanshuang | DOI：10.1016/j.scib.2026.08.067 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun Tao</dc:creator>
+<category>10.1016/j.scib.2026.08.067</category>
+</item>
+<item>
 <title>Perspective of photo-assisted aqueous zinc-ion batteries: from mechanistic insights to integration pathways</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.010</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.010</guid>
@@ -138,6 +226,50 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zheng Chen</dc:creator>
 <category>10.1016/j.scib.2026.12.010</category>
+</item>
+<item>
+<title>Engineered nanobiotechnology for cancer immunotherapy</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.062</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.062</guid>
+<description>
+
+作者：Mao Chengqiong、Liu Yang、Wang Jun | DOI：10.1016/j.scib.2026.10.062 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mao Chengqiong</dc:creator>
+<category>10.1016/j.scib.2026.10.062</category>
+</item>
+<item>
+<title>Coordination engineering enables highly selective generation of carbonate radicals for enhanced Fenton-like reactions</title>
+<link>https://doi.org/10.1016/j.scib.2026.09.051</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.09.051</guid>
+<description>
+
+作者：Huang Yuxiong、Huang Chenyang、Li Guoxin、Tan Xianjun | DOI：10.1016/j.scib.2026.09.051 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Huang Yuxiong</dc:creator>
+<category>10.1016/j.scib.2026.09.051</category>
+</item>
+<item>
+<title>Mosaic chromosomal alterations for colorectal cancer risk stratification in a large multicenter case-control study</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.052</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.052</guid>
+<description>
+
+作者：Guo Jiayi、Cai Yimin、Shi Ke、Xu Li、Jiang Yuan、Zhang Ming、Lu Zequn、Ning Caibo | DOI：10.1016/j.scib.2026.10.052 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Guo Jiayi</dc:creator>
+<category>10.1016/j.scib.2026.10.052</category>
+</item>
+<item>
+<title>Electroweak baryogenesis from collapsing domain walls</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.022</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.022</guid>
+<description>
+
+作者：Bai Yang、Lyu Kun-Feng、Zhao Yue | DOI：10.1016/j.scib.2026.12.022 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bai Yang</dc:creator>
+<category>10.1016/j.scib.2026.12.022</category>
 </item>
 <item>
 <title>Rebalancing mitochondrial iron and calcium homeostasis in acute kidney injury</title>
@@ -151,6 +283,17 @@
 <category>10.1016/j.scib.2026.12.032</category>
 </item>
 <item>
+<title>Dynamic embeddedness within the structural connectome characterizes macroscale functional organization of the human brain</title>
+<link>https://doi.org/10.1016/j.scib.2026.08.060</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.08.060</guid>
+<description>
+
+作者：Shi Weiyang、Chu Congying、Li Wen、Fan Lingzhong、Li Siyang、Cheng Luqi、Song Ming、Wang Haiyan | DOI：10.1016/j.scib.2026.08.060 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shi Weiyang</dc:creator>
+<category>10.1016/j.scib.2026.08.060</category>
+</item>
+<item>
 <title>Population movement and the spread of eyed needles across Ice Age Eurasia</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.015</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.015</guid>
@@ -162,180 +305,37 @@
 <category>10.1016/j.scib.2026.12.015</category>
 </item>
 <item>
-<title>Trop2-targeted PET/CT with 68Ga-MY6349 in craniopharyngioma: a prospective feasibility study</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.021</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.021</guid>
+<title>A glimpse of dark matter in LUX-ZEPLIN?</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.054</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.054</guid>
 <description>
 
-作者：Song Yu、Zhou Xianzhe、Xiang Jialin、Xie Hexin、Gao Hannan、Zhao Yutong、Lu Pengwei、Tang Jun | DOI：10.1016/j.scib.2026.12.021 | 类型：journal-article</description>
+作者：Cai Yi-Fu、Visinelli Luca | DOI：10.1016/j.scib.2026.10.054 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Song Yu</dc:creator>
-<category>10.1016/j.scib.2026.12.021</category>
+<dc:creator>Cai Yi-Fu</dc:creator>
+<category>10.1016/j.scib.2026.10.054</category>
 </item>
 <item>
-<title>Unraveling chloride-induced lattice oxygen degradation and local charge engineering for durable high-current seawater electrolysis</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.012</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.012</guid>
+<title>Eastern Pacific El Niño activated by the emergence of the Atlantic Ocean</title>
+<link>https://doi.org/10.1016/j.scib.2026.10.063</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.063</guid>
 <description>
 
-作者：Hu Zhiwei、Hong Can、Huang Wenlin、Yang Dongyuan、Wang Tingting、Shen Jianhua、Li Yuhang、Li Chunzhong | DOI：10.1016/j.scib.2026.12.012 | 类型：journal-article</description>
+作者：Wu Sheng、Deng Qimin、Hu Yongyun、Liu Yonggang、Lu Zhengyao、Zhang Jian、Yuan Shuai、Li Xiang | DOI：10.1016/j.scib.2026.10.063 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Hu Zhiwei</dc:creator>
-<category>10.1016/j.scib.2026.12.012</category>
+<dc:creator>Wu Sheng</dc:creator>
+<category>10.1016/j.scib.2026.10.063</category>
 </item>
 <item>
-<title>Mapping the neurobiological diversity of ADHD: from symptom-based classification to de- velopmental trajectories</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.020</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.020</guid>
+<title>Symmetry-breaking engineered for polarization-sensitive bulk photovoltaic effect in b-As/2H-TMDs heterostructures</title>
+<link>https://doi.org/10.1016/j.scib.2026.08.069</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.08.069</guid>
 <description>
 
-作者：Khalil Radwa | DOI：10.1016/j.scib.2026.12.020 | 类型：journal-article</description>
+作者：Zhou Xinyun、Zhou Junjie、Liu Shuo、He Chenglin、Yu Yali、Yuan Le、Ma Ruiying、Xia Qinglin | DOI：10.1016/j.scib.2026.08.069 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Khalil Radwa</dc:creator>
-<category>10.1016/j.scib.2026.12.020</category>
-</item>
-<item>
-<title>Multi-omic time-series profiling reveals dynamic epigenetic plasticity and overrange rebound in spaceflight adaptation and recovery</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.014</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.014</guid>
-<description>
-
-作者：Lu Liang、Hao Yangyang、Lin Xue、Li Kai、Zhai Tianzhang、Liang Fengji、Wang Liqing、Mei Xueyin | DOI：10.1016/j.scib.2026.12.014 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Lu Liang</dc:creator>
-<category>10.1016/j.scib.2026.12.014</category>
-</item>
-<item>
-<title>Atomic-scale regulation of asymmetric Ga–O–Ru Lewis acid pair sites for sustainable acidic water oxidation electrolysis</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.013</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.013</guid>
-<description>
-
-作者：Ji Qianqian、Li Chen、Li Yapeng、Zhang Xinhe、Wang Huaizhu、Zhao Shuai、Sun Mei、Ma Jin | DOI：10.1016/j.scib.2026.12.013 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ji Qianqian</dc:creator>
-<category>10.1016/j.scib.2026.12.013</category>
-</item>
-<item>
-<title>From heat to design: the thermodynamic liberation of carbon fibers</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.023</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.023</guid>
-<description>
-
-作者：Chen Fengxiang、Chen Ming、Wu Xiaobo、Shi Zhicheng、Xu Weilin | DOI：10.1016/j.scib.2026.12.023 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chen Fengxiang</dc:creator>
-<category>10.1016/j.scib.2026.12.023</category>
-</item>
-<item>
-<title>Regulated catalytic interfacial microenvironment via alternating potential electrocatalysis for significantly enhanced glycerol oxidation to lactic acid performance</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.009</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.009</guid>
-<description>
-
-作者：Yin Rongyang、Huang Bingji、Yong Xin、Chen Hongwu、Zhao Zhefei、Chen Lisong、Shi Jianlin | DOI：10.1016/j.scib.2026.12.009 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yin Rongyang</dc:creator>
-<category>10.1016/j.scib.2026.12.009</category>
-</item>
-<item>
-<title>Iridium-catalyzed meta-selective C–H borylation of arenes within covalent organic frameworks</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.027</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.027</guid>
-<description>
-
-作者：Zhang Xiao-Bin、Ma Lin-Na、Chen Yan-Ting、Huang Qian-Xin、Li Run-Han、Wang Qing、Du Rong-Rong、Li Teng | DOI：10.1016/j.scib.2026.12.027 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Xiao-Bin</dc:creator>
-<category>10.1016/j.scib.2026.12.027</category>
-</item>
-<item>
-<title>Integrative microbiome–metabolome analysis identifies a Phocaeicola–MTA link associated with mitochondrial injury in heart failure</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.025</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.025</guid>
-<description>
-
-作者：Gao Sheng、Yang Min、Sun Xiaoqian、Lu Yingyuan、Qian Yixuan、Wang Huijuan、Chen Tingfang、Yang Zhi | DOI：10.1016/j.scib.2026.12.025 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Gao Sheng</dc:creator>
-<category>10.1016/j.scib.2026.12.025</category>
-</item>
-<item>
-<title>Steering electrocatalytic hydrogenation selectivity via in situ cation exchange on layered transition-metal dichalcogenides</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.011</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.011</guid>
-<description>
-
-作者：Shao Junjie、Zhang Wenbiao、Wang Zhuo、Huang Wucan、Lin Haosheng、Tan Jingwen、Yang Lichun、Xu Zhaofen | DOI：10.1016/j.scib.2026.12.011 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Shao Junjie</dc:creator>
-<category>10.1016/j.scib.2026.12.011</category>
-</item>
-<item>
-<title>South-facing glaciers melt less but lose more: a precipitation phase paradox</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.016</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.016</guid>
-<description>
-
-作者：Liu Shiyin、Afzal Muhammad Mannan、Yao Tandong、Nadeem Adeel Ahmad、Xie Fuming、Yi Luo、Liu Qiao、Wang Xin | DOI：10.1016/j.scib.2026.12.016 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Shiyin</dc:creator>
-<category>10.1016/j.scib.2026.12.016</category>
-</item>
-<item>
-<title>A 1.5-million-year Paleolithic assemblage in central China</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.002</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.002</guid>
-<description>
-
-作者：Wang Shejiang、Xia Wenting、Sun Xuefeng、Zhang Hongyan、Wang Xianyan、Zhang Gaike、Yi Liang、Lu Huayu | DOI：10.1016/j.scib.2026.12.002 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Shejiang</dc:creator>
-<category>10.1016/j.scib.2026.12.002</category>
-</item>
-<item>
-<title>Decoupling the intrinsic and ubiquitination-dependent transcriptional roles of H2A.Z</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.018</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.018</guid>
-<description>
-
-作者：Liu Yanjiang、Zhong Hongxin、Hu Gongcheng、Liao Junzhi、Yang Shengxiong、Guan Xinni、Chen Xizi、Li Shiyue | DOI：10.1016/j.scib.2026.12.018 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Yanjiang</dc:creator>
-<category>10.1016/j.scib.2026.12.018</category>
-</item>
-<item>
-<title>Organic Lewis acidic molten salt etching enables in situ synthesis of sulfide-decorated MXenes for stable electromagnetic shielding</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.024</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.024</guid>
-<description>
-
-作者：Jiang Zhenqiang、Yu Xing、Wang Fei、Tian Feng、Tan Yuhua、Yang Bohao、Pang Zhongya、Li Guangshi | DOI：10.1016/j.scib.2026.12.024 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Jiang Zhenqiang</dc:creator>
-<category>10.1016/j.scib.2026.12.024</category>
-</item>
-<item>
-<title>Associations of body shape, visceral adiposity, and metabolic function indices with risk of major noncommunicable diseases: evidence from a nationwide population cohort</title>
-<link>https://doi.org/10.1016/j.scib.2026.10.007</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.007</guid>
-<description>
-
-作者：Wu Yi、Nie Limei、Cai Yue、Lin Chunying、Shen Yuan、Wang Zitong、Zhang Xiaoyan、Chen Bowang | DOI：10.1016/j.scib.2026.10.007 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wu Yi</dc:creator>
-<category>10.1016/j.scib.2026.10.007</category>
-</item>
-<item>
-<title>First determination of the full spin density matrix in ψ(3686)→ΛΛ¯</title>
-<link>https://doi.org/10.1016/j.scib.2026.09.056</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.09.056</guid>
-<description>
-
-作者：Ablikim M.、Achasov M.N.、Adlarson P.、Ai X.C.、Aliberti R.、Amoroso A.、An Q.、Bai Y. | DOI：10.1016/j.scib.2026.09.056 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ablikim M.</dc:creator>
-<category>10.1016/j.scib.2026.09.056</category>
+<dc:creator>Zhou Xinyun</dc:creator>
+<category>10.1016/j.scib.2026.08.069</category>
 </item>
 </channel>
 </rss>

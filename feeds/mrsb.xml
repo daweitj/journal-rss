@@ -5,8 +5,63 @@
 <link>https://link.springer.com</link>
 <description>MRS Bulletin 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 15 Dec 2026 01:02:18 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:23:31 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>A review on foundation models for polymer informatics</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01235-3</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01235-3</guid>
+<description>Foundation models have emerged as a powerful paradigm for learning transferable knowledge from broad, heterogeneous data and adapting them to diverse downs
+
+作者：Zhu, Yihan、Inae, Eric、Liu, Yuhan、Li, Weijiang、Alosious, Sobin、Zhang, Renzheng、Liu, Gang、Luo, Tengfei等 | DOI：10.1557/s43577-026-01235-3 | 发布日期：2026/12/15</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhu, Yihan</dc:creator>
+<category>10.1557/s43577-026-01235-3</category>
+</item>
+<item>
+<title>U.S. Government works toward secure materials supply chains</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01255-z</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01255-z</guid>
+<description>
+
+作者：Narasimhan, Swati | DOI：10.1557/s43577-026-01255-z | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Narasimhan, Swati</dc:creator>
+<category>10.1557/s43577-026-01255-z</category>
+</item>
+<item>
+<title>Toward efficient and deterministic all-optical switching in ferromagnetic multilayers and heterostructures</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01253-1</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01253-1</guid>
+<description>All-optical switching (AOS) offers a promising route toward ultrafast magnetic recording, but reliable and energy-efficient writing remains challenging. Th
+
+作者：Villar, Aritz、Vavassori, Paolo、Porro, Jose M. | DOI：10.1557/s43577-026-01253-1 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Villar, Aritz</dc:creator>
+<category>10.1557/s43577-026-01253-1</category>
+</item>
+<item>
+<title>In situ Ni catalysis accelerates one-step sustainable master alloy production</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01260-2</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01260-2</guid>
+<description>
+
+作者：Oyerinde, Jide、Zhang, Melody Yiyuan | DOI：10.1557/s43577-026-01260-2 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Oyerinde, Jide</dc:creator>
+<category>10.1557/s43577-026-01260-2</category>
+</item>
+<item>
+<title>MXenes from the vapor phase</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01259-9</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01259-9</guid>
+<description>
+
+作者：Balasubramanian, N. | DOI：10.1557/s43577-026-01259-9 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Balasubramanian, N.</dc:creator>
+<category>10.1557/s43577-026-01259-9</category>
+</item>
 <item>
 <title>Unusual ductility in Ag2S: Mechanisms, reassessment, and emerging applications for flexible electronics</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01217-5</link>
@@ -279,61 +334,6 @@ DOI：10.1557/s43577-026-01248-y | 发布日期：2026/11/19</description>
 <pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wackermann, Ken</dc:creator>
 <category>10.1557/s43577-026-01162-3</category>
-</item>
-<item>
-<title>Breaking the ice: Unmasking a pervasive detector artifact in operando DRIFT spectroscopy</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01189-6</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01189-6</guid>
-<description>
-
-作者：Astle, Sierra、Staerz, Anna | DOI：10.1557/s43577-026-01189-6 | 发布日期：2026/11/09</description>
-<pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Astle, Sierra</dc:creator>
-<category>10.1557/s43577-026-01189-6</category>
-</item>
-<item>
-<title>Long duty-cycle biomedical hydrogels</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01226-4</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01226-4</guid>
-<description>
-
-作者：DePalma, Angelo | DOI：10.1557/s43577-026-01226-4 | 发布日期：2026/11/05</description>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>DePalma, Angelo</dc:creator>
-<category>10.1557/s43577-026-01226-4</category>
-</item>
-<item>
-<title>Self-powered near-infrared photodiode based on a MoSe2/MoS2 heterojunction</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01233-5</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01233-5</guid>
-<description>We report on the fabrication of a low-cost MoSe2/MoS2 thin-film heterojunction on a p-type Si wafer with near-infrared (NIR) detection capabilities using l
-
-作者：López-Galán, Oscar A.、Perea, Nestor、Nogan, John、Ramirez, Marco、Nagaoka, Danilo、Carrillo Castillo, Amanda、Terrones, Mauricio、Chassaing, Delphine等 | DOI：10.1557/s43577-026-01233-5 | 发布日期：2026/11/05</description>
-<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>López-Galán, Oscar A.</dc:creator>
-<category>10.1557/s43577-026-01233-5</category>
-</item>
-<item>
-<title>LLZO solid electrolyte fabrication explained: A tutorial</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01218-4</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01218-4</guid>
-<description>Lithium lanthanum zirconium oxide (LLZO) is a promising solid electrolyte for Li-ion batteries due to the garnet’s high ionic conductivity and chemic
-
-作者：Manning, Andrew Scott、Raj, Vikalp、Fomukong, Anwi、McBrayer, Josefine D.、Mitlin, David | DOI：10.1557/s43577-026-01218-4 | 发布日期：2026/11/04</description>
-<pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Manning, Andrew Scott</dc:creator>
-<category>10.1557/s43577-026-01218-4</category>
-</item>
-<item>
-<title>Bio-based sugar polyols as multi-functional interfacial modifiers in sustainable carbon black/kraft lignin NBR-based composites</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01223-7</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01223-7</guid>
-<description>This study investigates the multi-phase viscoelastic behavior and physical reinforcement mechanisms of acrylonitrile–butadiene rubber hybrid composit
-
-作者：Kruželák, Ján、Balcerčíková, Lucia、Holubová, Alena、Feranc, Jozef、Tomanová, Katarína、Preťo, Jozef、Hronkovič, Ján | DOI：10.1557/s43577-026-01223-7 | 发布日期：2026/11/04</description>
-<pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Kruželák, Ján</dc:creator>
-<category>10.1557/s43577-026-01223-7</category>
 </item>
 </channel>
 </rss>

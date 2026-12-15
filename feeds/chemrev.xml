@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:58:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:18:29 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Eutectic High-Entropy Alloys in the Past Decade: Progress, Challenges, and Future Perspectives</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00614</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00614</guid>
+<description>Abstract Eutectic high-entropy alloys (EHEAs) combine multicomponent alloy design with eutectic solidification, enabling the development of multiphase microstructures with tunable mechanical and functional properties. Over the past decade, advances in alloy design and processing have expanded the range of EHEA compositions and revealed the critical roles of phase constitution, microstructural heterogeneity, and interfacial characteristics in determining their properties. This review critically examines alloy design strategies based on empirical thermophysical criteria, CALPHAD, machine learning, and high-throughput screening, with an emphasis on their predictive capabilities, limitations, and experimental validation. The effects of casting, directional solidification, thermomechanical processing, additive manufacturing, and powder metallurgy on the phase selection and hierarchical microstructural evolution are systematically discussed. Particular attention is given to mechanical behavior and deformation mechanisms across different temperatures and length scales, including strain partitioning, interfacial interactions, precipitation strengthening, and damage evolution. Progress in tribological, oxidation, corrosion, and electrochemical and catalytic properties is also evaluated, considering the material forms, testing conditions, and current stages of application development. Despite substantial advances, several fundamental challenges remain, including predictive identificati
+
+作者：Jia Yuhao、Wang Mingliang、Wang Zhijun、Wu Qingfeng、Jiao Wenna、Dong Yong、Jiang Hui、He Feng | DOI：10.1021/acs.chemrev.6c00614 | 类型：journal-article</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jia Yuhao</dc:creator>
+<category>10.1021/acs.chemrev.6c00614</category>
+</item>
 <item>
 <title>Discovery of Semiconductor Materials for Energy Applications: From Automated to Active-Learning-Driven Autonomous Workflows</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00421</link>
@@ -325,17 +336,6 @@
 <pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Yi Jiacai</dc:creator>
 <category>10.1021/acs.chemrev.6c00161</category>
-</item>
-<item>
-<title>Two-Dimensional IR Spectroscopy: Mapping Structure and Dynamics in Complex Molecular Environments</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00269</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00269</guid>
-<description>Abstract Complex, dynamically heterogeneous environments such as lipid membranes, electrocatalytic interfaces, soft polymer matrices, crowded biological media, and phase-separated assemblies are characterized by spatially distinct microenvironments, multiscale structural dynamics, and short-range interactions. Microscopic interactions are poorly captured by bulk descriptors. In this article, we review how ultrafast two-dimensional infrared (2D IR) spectroscopy and related vibrational methods provide direct access to these complex molecular landscapes by resolving inhomogeneous ensembles, picosecond environmental fluctuations, and exchange between local states. When combined with vibrational probes and modern molecular simulation, these spectroscopic observables reveal how local interactions, such as electrostatics, hydrogen bonding (H-bonding), and ion pairing and aggregation generate microscopic heterogeneity and govern multiscale dynamics. We organize discussions around representative classes of complex environments, including hydration and electrostatics in lipid membranes, molecular environments and dynamics in biomolecular condensates, confinement and crowding in self-assembled and interfacial systems, including electrochemical interfaces, polymers/gels and soft matter, electrolytes and ion-specific effects, and aqueous cosolvent mixtures relevant to solvation and cryopreservation. Looking ahead, ongoing advancements in vibrational probe design, multidimensional spectros
-
-作者：Mondal Saptarsi、Jeon Jonggu、Cho Minhaeng、Baiz Carlos | DOI：10.1021/acs.chemrev.6c00269 | 类型：journal-article</description>
-<pubDate>Fri, 06 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Mondal Saptarsi</dc:creator>
-<category>10.1021/acs.chemrev.6c00269</category>
 </item>
 </channel>
 </rss>

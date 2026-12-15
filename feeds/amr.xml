@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/amrcda</link>
 <description>Accounts of Materials Research（ISSN 2643-6728）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:58:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:18:29 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Inkjet-Enabled Photonics: From Materials to Architectures and Light Manipulation</title>
+<link>https://doi.org/10.1021/accountsmr.6c00335</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00335</guid>
+<description>Conspectus Precise control and utilization of light are central to modern photonics and optoelectronics, underpinning a broad range of technologies spanning light generation, propagation, modulation, and perception. As optical systems become increasingly sophisticated, their performance relies not only on the intrinsic properties of optical materials but also on the rational engineering of photonic architectures that govern light–matter interactions across multiple length scales. The fabrication of high-precision micro/nanophotonic architectures has traditionally relied on subtractive micro/nanofabrication techniques, such as photolithography and electron-beam lithography, as well as laser-based approaches such as two-photon polymerization. Although these techniques offer excellent structural precision, they often involve complex processing, limited material compatibility, and high manufacturing costs. These challenges have motivated the exploration of alternative fabrication strategies that combine material versatility, structural programmability, and scalable processing. Among emerging manufacturing technologies, inkjet printing offers a promising approach to constructing functional photonic materials and architectures through digitally controlled deposition of picoliter-scale droplets. Its advantages in on-demand patterning, broad material compatibility, and additive manufacturing provide considerable flexibility in integrating diverse solution-processable materials. More 
+
+作者：Li Kaixuan、Li Huizeng、Song Yanlin | DOI：10.1021/accountsmr.6c00335 | 类型：journal-article</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Kaixuan</dc:creator>
+<category>10.1021/accountsmr.6c00335</category>
+</item>
+<item>
+<title>Single Microdroplets as Dynamic Reactive Optical Cavities</title>
+<link>https://doi.org/10.1021/accountsmr.6c00259</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00259</guid>
+<description>Conspectus Microdroplets have captured the attention of scientists for years, and this interest has exponentially increased in the past decade. The chemistry and physics of microdroplets impact a multitude of disciplines including physical chemistry, green chemistry, atmospheric chemistry, and prebiotic chemistry as well as photonics and materials science, just to name a few, with many newly reported scientific discoveries as well as practical applications. For example, microdroplets display optical resonances that can be further exploited as photonic cavities, and microdroplets provide a platform for the synthesis of different metallic nanostructures. So, what exactly are microdroplets and why is there such great interest? If you look up the word “microdroplets” in any dictionary, you will come up short in finding a definition. However, if you break the word into two, “micro” and “droplets”, you will get from the Cambridge Dictionary the following definitions, micro is “very small” and a droplet is “very small drop of liquid”. Therefore, microdroplets are defined as very small, very small drops of liquid. However, this definition does not capture why microdroplets are of such great scientific interest. The extraordinary properties of microdroplets arise because of the interface and the coupling of the interface to the gas phase that surrounds. The microdroplet charge state also plays an important role. Through spectroscopic interrogation of single microdroplets of varying si
+
+作者：Gong Kedong、Zhang Wen、Grassian Vicki H. | DOI：10.1021/accountsmr.6c00259 | 类型：journal-article</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gong Kedong</dc:creator>
+<category>10.1021/accountsmr.6c00259</category>
+</item>
 <item>
 <title>“Living” 4D Printing: Toward Life-like Materials</title>
 <link>https://doi.org/10.1021/accountsmr.6c00317</link>
@@ -314,28 +336,6 @@
 <pubDate>Mon, 12 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Lu Tingyu</dc:creator>
 <category>10.1021/accountsmr.6c00167</category>
-</item>
-<item>
-<title>Interface-Driven High Ionic Conductivities in Hydridoborate/Oxide Nanocomposite Electrolytes: A Pathway to High-Capacity All-Solid-State Batteries</title>
-<link>https://doi.org/10.1021/accountsmr.6c00180</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00180</guid>
-<description>Conspectus In the pursuit of renewable energy storage, batteries are expected to play a major role. All-solid-state batteries (ASSBs) employing solid electrolytes (SEs) as ion conductors have the potential to improve the energy density and overall safety of batteries compared to traditional batteries using organic liquid electrolytes. Hydridoborates, combinations of complex anions with the general formula [BxHy]z− and charge carrier cations such as Li+, Na+, K+, and Mg2+, have been perceived as promising SEs in recent times due to properties such as softness and suitable electrochemical stability against Li and Na metal. In pristine form, the ionic conductivities of hydridoborates are insufficient for battery applications at low to moderate temperatures. However, several methods have been developed to obtain highly conductive hydridoborate materials at room temperature. In this Account, interface engineering, a highly effective approach to obtain conductive and electrochemically stable hydridoborate/oxide nanocomposites, is elaborated. Remarkable ionic conductivities, up to three to four orders of magnitude higher compared to their pristine form, are observed upon confining hydridoborates in oxidic host materials. Generally, the nanocomposite materials are synthesized using either a mechanochemical treatment strategy or by melt infiltrating the hydridoborate in porous oxides. In the pioneering works, LiBH4 nanoconfined in SiO2 or Al2O3 was researched extensively, whereby high
-
-作者：Hehn Jonas D.、Baarslag Renate J.、Ngene Peter | DOI：10.1021/accountsmr.6c00180 | 类型：journal-article</description>
-<pubDate>Thu, 08 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Hehn Jonas D.</dc:creator>
-<category>10.1021/accountsmr.6c00180</category>
-</item>
-<item>
-<title>Tiny Pores, Big Stories: Perforating MXenes for Through-Sheet Transport in Energy and Environmental Applications</title>
-<link>https://doi.org/10.1021/accountsmr.6c00209</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00209</guid>
-<description>Conspectus Transport remains a central bottleneck limiting the practical performance of MXene electrodes and membranes. Although MXenes possess metallic conductivity, hydrophilicity, and rich surface chemistry, their two-dimensional (2D) layered architecture imposes barriers to ion and molecular diffusion. During assembly into electrodes and membranes, colloidal MXene nanosheets readily restack and force transport mainly through thin interlayer galleries. The as-formed slit channels lengthen diffusion pathways leading to sluggish kinetics. These limitations become increasingly important in compact, high-loading MXene structures, where long and tortuous transport pathways can further reduce active-site utilization and rate capability. This Account argues that in-plane pore engineering transforms MXenes from predominantly lamellar-type materials into through-sheet transport platforms. Introducing nanopores into the MXene basal planes creates transverse pathways that directly connect neighboring interlayer galleries, thereby shortening diffusion distances and increasing edge-site and basal-plane accessibility. Holey MXenes therefore represent more than simply porous MXenes; they are transport-engineered 2D materials in which nanoscale perforation provides an additional direction for the movement of ions and molecules while retaining the intrinsic advantages of the MXene framework. This concept is particularly relevant to densely assembled electrodes and membranes, where in-plane
-
-作者：Sikdar Anirban、Zhang Miao、Yuan Jiayin | DOI：10.1021/accountsmr.6c00209 | 类型：journal-article</description>
-<pubDate>Thu, 08 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Sikdar Anirban</dc:creator>
-<category>10.1021/accountsmr.6c00209</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,41 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:58:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:18:30 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>A Scaffolded Instructor-Guided Demonstration for Introducing MS/MS Acquisition Strategies in High-Resolution Mass Spectrometry</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01191</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01191</guid>
+<description>Abstract High-resolution mass spectrometry (HRMS) is widely used in research and industry, yet undergraduate courses and much of the instructional literature focus on foundational topics, such as ionization and low-resolution mass analysis. Consequently, advanced undergraduates often have limited exposure to high-resolution analyzers and acquisition strategies before entering research laboratories. This work describes a scaffolded, instructor-guided demonstration module designed to support introductory conceptual training in HRMS principles and MS2 acquisition strategies for advanced undergraduate students. The module integrates a comic-based visual narrative with an instructor-facilitated explanation using schematic drawings and instrument interfaces, followed by a guided analysis of a peer-reviewed research article. The comic component served as an initial conceptual entry point, while subsequent instruction provided technical clarification and connected acquisition strategies to authentic analytical contexts. Preliminary module assessments of 10 participants with basic mass spectrometry backgrounds indicated very limited prior understanding of HRMS acquisition strategies. Following the module, participants demonstrated the ability to distinguish data-dependent and data-independent acquisitions and to justify acquisition choices based on experimental goals. Questionnaire responses indicated that the combined use of comic-based visualization and instructor explanation was pe
+
+作者：Sheng Yanghao、Wang Jue、Liu Shao、Jiang Yueping | DOI：10.1021/acs.jchemed.6c01191 | 类型：journal-article</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sheng Yanghao</dc:creator>
+<category>10.1021/acs.jchemed.6c01191</category>
+</item>
+<item>
+<title>Nanozyme-Enhanced Glucose/O2 Biophotoelectrochemical System: An Integrated Undergraduate Laboratory</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00570</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00570</guid>
+<description>Abstract An integrated undergraduate laboratory experiment connects biocatalysis, photoelectrochemistry, and quantitative analysis through the comparison of glucose/O2 biophotoelectrochemical devices incorporating native glucose oxidase or a gold nanoparticle/tungsten oxide (Au NPs/WO3) composite. The experiment is organized into three sessions totaling 18 h of contact time. Students prepare and modify electrodes, investigate glucose oxidation using horseradish peroxidase-coupled tetramethylbenzidine colorimetry, conduct electrochemical measurements under instructor supervision, and assemble and evaluate the devices. Advanced characterization and product-analysis data are supplied for student interpretation, reducing the need for direct access to specialized instrumentation. Learning activities address electrode preparation, interpretation of coupled assays, electrochemical operation, apparent kinetic analysis, device evaluation, and controlled experimental design. Comparing the two catalytic systems enables students to examine how substrate conversion, electrode preparation, and measurement history influence whole-device output and constrain conclusions about intrinsic catalytic properties. Students calculate power density and voltage retention, interpret apparent kinetic parameters, and evaluate alternative explanations for observed differences. The module was implemented with 15 undergraduate students working in three groups of five and submitting individual laboratory rep
+
+作者：Zhang Fanye、Wang Yijia、Wang Yimeng、Li Shuyu、He Xinran、Zhao Yuxuan、Liu Jiahui、Weng Xiangyi | DOI：10.1021/acs.jchemed.6c00570 | 类型：journal-article</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Fanye</dc:creator>
+<category>10.1021/acs.jchemed.6c00570</category>
+</item>
+<item>
+<title>Cost-Effective Adoption of Agarose Gel Electrophoresis for Undergraduate Laboratories Using 3D-Printed Modular Combs</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00331</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00331</guid>
+<description>Abstract Agarose gel electrophoresis (AGE) is a fundamental technique in molecular biology, yet its adoption in undergraduate laboratories is limited by high equipment costs and insufficient flexibility of conventional combs. In this study, we developed a modular comb compatible with commercially available gel trays using 3D-printing technology. By decomposing a traditional monolithic comb into three reconfigurable components (teeth, frames, and silicone-sealed partition boards), a single commercial gel tray can be partitioned into up to eight isolated regions. This approach allows up to eight students to run parallel experiments or several agarose concentrations to be cast side-by-side for comparative studies. The 3D-printed combs reduced gel leakage by 77.1% and 87.0% at 60 and 70 °C, respectively, and remained reliable over 80 thermal casting cycles. Relative to commercial combs, the system lowers fixed equipment investment per student by up to 86.7%, reduces reagent consumption by about 2/3, and decreases discarded gel by about 75%. Implementation with 48 undergraduate students confirmed that learning outcomes were maintained. This work shows how 3D printing can convert fixed laboratory instruments into reconfigurable, multiuser teaching resources in limited educational environments.
+
+作者：Duan Jinwei、Sun Sijuan、Lei Xin、Wu Qianqian、Zhao Jiating、Fu Tingli、Guo Ruizi、Chang Jinghua | DOI：10.1021/acs.jchemed.6c00331 | 类型：journal-article</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Duan Jinwei</dc:creator>
+<category>10.1021/acs.jchemed.6c00331</category>
+</item>
 <item>
 <title>From Carbon-Dot Fluorescence to Evidence-Based Evaluation of Green Chemistry and Sustainability: An Activity for Non-Chemistry Undergraduates</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01326</link>
@@ -19,6 +52,17 @@
 <category>10.1021/acs.jchemed.6c01326</category>
 </item>
 <item>
+<title>Introducing the Limit of CO2 Emissions through Chemical Reasoning</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00686</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00686</guid>
+<description>Abstract The relationship between carbon dioxide emissions and atmospheric mole fractions is central to understanding anthropogenic climate change, however, university students will often encounter the policy target of “net zero” outside their learning environment without a clear understanding of its scientific origin. This activity aims to address this shortcoming and describes a classroom interactive seminar-style activity (two 45 min sessions) developed over several years for teaching why anthropogenic carbon dioxide emissions are finite if the global temperature rise is to be stalled. The teaching is aimed at first year undergraduate university students in any discipline with a chemistry component and who have acquired a preuniversity level chemistry education. This approach includes questions for interactive student polling, which have been included in the supplementary teaching material here. I develop the necessary concepts using chemical reasoning that can be expanded on depending on the nature of the students’ specific undergraduate program. Students convert atmospheric CO2 mole fractions into absolute mass in the atmosphere, compare these values with independently derived estimates of total anthropogenic emissions, and then qualitatively resolve the discrepancy through understanding of the partitioning between the atmosphere, ocean, and biosphere. Ocean uptake is understood using simple chemical equilibrium. The biosphere is treated as a system characterized by coup
+
+作者：Arnold Tim | DOI：10.1021/acs.jchemed.6c00686 | 类型：journal-article</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Arnold Tim</dc:creator>
+<category>10.1021/acs.jchemed.6c00686</category>
+</item>
+<item>
 <title>Continuous-Flow Synthesis of Aromatic Amines in a Fixed-Bed Reactor Packed with a Carbocatalyst</title>
 <link>https://doi.org/10.1021/acs.jchemed.5c01637</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01637</guid>
@@ -28,6 +72,28 @@
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Xi Jiangbo</dc:creator>
 <category>10.1021/acs.jchemed.5c01637</category>
+</item>
+<item>
+<title>Polymer ST-5E: Integrating Systems Thinking into Polymer Instruction through the 5E Learning Model</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01195</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01195</guid>
+<description>Abstract This paper describes the design, implementation, and classroom evaluation of Polymer ST-5E, a 5E learning model activity developed to integrate systems thinking into polymer instruction. Implemented with 66 Malaysian preuniversity science students, the activity used poly(ethylene terephthalate) (PET) as a focal context for connecting polymer chemistry with sustainability issues. Across the Engage, Explore, Explain, Elaborate, and Evaluate phases, students examined plastic pollution, investigated the physical properties of campus-sourced plastic materials, learned addition and condensation polymerization processes, interacted with a PET systems thinking game, and constructed a System-Oriented Concept Map Extension (SOCME) diagram using SOCKit. The evaluation described the postactivity quiz performance, the team performance on a scaffolded SOCME mapping and explanation task, and students’ perceptions. The individual polymer quiz scores of 66 students averaged 7.61 out of 10, while the SOCME diagram and presentation scores of the 12 teams averaged 78.2%. Students reported favorable perceptions of the activity’s relevance and its support for understanding connections within the PET system. However, SOCME diagram and presentation analyses indicated that students still required further support in developing explanatory cross-links, causal reasoning, and leverage-point explanations. Overall, Polymer ST-5E offers a practical, classroom-ready approach for helping students vie
+
+作者：Kadum Byron MC Michael、Hurst Glenn A. | DOI：10.1021/acs.jchemed.6c01195 | 类型：journal-article</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Kadum Byron MC Michael</dc:creator>
+<category>10.1021/acs.jchemed.6c01195</category>
+</item>
+<item>
+<title>Demystifying Fluorescence Spectroscopy Using a Low-Cost DIY Fluorimeter and Everyday Highlighter Ink as Fluorescent Probe</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00515</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00515</guid>
+<description>Abstract Fluorescence spectroscopy is a vital analytical technique, yet the high cost of commercial instruments often restricts hands-on access in educational settings, creating a “black-box” learning environment. While various do-it-yourself (DIY) spectrometers have been developed to address this, many still rely on expensive fluorescent dyes or complex hardware and lack robust quantitative applications for teaching. In this work, we present the design and validation of a low-cost, portable DIY fluorescence spectrometer that utilizes ubiquitous, inexpensive highlighter ink (fluorescein) as a standardized fluorescent sensor. The pedagogical and analytical utility of the device is demonstrated through the quantitative “turn-off” sensing of Fe3+ ions via fluorescence quenching. Comparative evaluation with a commercial spectrofluorophotometer confirms that the DIY device produces reliable, reproducible quantitative data, yielding a highly linear Stern–Volmer plot. This accessible experimental framework allows educators to teach the assembly of optical instrumentation, the principles of molecular quenching, and quantitative analysis in resource-limited laboratories without requiring research-grade equipment.
+
+作者：Tiwari Kirti Kumar、Khanam Sharfiya、Kumar Vishwakarma、Makwana Mahek、Jain Shilpa、Ganesan Gokul | DOI：10.1021/acs.jchemed.6c00515 | 类型：journal-article</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tiwari Kirti Kumar</dc:creator>
+<category>10.1021/acs.jchemed.6c00515</category>
 </item>
 <item>
 <title>Introducing a Whey Protein Film for the Protection of Photonic Crystals: A Laboratory Teaching Case of a Multidisciplinary Experiment for Upper-Division Undergraduate</title>
@@ -270,72 +336,6 @@
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Can</dc:creator>
 <category>10.1021/acs.jchemed.5c01771</category>
-</item>
-<item>
-<title>Teaching Intermolecular Forces through a Watercolor Painting Activity</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01049</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01049</guid>
-<description>Abstract This Activity discusses the development and implementation of an art-based activity to teach intermolecular forces (IMFs). A watercolor laboratory activity was developed in which students identified the IMFs within various art materials and the IMFs present between different molecules and ions. The students observed how these materials interact while painting with watercolors. This activity was conducted in a nonmajor, art-focused chemistry course and in a general-chemistry course. Pretest, post-tests, and laboratory reports show that the activity helped students identify IMFs, the students enjoyed the activity, and the students felt the activity helped them better understand IMFs in both the nonmajor, art-focused chemistry course and the general chemistry course.
-
-作者：Pierce Sarah S.、Labby Kristin J.、Hunter Vichuda K. | DOI：10.1021/acs.jchemed.6c01049 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Pierce Sarah S.</dc:creator>
-<category>10.1021/acs.jchemed.6c01049</category>
-</item>
-<item>
-<title>StereoMatch: A Card Game Designed for Teaching and Learning Stereochemical Relationships of Organic Compounds</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00245</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00245</guid>
-<description>Abstract Stereochemistry is an essential learning objective in introductory organic chemistry and is applicable to numerous advanced topics. Although gamification is an effective teaching tool to enhance the learning experience of various concepts in organic chemistry, gamifying the identification of stereoisomers has not been developed extensively. Herein, we report StereoMatch, a simple and accessible card game designed for teaching and learning stereochemical relationships of organic molecules in sophomore organic chemistry courses (in-person or virtually). Inspired by Set, the game rule centers on players or teams being able to match cards according to the stereochemical relationships between the cards shown. StereoMatch can be used as an in-class activity or a study tool for an exam review session for organic chemistry courses. The card game provides a collaborative environment where students and teachers can be interactive and make learning stereochemical concepts fun. Our demonstration of StereoMatch with Clemson University students and our analysis of pre- and postgame surveys/quizzes revealed that a majority of students not only improved their confidence and knowledge on identifying various stereoisomers but also enjoyed the card game.
-
-作者：Choi Sooyun、Kim Byoungmoo | DOI：10.1021/acs.jchemed.6c00245 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Choi Sooyun</dc:creator>
-<category>10.1021/acs.jchemed.6c00245</category>
-</item>
-<item>
-<title>Instructional Interventions for Acid–Base Concepts in Chemistry Education: A Meta-Analysis of Achievement Outcomes</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00640</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00640</guid>
-<description>Abstract This meta-analysis examined the effects of instructional interventions on students’ academic achievement in acid–base chemistry. Searches were conducted in Web of Science Core Collection, Scopus, ULAKBİM TR Index, the Turkish National Thesis Center, EBSCOhost, and ProQuest Dissertations &amp; Theses Global using terms related to acid–base concepts, achievement, and learning outcomes. Google Scholar was also used as a supplementary source. The final sample comprised 69 studies: 38 articles, 23 master’s theses, seven doctoral dissertations, and one conference paper. Across these studies, intervention groups achieved higher scores than control or comparison groups, with a very large overall effect (Hedges’ g = 1.160, 95% CI [0.982, 1.339]). However, substantial heterogeneity and a prediction interval that included zero indicated considerable variation in effect sizes across studies. Neither instructional intervention type nor educational level showed significant differences in effect size, and intervention duration was not a significant predictor. Thus, the results do not support the consistent superiority of any broad instructional approach. Future research should therefore look beyond broad intervention labels and examine more closely how instructional approaches are implemented and aligned with learning objectives. In acid–base teaching, students should also be supported in relating observable phenomena to particle-level explanations and chemical representations. Becaus
-
-作者：Dede Hülya | DOI：10.1021/acs.jchemed.6c00640 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Dede Hülya</dc:creator>
-<category>10.1021/acs.jchemed.6c00640</category>
-</item>
-<item>
-<title>From Life Scenarios to Chemistry Classroom: Construction of Situational Teaching Cases for Core Chemical Concepts in Senior High School with Hainan Regional Characteristics</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01814</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01814</guid>
-<description>Abstract Guided by constructivism and situated-cognition theories as well as the principles of scientificity, distinctiveness, and operability, this study uses Hainan’s seawater magnesium extraction and coconut-oil refining as local resources to build a five-stage case-construction model: “resource screening and analysis ─ core-concept connection ─ teaching-model design ─ case development and implementation ─ evaluation and optimization”. It demonstrates how real-life situations can be converted into instructional contexts for core high-school chemistry concepts including substance transformation and separation and purification, through hierarchical problem chains, inquiry-oriented tasks and literacy-focused extension activities. Deep integration of regional resources with chemistry disciplinary knowledge yields a replicable five-link teaching framework: “context creation ─ problem-driven inquiry ─ task-based exploration ─ transfer and application ─ literacy elevation”. An exploratory quasi-experimental design with intact grade-11 classes was adopted to preliminarily examine the instructional potential of these contextualized cases. The core contribution of this research is a transferable paradigm integrating regional characteristics and disciplinary logic for developing localized chemistry core-concept teaching cases, alongside theoretical and methodological references for regional chemistry resource construction and classroom practice.
-
-作者：Wang Xianghui、Liu Xuxin、Bao Hongjia、Yang Ziju、Li Xiaobao、Feng Wen | DOI：10.1021/acs.jchemed.5c01814 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Xianghui</dc:creator>
-<category>10.1021/acs.jchemed.5c01814</category>
-</item>
-<item>
-<title>The Sound of Light: Use of Sonification for the Creation of Audiovisual Introductions to Light-Based Analytical Chemistry Methods in an Undergraduate Laboratory</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00864</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00864</guid>
-<description>Abstract Sonification – the translation of data into nonspeech sounds – can offer possibilities to make learning more accessible to students. This study explores its use in combination with visual representation to introduce atom absorption spectrometry and photometry to undergraduate students in a laboratory course on analytical chemistry. Based on the Universal Design for Learning approach, we employed and evaluated a method that used additional modes of representation during introductions to those methods. Sonified representations were used in addition to visualization to represent light’s changing qualities regarding intensity and color on its path through the spectrometer and photometer. The materials illustrate how light interacts with key components of the analytical instruments, mapping its changing intensity to changing rhythmic patterns and its wavelength to sound pitch. Postintervention surveys (4-point Likert-scale, maximum level of 4 and open responses) of 151 students indicated high intervention attractiveness values (photometry: 3.52 ± 0.33; atom absorption spectroscopy: 3.46 ± 0.40). Open form feedback was used to improve the introduction method between implementations and allowed for analysis of student perspectives.
-
-作者：Pertl David、Smith Walker、Tassoti Sebastian、Wehmeier Silvia | DOI：10.1021/acs.jchemed.6c00864 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Pertl David</dc:creator>
-<category>10.1021/acs.jchemed.6c00864</category>
-</item>
-<item>
-<title>Integrating Theory and Practice: An Instrument-DIY Approach to Biochemistry Education</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01701</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01701</guid>
-<description>Abstract As an interdisciplinary course, biochemistry objectives should encompass competency-based goals such as the ability to innovate experimental techniques for solving practical problems. Understanding the operation principles of important biochemical techniques as well as instruments is crucial to promote students’ interest, critical thinking, and innovation. Therefore, we developed an ″Instrument-DIY″ module that integrates theory and practice within our integrative biochemistry course. In this approach, the lecture classes cover the fundamental principles including background introduction, structure, and wiring design, through DIY installation of a chemiluminescence imager as a case study. The laboratory classes then focus on instrument building and testing, allowing students to apply theoretical concepts in a hands-on manner. Through a comparison of classes with (N = 64) and without (N = 67) the ″Instrument-DIY″ module, the hands-on DIY experience has been shown to enhance student engagement and motivation, thereby leading to improved academic performance and demonstrating how theoretical knowledge can be effectively translated into practical applications. Furthermore, the self-built imager also serves as a valuable resource to assist National College Student Innovation and Entrepreneurship Training Program (NCSIE) projects and academic competitions.
-
-作者：Ding Bo、Wang Ju、Meng Tian、Lu Chaoyu、Fang Bohao、Zhang Jiazhen、Yan Aiqi、Yang Qiuying | DOI：10.1021/acs.jchemed.5c01701 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ding Bo</dc:creator>
-<category>10.1021/acs.jchemed.5c01701</category>
 </item>
 </channel>
 </rss>

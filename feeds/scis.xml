@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 01:24:39 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:44:57 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -72,6 +72,28 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Han Guangyi</dc:creator>
 <category>10.1007/s11432-026-5287-8</category>
+</item>
+<item>
+<title>SEU-PML-HCM: an HCM-based 6G wireless channel map dataset verified by channel measurements</title>
+<link>https://doi.org/10.1007/s11432-026-5278-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5278-6</guid>
+<description>
+
+作者：Huang Chen、Qi Tianrun、Wang Cheng-Xiang、Li Junling、Wu Xiping、You Xiaohu | DOI：10.1007/s11432-026-5278-6 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Huang Chen</dc:creator>
+<category>10.1007/s11432-026-5278-6</category>
+</item>
+<item>
+<title>Cordis: an open-source meta-framework with spatiotemporal composability</title>
+<link>https://doi.org/10.1007/s11432-026-5273-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5273-x</guid>
+<description>
+
+作者：Shi Yifan、Zhang Wei | DOI：10.1007/s11432-026-5273-x | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shi Yifan</dc:creator>
+<category>10.1007/s11432-026-5273-x</category>
 </item>
 <item>
 <title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
@@ -314,28 +336,6 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Sun Jing</dc:creator>
 <category>10.1007/s11432-026-5232-0</category>
-</item>
-<item>
-<title>Room-temperature broadband mid-infrared photodetectors based on vertical metal-BP Schottky contacts</title>
-<link>https://doi.org/10.1007/s11432-026-4992-7</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-4992-7</guid>
-<description>
-
-作者：Wu Zhihao、Jiang Ruiqi、Dai Fuxing、Jia Yongfeng、Liu Zexi、Kao Qijun、Lv Xinyue、Ye Lei | DOI：10.1007/s11432-026-4992-7 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wu Zhihao</dc:creator>
-<category>10.1007/s11432-026-4992-7</category>
-</item>
-<item>
-<title>Event-driven learning for spiking neural networks</title>
-<link>https://doi.org/10.1007/s11432-025-5176-6</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5176-6</guid>
-<description>
-
-作者：Wei Wenjie、Zhang Malu、Zhang Jilin、Belatreche Ammar、Wu Jibin、Xu Zijing、Qiu Xuerui、Chen Hong | DOI：10.1007/s11432-025-5176-6 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wei Wenjie</dc:creator>
-<category>10.1007/s11432-025-5176-6</category>
 </item>
 </channel>
 </rss>
