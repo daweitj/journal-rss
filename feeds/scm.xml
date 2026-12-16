@@ -5,8 +5,19 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Mathematics（ISSN 1674-7283）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:44:54 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:48:11 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>A brief introduction to some important works of George Lusztig</title>
+<link>https://doi.org/10.1007/s11425-026-2712-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2712-9</guid>
+<description>
+
+作者：Xi Nanhua | DOI：10.1007/s11425-026-2712-9 | 类型：journal-article</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xi Nanhua</dc:creator>
+<category>10.1007/s11425-026-2712-9</category>
+</item>
 <item>
 <title>Preface</title>
 <link>https://doi.org/10.1007/s11425-026-2714-4</link>
@@ -325,17 +336,6 @@
 <pubDate>Mon, 14 Sep 2026 00:00:00 +0800</pubDate>
 <dc:creator>Gao Nan</dc:creator>
 <category>10.1007/s11425-025-2668-0</category>
-</item>
-<item>
-<title>Pointwise error estimates of a hybridized discontinuous Galerkin method for the Stokes equation in convex polyhedral domains</title>
-<link>https://doi.org/10.1007/s11425-025-2599-7</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11425-025-2599-7</guid>
-<description>
-
-作者：Chen Huangxin、Leng Haitao | DOI：10.1007/s11425-025-2599-7 | 类型：journal-article</description>
-<pubDate>Thu, 10 Sep 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chen Huangxin</dc:creator>
-<category>10.1007/s11425-025-2599-7</category>
 </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:44:57 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:48:43 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -61,6 +61,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Ma Yanni</dc:creator>
 <category>10.1007/s11432-025-5174-2</category>
+</item>
+<item>
+<title>Progressive pruning with hyper-match graph for unbalanced point cloud registration</title>
+<link>https://doi.org/10.1007/s11432-026-5283-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5283-4</guid>
+<description>
+
+作者：Quan Siwen、Hu Xinhang、Zeng Zhao、An Pei、Zhang Xiyu、Yang Jiaqi | DOI：10.1007/s11432-026-5283-4 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Quan Siwen</dc:creator>
+<category>10.1007/s11432-026-5283-4</category>
 </item>
 <item>
 <title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
@@ -149,6 +160,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Deng Bin</dc:creator>
 <category>10.1007/s11432-026-5161-2</category>
+</item>
+<item>
+<title>OrthGlue: a multi-scale attention-based orthogonal feature fusion network for remote sensing image matching</title>
+<link>https://doi.org/10.1007/s11432-025-5160-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5160-1</guid>
+<description>
+
+作者：Zhang Yizhuo、Sun Kun、Tang Chang、Qian Yuhua | DOI：10.1007/s11432-025-5160-1 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Yizhuo</dc:creator>
+<category>10.1007/s11432-025-5160-1</category>
 </item>
 <item>
 <title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
@@ -314,28 +336,6 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Li Weihua</dc:creator>
 <category>10.1007/s11432-025-5131-x</category>
-</item>
-<item>
-<title>Bearing-based formation control with unknown input delays: a switching predictor approach</title>
-<link>https://doi.org/10.1007/s11432-025-5143-y</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5143-y</guid>
-<description>
-
-作者：Piao Xianglin、Li Dongdong、Dong Jiuxiang | DOI：10.1007/s11432-025-5143-y | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Piao Xianglin</dc:creator>
-<category>10.1007/s11432-025-5143-y</category>
-</item>
-<item>
-<title>Implementation of concealable and reconfigurable physical unclonable functions based on gallium oxide memristors for hardware security applications</title>
-<link>https://doi.org/10.1007/s11432-026-5232-0</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5232-0</guid>
-<description>
-
-作者：Sun Jing、Wang Xingmeng、Wang Zhan、Liu Jiaming、Liu Yuan、Zhou Ying、He Yunlong、Zhong Peng | DOI：10.1007/s11432-026-5232-0 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Sun Jing</dc:creator>
-<category>10.1007/s11432-026-5232-0</category>
 </item>
 </channel>
 </rss>

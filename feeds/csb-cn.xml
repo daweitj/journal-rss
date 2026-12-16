@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>科学通报（ISSN 0023-074X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:44:58 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:48:57 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Cross-empowerment and boundary-breaking symbiosis: advancing theoretical innovation and technology translation of traditional Chinese medicine</title>
@@ -129,17 +129,6 @@
 <category>10.1360/csb-2026-1197</category>
 </item>
 <item>
-<title>二维半导体中新的四体准粒子及电子空穴高阶不可约关联</title>
-<link>https://doi.org/10.1360/csb-2026-1140</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1140</guid>
-<description>
-
-作者：Tang Jiacheng、Ning Cunzheng | DOI：10.1360/csb-2026-1140 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Tang Jiacheng</dc:creator>
-<category>10.1360/csb-2026-1140</category>
-</item>
-<item>
 <title>&amp;ldquo;好房子&amp;rdquo;构建探索与思考</title>
 <link>https://doi.org/10.1360/csb-2026-1860</link>
 <guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1860</guid>
@@ -149,6 +138,17 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wu Shuoxian</dc:creator>
 <category>10.1360/csb-2026-1860</category>
+</item>
+<item>
+<title>二维半导体中新的四体准粒子及电子空穴高阶不可约关联</title>
+<link>https://doi.org/10.1360/csb-2026-1140</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1140</guid>
+<description>
+
+作者：Tang Jiacheng、Ning Cunzheng | DOI：10.1360/csb-2026-1140 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tang Jiacheng</dc:creator>
+<category>10.1360/csb-2026-1140</category>
 </item>
 <item>
 <title>Industrial Transformation of Hybrid Rice Breeding Models: From Variety Competition to Closed-Loop Breeding Innovation</title>
@@ -184,15 +184,26 @@
 <category>10.1360/csb-2026-1373</category>
 </item>
 <item>
-<title>From male sterility to targeted design: 60 years of technological leap and industrial transformation in hybrid rice</title>
-<link>https://doi.org/10.1360/csb-2026-1829</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1829</guid>
+<title>Capacity Analysis and Modernization Outlook of Medical Radionuclides in China</title>
+<link>https://doi.org/10.1360/csb-2026-1042</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1042</guid>
 <description>
 
-作者：Qian Qian、Bai Lianyang | DOI：10.1360/csb-2026-1829 | 类型：journal-article</description>
+作者：Cao Jianpeng、Lei Yisong、Yan Qiang、Li Jiamao、Zhao Wanguang、Yang Bo、Peng Shuming | DOI：10.1360/csb-2026-1042 | 类型：journal-article</description>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Qian Qian</dc:creator>
-<category>10.1360/csb-2026-1829</category>
+<dc:creator>Cao Jianpeng</dc:creator>
+<category>10.1360/csb-2026-1042</category>
+</item>
+<item>
+<title>West versus Central Tibet exhumation difference influenced by Indian slab underthrusting</title>
+<link>https://doi.org/10.1360/csb-2026-1732</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1732</guid>
+<description>
+
+作者：XUE WEIWEI、Hu Xiumian、Wang Qiang | DOI：10.1360/csb-2026-1732 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>XUE WEIWEI</dc:creator>
+<category>10.1360/csb-2026-1732</category>
 </item>
 <item>
 <title>From Subspecific Heterosis Utilization to Genome Intelligent Design: Development Vision for Northern Japonica Rice</title>
@@ -204,6 +215,17 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Sun Jian</dc:creator>
 <category>10.1360/csb-2026-1500</category>
+</item>
+<item>
+<title>From male sterility to targeted design: 60 years of technological leap and industrial transformation in hybrid rice</title>
+<link>https://doi.org/10.1360/csb-2026-1829</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1829</guid>
+<description>
+
+作者：Qian Qian、Bai Lianyang | DOI：10.1360/csb-2026-1829 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Qian Qian</dc:creator>
+<category>10.1360/csb-2026-1829</category>
 </item>
 <item>
 <title>External-field coupling effects in altermagnets</title>
@@ -239,17 +261,6 @@
 <category>10.1360/csb-2026-1467</category>
 </item>
 <item>
-<title>Analysis of Patent-Based Antibody Drugs for Alzheimer's Disease</title>
-<link>https://doi.org/10.1360/csb-2026-1043</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1043</guid>
-<description>
-
-作者：Gao Ge、Gao Hailiang、Geng Kunkun、Fu Cong | DOI：10.1360/csb-2026-1043 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Gao Ge</dc:creator>
-<category>10.1360/csb-2026-1043</category>
-</item>
-<item>
 <title>Effects of MRI Scanning Protocols on Brain PET Radiomic Features in Simultaneous PET/MR Imaging</title>
 <link>https://doi.org/10.1360/csb-2026-1232</link>
 <guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1232</guid>
@@ -272,6 +283,17 @@
 <category>10.1360/csb-2026-1906</category>
 </item>
 <item>
+<title>Analysis of Patent-Based Antibody Drugs for Alzheimer's Disease</title>
+<link>https://doi.org/10.1360/csb-2026-1043</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1043</guid>
+<description>
+
+作者：Gao Ge、Gao Hailiang、Geng Kunkun、Fu Cong | DOI：10.1360/csb-2026-1043 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gao Ge</dc:creator>
+<category>10.1360/csb-2026-1043</category>
+</item>
+<item>
 <title>ATLAS实验上HH&amp;rarr;bb&amp;tau;&amp;tau;的研究</title>
 <link>https://doi.org/10.1360/csb-2026-1353</link>
 <guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1353</guid>
@@ -281,6 +303,17 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Liu Yanlin</dc:creator>
 <category>10.1360/csb-2026-1353</category>
+</item>
+<item>
+<title>From atomic-scale images to public knowledge: Reflections on the standardization of transmission electron microscopy data</title>
+<link>https://doi.org/10.1360/csb-2026-1349</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1349</guid>
+<description>
+
+作者：Wang Shanshan、Shang Hao、Qu Jing | DOI：10.1360/csb-2026-1349 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Shanshan</dc:creator>
+<category>10.1360/csb-2026-1349</category>
 </item>
 <item>
 <title>有机&amp;ndash;无机固废协同资源化：有机质&amp;ndash;铝硅反应界面组装与污染物转化调控</title>
@@ -303,39 +336,6 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Mi Mengbo</dc:creator>
 <category>10.1360/csb-2026-0970</category>
-</item>
-<item>
-<title>From atomic-scale images to public knowledge: Reflections on the standardization of transmission electron microscopy data</title>
-<link>https://doi.org/10.1360/csb-2026-1349</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1349</guid>
-<description>
-
-作者：Wang Shanshan、Shang Hao、Qu Jing | DOI：10.1360/csb-2026-1349 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Shanshan</dc:creator>
-<category>10.1360/csb-2026-1349</category>
-</item>
-<item>
-<title>Pump-intensity-induced nonlinear absorption transition of Te nanofilms</title>
-<link>https://doi.org/10.1360/csb-2026-1082</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1082</guid>
-<description>
-
-作者：Zhang Ying、Ge Yanqing、Lu Chunhui、Bai Jintao、Xu Xinlong | DOI：10.1360/csb-2026-1082 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Ying</dc:creator>
-<category>10.1360/csb-2026-1082</category>
-</item>
-<item>
-<title>Research Progress on the Molecular Mechanisms and Targeted Intervention of SRC-Mediated Cardiovascular Aging</title>
-<link>https://doi.org/10.1360/csb-2026-1108</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1108</guid>
-<description>
-
-作者：Wang Linghuan、Han Dong | DOI：10.1360/csb-2026-1108 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Linghuan</dc:creator>
-<category>10.1360/csb-2026-1108</category>
 </item>
 </channel>
 </rss>

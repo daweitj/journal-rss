@@ -5,8 +5,41 @@
 <link>https://pubs.acs.org/amrcda</link>
 <description>Accounts of Materials Research（ISSN 2643-6728）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:18:29 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:14:20 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Bioresponsive Hydrogels: From Bioelectronic Sensing to Intelligent Healthcare</title>
+<link>https://doi.org/10.1021/accountsmr.6c00331</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00331</guid>
+<description>
+
+作者：Xiong Ze | DOI：10.1021/accountsmr.6c00331 | 类型：journal-article</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xiong Ze</dc:creator>
+<category>10.1021/accountsmr.6c00331</category>
+</item>
+<item>
+<title>Rethinking Polymer Recycling: Controlling Energy and Macromolecular Interactions</title>
+<link>https://doi.org/10.1021/accountsmr.6c00294</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00294</guid>
+<description>
+
+作者：Parkatzidis Kostas | DOI：10.1021/accountsmr.6c00294 | 类型：journal-article</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Parkatzidis Kostas</dc:creator>
+<category>10.1021/accountsmr.6c00294</category>
+</item>
+<item>
+<title>Solar-Driven Photoelectrochemical Transformation of Polyethylene Terephthalate (PET) Plastic Waste: Concepts and Challenges</title>
+<link>https://doi.org/10.1021/accountsmr.6c00296</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00296</guid>
+<description>
+
+作者：Machreki Manel、Fabre Bruno、Tyagi Chinkit | DOI：10.1021/accountsmr.6c00296 | 类型：journal-article</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Machreki Manel</dc:creator>
+<category>10.1021/accountsmr.6c00296</category>
+</item>
 <item>
 <title>Inkjet-Enabled Photonics: From Materials to Architectures and Light Manipulation</title>
 <link>https://doi.org/10.1021/accountsmr.6c00335</link>
@@ -303,39 +336,6 @@
 <pubDate>Thu, 15 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Harano Koji</dc:creator>
 <category>10.1021/accountsmr.6c00223</category>
-</item>
-<item>
-<title>Structural Design Strategies of Lead-Free Ternary Metal Halide Scintillators for Advanced X-ray Imaging</title>
-<link>https://doi.org/10.1021/accountsmr.6c00258</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00258</guid>
-<description>Conspectus The ever-increasing demand for advanced X-ray detection technologies calls for a revolution in conventional inorganic scintillators. In recent years, ternary metal halides (TMHs) have attracted extensive attention from both the scientific and industry communities owing to their strong X-ray absorption, high luminescence efficiencies, and structurally tunable characteristics, positioning them as promising candidates for next-generation scintillation materials. Generally, the performance of TMHs is governed by the synergistic interplay between metal halide structural units and organic components (ions or coordinated ligands), wherein the diverse assembly of organic and inorganic moieties affords a unique platform for rational materials design. To date, owing to the strong X-ray absorption arising from the high atomic number of Pb, lead-based TMH (Pb-TMH) scintillators represent the most explored materials for X-ray detection and imaging. However, Pb-TMHs suffer from severe self-absorption, inherent lead toxicity, and poor environmental stability, which critically impede their practical deployment. Encouragingly, lead-free TMH scintillators, particularly those based on Cu(I), Mn(II), and Sb(III), have demonstrated scintillation performances comparable to or even surpassing those of lead-based scintillators. Given this great progress, the key to advancing TMH scintillators toward practical applications lies in developing strategies for designing structural units that a
-
-作者：Zhu Yongkang、Gao Xinyu、Zhang Kenneth Yin、Liu Shujuan、Zhao Qiang | DOI：10.1021/accountsmr.6c00258 | 类型：journal-article</description>
-<pubDate>Thu, 15 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhu Yongkang</dc:creator>
-<category>10.1021/accountsmr.6c00258</category>
-</item>
-<item>
-<title>Decoding the Complexity of Soft and Living Matter through Evolving Interfaces</title>
-<link>https://doi.org/10.1021/accountsmr.6c00251</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00251</guid>
-<description>
-
-作者：Vuckovac Maja | DOI：10.1021/accountsmr.6c00251 | 类型：journal-article</description>
-<pubDate>Wed, 14 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Vuckovac Maja</dc:creator>
-<category>10.1021/accountsmr.6c00251</category>
-</item>
-<item>
-<title>Explicit Spin Regulation as an Emerging Design Paradigm in Heterogeneous Catalysis</title>
-<link>https://doi.org/10.1021/accountsmr.6c00167</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00167</guid>
-<description>Conspectus Catalytic activity, selectivity, and durability arise from coupled electronic, structural, interfacial, transport, and spin-related processes. Conventional catalyst design has relied largely on electronic effects, strain or stress engineering, active-site construction, and local reaction environment control. Although these strategies have enabled major advances, they do not fully capture the spin degrees of freedom associated with open-shell transition-metal centers and magnetically responsive catalysts. Spin state, spin polarization, magnetic moment, spin density, and magnetic ordering can influence adsorbate binding, transition-state stabilization, charge transfer, and reaction pathways, yet their catalytic consequences are often grouped under the broad label of magnetic enhancement without a clear mechanistic assignment. In this Account, we develop explicit spin regulation as a framework for magnetism-informed catalysis. Magnetic enhancement describes an observed response to a magnetic field, a magnetic component, or a magnetic environment. Explicit spin regulation, by contrast, requires deliberate modulation of spin-related variables at or near catalytically active sites and a mechanistic connection to catalytic function. We organize this framework around two routes. Catalyst-integrated spin levers use promoters, interfaces, or interphases to tune the active-site spin/electronic structure, whereas field-induced spin levers introduce external fields or catalyst-
-
-作者：Lu Tingyu、Huang Yuan、Cao Ang、Wei Li、Li Hao | DOI：10.1021/accountsmr.6c00167 | 类型：journal-article</description>
-<pubDate>Mon, 12 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Lu Tingyu</dc:creator>
-<category>10.1021/accountsmr.6c00167</category>
 </item>
 </channel>
 </rss>
