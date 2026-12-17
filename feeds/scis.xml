@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 21:48:43 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:48:16 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -19,17 +19,6 @@
 <category>10.1007/s11432-025-4978-2</category>
 </item>
 <item>
-<title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title>
-<link>https://doi.org/10.1007/s11432-025-5117-y</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid>
-<description>
-
-作者：Shi Shuang、Wang Zekun、Fei Zhongyang、Wu Zhengguang | DOI：10.1007/s11432-025-5117-y | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Shi Shuang</dc:creator>
-<category>10.1007/s11432-025-5117-y</category>
-</item>
-<item>
 <title>Social-guided conditional diffusion modeling for robust social recommendation</title>
 <link>https://doi.org/10.1007/s11432-025-5184-8</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid>
@@ -39,6 +28,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Xu Yanwei</dc:creator>
 <category>10.1007/s11432-025-5184-8</category>
+</item>
+<item>
+<title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title>
+<link>https://doi.org/10.1007/s11432-025-5117-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid>
+<description>
+
+作者：Shi Shuang、Wang Zekun、Fei Zhongyang、Wu Zhengguang | DOI：10.1007/s11432-025-5117-y | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shi Shuang</dc:creator>
+<category>10.1007/s11432-025-5117-y</category>
 </item>
 <item>
 <title>Stability analysis for hybrid systems with interaction between differential dynamics and evolutionary games</title>

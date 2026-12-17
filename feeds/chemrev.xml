@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 21:14:27 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:07:54 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Semilocal Exchange–Correlation Approximations in Density Functional Theory</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00170</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00170</guid>
+<description>Abstract Density functional theory has become the workhorse of modern electronic structure calculations, with wide-ranging applications in chemistry, physics, materials science, biochemistry, and so on. At its heart lies the exchange–correlation functional, a quantity that exactly encapsulates the many-body effects stemming from the quantum-mechanical interactions between the electrons. However, the exact functional is unknown, and computationally tractable approximations are necessary for practical applications. Over the past six decades, hundreds of density functional approximations have been proposed with varying degrees of accuracy and computational efficiency. This review surveys the theoretical foundations of semilocal functionals, including local-density approximations, generalized gradient approximations, and meta-generalized gradient approximations. We provide a comprehensive, consistently organized discussion that consolidates both historical developments and recent advances in this field. Beginning with the essential concepts of Kohn–Sham density functional theory, we present the construction principles of semilocal exchange–correlation functionals. Special attention is given to the physical motivations underlying functional development, the mathematical properties that guide their construction, and the practical considerations that determine their applicability across different chemical and physical systems. For each class of functionals, we trace their evolution 
+
+作者：Tran Fabien、Lehtola Susi、Pittalis Stefano、Marques Miguel A. L. | DOI：10.1021/acs.chemrev.6c00170 | 类型：journal-article</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tran Fabien</dc:creator>
+<category>10.1021/acs.chemrev.6c00170</category>
+</item>
 <item>
 <title>Eutectic High-Entropy Alloys in the Past Decade: Progress, Challenges, and Future Perspectives</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00614</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Dassanayaka Dumindu G.</dc:creator>
 <category>10.1021/acs.chemrev.6c00349</category>
-</item>
-<item>
-<title>Diffusion Models for Small-Molecule Design</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00161</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00161</guid>
-<description>Abstract Diffusion models (DMs) have emerged as a class of generative models for controllable small-molecule design in drug discovery capable of progressively transforming noisy or partially specified molecular states into candidate structures under structural, geometric, and property constraints. This Review provides a comprehensive overview of the methodological foundations and representative applications of diffusion-based molecular generation, emphasizing the alignment among molecular representations, generative dynamics, controllable design, and evaluation and validation. Particular attention is given to recent advances in property- and structure-guided generation, target-aware and fragment-based design, multiobjective optimization, and synthesis-aware generation. We also discuss the roles of data sets, computational evaluation, and prospective experiments in assessing the chemical and biological relevance of generated molecules. By organizing these developments within a unified conceptual framework, we provide computational chemists and drug discovery researchers with a structured roadmap that balances the mathematical rigor with chemical intuition. Throughout, we highlight current methodological limitations and unresolved challenges and conclude with future directions toward chemically credible and experimentally grounded molecular design. To facilitate navigation of this rapidly evolving field, we introduce an interactive companion platform (https://diffsmd.scbdd.com)
-
-作者：Yi Jiacai、Li Yue、Jiang Dejun、Deng Youchao、Gu Xinyu、Wu Chengkun、Lu Aiping、Chen Xiang | DOI：10.1021/acs.chemrev.6c00161 | 类型：journal-article</description>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yi Jiacai</dc:creator>
-<category>10.1021/acs.chemrev.6c00161</category>
 </item>
 </channel>
 </rss>

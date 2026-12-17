@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 21:14:33 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:07:58 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Design Your Own Helical Bundle Protein: An Activity Using AlphaFold3</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01372</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01372</guid>
+<description>Abstract Biochemistry is being rapidly reshaped by the use of artificial intelligence tools for protein structure prediction and protein design. Undergraduate students should see examples of these tools and how to critically evaluate outputs. In this classroom activity, students used a helical wheel template to create a sequence for a predicted helical bundle protein. They then used AlphaFold3 to predict the structure for their sequence, evaluated the prediction using confidence metrics, and used Mol* to determine whether their structure had a hydrophobic core. Students also formed and tested hypotheses about the effect of a change to their sequence and connected the activity to innovations and ethical considerations in the field of protein design. Most of the class (23/28 students) successfully designed proteins with a predicted helical bundle structure, and student responses suggested good understanding of confidence metrics. An accompanying survey suggests students found the activity engaging and thought it improved their understanding of protein structure.
+
+作者：Ruff Emily F. | DOI：10.1021/acs.jchemed.6c01372 | 类型：journal-article</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ruff Emily F.</dc:creator>
+<category>10.1021/acs.jchemed.6c01372</category>
+</item>
 <item>
 <title>A Scaffolded Instructor-Guided Demonstration for Introducing MS/MS Acquisition Strategies in High-Resolution Mass Spectrometry</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01191</link>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Shields George C.</dc:creator>
 <category>10.1021/acs.jchemed.6c01348</category>
-</item>
-<item>
-<title>Construction and Application of Biohybrids in Environmental Chemistry Study</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01771</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01771</guid>
-<description>Abstract To introduce the concept and theory of biohybrids, this course, targeted at undergraduate and graduate students majoring in environmental chemistry, incorporates a series of experiments utilizing bacteria to synthesize biohybrids and nanomaterials. Drawing from years of teaching experience, we propose that the artificial synthesis of biohybrids represents ideal instructional content because of its interdisciplinary nature spanning biology and environmental science. The experiments involve advanced characterization techniques such as scanning electron microscopy, transmission electron microscopy, X-ray diffraction, and X-ray photoelectron spectroscopy while imparting functional attributes like pollutant degradation. Following biohybrid preparation, students conduct experiments on pollutant degradation in aqueous systems to elucidate the contributions of adsorption, catalytic degradation, and biodegradation for antibiotic removal, thereby exploring the degradation kinetics, radical chemistry, and other theories. This laboratory course facilitates students’ understanding of the practical applications of relevant knowledge in environmental contexts, effectively bridging theory and practice.
-
-作者：Wang Can、Luo Xia、Zhang Kexin、Bao Tianhong、Wu Bin | DOI：10.1021/acs.jchemed.5c01771 | 类型：journal-article</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Can</dc:creator>
-<category>10.1021/acs.jchemed.5c01771</category>
 </item>
 </channel>
 </rss>
