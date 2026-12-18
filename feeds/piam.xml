@@ -5,8 +5,74 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:16:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:58:29 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Characterization of capillary properties in LPBF-fabricated porous AlSi10Mg structures</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02128-2</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02128-2</guid>
+<description>This study investigates the capillary performance of AlSi10Mg porous structures fabricated by Laser Powder Bed Fusion (LPBF), with the aim of optimizing pr
+
+作者：Kodio, Vincent、Baffie, Thierry、Burr, Alexis、Rathore, Jitendra-Singh、Garandet, Jean-Paul | DOI：10.1007/s40964-026-02128-2 | 发布日期：2026/12/17</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Kodio, Vincent</dc:creator>
+<category>10.1007/s40964-026-02128-2</category>
+</item>
+<item>
+<title>Micromechanical ranking of pore location and morphology for tensile damage in LPBF Ti6Al4V using an EBSD-informed crystal plasticity framework</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02145-1</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02145-1</guid>
+<description>Laser powder bed fusion (LPBF) Ti6Al4V often exhibits defect-sensitive tensile behavior because process-induced pores vary in location, morphology, and loa
+
+作者：Liu, Miao、Li, Nan、Wang, Yuhui、Liu, Zhongqiu、Li, Baokuan | DOI：10.1007/s40964-026-02145-1 | 发布日期：2026/12/17</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu, Miao</dc:creator>
+<category>10.1007/s40964-026-02145-1</category>
+</item>
+<item>
+<title>Towards field-activation of 4D printed polyurethane-based shape memory polymer (SMPU) composites: liquid gallium heating elements</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02133-5</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02133-5</guid>
+<description>Recent advances in multifunctional composite materials have significantly expanded the potential of shape memory polymers (SMPs). In particular, electroact
+
+作者：Pancho Ramirez, William Antonio、Ahmad, Rafiq、Ayranci, Cagri | DOI：10.1007/s40964-026-02133-5 | 发布日期：2026/12/17</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Pancho Ramirez, William Antonio</dc:creator>
+<category>10.1007/s40964-026-02133-5</category>
+</item>
+<item>
+<title>Machine learning-based multi-objective optimization for enhanced powder catchment efficiency in laser directed energy deposition of Inconel 718</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02140-6</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02140-6</guid>
+<description>Laser directed energy deposition (LDED) has gained wide acceptance in the aerospace industry owing to its ability to fabricate complex geometries at higher
+
+作者：Patra, Prasenjit、Nandi, Saikat、Misra, Saurav、Bhattacharjee, Debraj、Saha, Partha、Dan, Pranab K. | DOI：10.1007/s40964-026-02140-6 | 发布日期：2026/12/17</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Patra, Prasenjit</dc:creator>
+<category>10.1007/s40964-026-02140-6</category>
+</item>
+<item>
+<title>Microstructure design in electron beam powder bed fusion additively manufactured Ti–6Al–4V via targeted heat treatment strategies</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02143-3</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02143-3</guid>
+<description>This research deals with the post-build heat treatment of Ti–6Al–4V alloy produced via the electron powder bed fusion process. As-built Ti̵
+
+作者：Mohammadi, Ashkan、Niroumand, Behzad、Saboori, Abdollah、Iuliano, Luca | DOI：10.1007/s40964-026-02143-3 | 发布日期：2026/12/17</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mohammadi, Ashkan</dc:creator>
+<category>10.1007/s40964-026-02143-3</category>
+</item>
+<item>
+<title>Assessing mechanical performance of L-PBF Inconel 718: a comparative study across multiple machine configurations and powder feedstocks</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02101-z</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02101-z</guid>
+<description>Alloy 718 (commonly Inconel 718 or IN718) is a widely used nickel-based superalloy in aerospace applications due to its high resistance to corrosion and fa
+
+作者：Khorasani, Mohammad、Rouhi Moghanlou, Mohammad、Mohammadi, Bijan、Guo, Shengmin、Gradl, Paul、Khonsari, Michael M. | DOI：10.1007/s40964-026-02101-z | 发布日期：2026/12/17</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Khorasani, Mohammad</dc:creator>
+<category>10.1007/s40964-026-02101-z</category>
+</item>
 <item>
 <title>Study of thermal and hydrodynamic behavior of incone-625 additively manufactured surfaces with varying build orientations: surface topography analysis, experimental investigation with reproducibility tests and CFD verification</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02127-3</link>
@@ -270,72 +336,6 @@
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Kumar, Anand</dc:creator>
 <category>10.1007/s40964-026-02106-8</category>
-</item>
-<item>
-<title>4D bioprinting in dynamic tissue engineering and regenerative medicine</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02121-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02121-9</guid>
-<description>Four-dimensional (4D) bioprinting marks a notable progression beyond traditional three-dimensional (3D) bioprinting, allowing for the creation of dynamic,
-
-作者：Ajgalle, Anurag、Mahapatra, Chinmaya | DOI：10.1007/s40964-026-02121-9 | 发布日期：2026/12/01</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ajgalle, Anurag</dc:creator>
-<category>10.1007/s40964-026-02121-9</category>
-</item>
-<item>
-<title>Experimental and statistical investigation of the mechanical response and surface roughness of PBF-LB-manufactured PA12</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02089-6</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02089-6</guid>
-<description>This study investigates the influence of two manufacturing parameters, printing orientation and raster angle, on the mechanical response and surface roughn
-
-作者：Hentati, Fatma、Hfaiedh, Naila、Mnif, Ridha、Petit, Johann | DOI：10.1007/s40964-026-02089-6 | 发布日期：2026/12/01</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Hentati, Fatma</dc:creator>
-<category>10.1007/s40964-026-02089-6</category>
-</item>
-<item>
-<title>Discussion of “A strength prediction model for 3D-printed continuous fiber reinforced composites”: Weibull statistics, healing formulation and validation consistency</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02113-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02113-9</guid>
-<description>Parviz et al. recently proposed a predictive framework for the tensile strength of 3D-printed continuous-fibre thermoplastic composites by coupling a modif
-
-作者：Dong, Chensong | DOI：10.1007/s40964-026-02113-9 | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Dong, Chensong</dc:creator>
-<category>10.1007/s40964-026-02113-9</category>
-</item>
-<item>
-<title>Review of melt pool dynamics and interface formation in multi-material laser-directed energy deposition: computational modeling, monitoring, and data-driven methods</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02076-x</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02076-x</guid>
-<description>Additive Manufacturing (AM) has emerged as a transformative approach for producing complex geometries with reduced waste and enhanced material efficiency.
-
-作者：Singh, Shivam、Behera, Arati | DOI：10.1007/s40964-026-02076-x | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Singh, Shivam</dc:creator>
-<category>10.1007/s40964-026-02076-x</category>
-</item>
-<item>
-<title>Enhancing deposition rate and reducing arc energy in GTAW-WAAM through optimized filler metal droplet detachment</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02119-3</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02119-3</guid>
-<description>Wire Arc Additive Manufacturing (WAAM) using Directed Energy Deposition (DED) is a cost-effective process for producing large components at high deposition
-
-作者：Arnoulin, Pauline、Bertrand, Emmanuel、Couturier, Laurent、Morville, Simon、Bazin, Grégoire、Courant, Bruno | DOI：10.1007/s40964-026-02119-3 | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Arnoulin, Pauline</dc:creator>
-<category>10.1007/s40964-026-02119-3</category>
-</item>
-<item>
-<title>Mechanical properties and microstructure of non-isothermally heat-treated Al–Mg–Sc–Zr alloy</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02050-7</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02050-7</guid>
-<description>This study presents a novel multi-step non-isothermal heat treatment (HT) for an age-hardenable Al–Mg–Sc–Zr alloy directly after fabricat
-
-作者：Patil, Yuvaraj Ganpati、Kristahl, Jakob、Zinn, Carolin、von Hehl, Axel | DOI：10.1007/s40964-026-02050-7 | 发布日期：2026/11/30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Patil, Yuvaraj Ganpati</dc:creator>
-<category>10.1007/s40964-026-02050-7</category>
 </item>
 </channel>
 </rss>

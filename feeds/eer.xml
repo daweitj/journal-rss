@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Electrochemical Energy Reviews 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:15:36 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:58:01 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Interfacial-Engineered Electrode Materials for Advanced Ceramic Membrane-Based Solid Oxide Fuel Cells and Solid Oxide Electrolysis Cells</title>
+<link>https://link.springer.com/article/10.1007/s41918-026-00306-y</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-026-00306-y</guid>
+<description>Ceramic membrane reactors (CMRs), including solid oxide fuel cells and solid oxide electrolysis cells, are key technologies that enable efficient and rever
+
+作者：Wang, Zhen、Jin, Fangjun、Gao, Yuan、Zhang, Wenjing、Zhang, Jinqiu、Zhang, Jianjian、Ling, Yihan、Feng, Peizhong等 | DOI：10.1007/s41918-026-00306-y | 发布日期：2026/12/17</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang, Zhen</dc:creator>
+<category>10.1007/s41918-026-00306-y</category>
+</item>
 <item>
 <title>Understanding the Stability of Cathode Materials in Advanced Proton Exchange Membrane Fuel Cells: From Principle to Application</title>
 <link>https://link.springer.com/article/10.1007/s41918-026-00301-3</link>
@@ -325,17 +336,6 @@
 <pubDate>Mon, 26 Jan 2026 00:00:00 +0800</pubDate>
 <dc:creator>Yu, Xingwen</dc:creator>
 <category>10.1007/s41918-025-00273-w</category>
-</item>
-<item>
-<title>Challenges of Hydrogen Evolution in Seawater Electrolysis: The Role of Chlorine Evolution</title>
-<link>https://link.springer.com/article/10.1007/s41918-025-00275-8</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-025-00275-8</guid>
-<description>The shift towards green hydrogen production is imperative for accomplishing sustainable energy goals, particularly through seawater electrolysis. However,
-
-作者：Ghaffar, Soha、Tang, Yawen、Naikoo, Gowhar A. | DOI：10.1007/s41918-025-00275-8 | 发布日期：2026/01/19</description>
-<pubDate>Mon, 19 Jan 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ghaffar, Soha</dc:creator>
-<category>10.1007/s41918-025-00275-8</category>
 </item>
 </channel>
 </rss>

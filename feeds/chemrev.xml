@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:07:54 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:50:33 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Surface Passivation for Efficient and Stable Perovskite Photovoltaics</title>
+<link>https://doi.org/10.1021/acs.chemrev.5c00903</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.5c00903</guid>
+<description>Abstract Perovskite solar cells (PSCs) have emerged as a leading photovoltaic technology, yet challenges in stability, reproducibility, and scalability continue to hinder their commercialization. Surface defects are central to these limitations, as defect-mediated nonradiative recombination constrains efficiency and operational stability. Surface passivation has proven instrumental in addressing these challenges, with hundreds of examples reported to date. While prior reviews have comprehensively summarized passivation strategies by material or mechanism, the rapid growth in reported approaches has made quantitative cross-comparisons linking passivator design to performance trends increasingly important. In this Review, we systematically examine the classification, formation mechanisms, and operational evolution of surface defects, alongside experimental and computational techniques used to probe their influence on carrier dynamics and device performance. We further summarize existing passivation strategies and, drawing on this body of work, conduct a quantitative meta-analysis of 390 unique top-surface passivators and buried-interface self-assembled monolayers (SAMs), revealing how molecular design and evolving community practices shape reported photovoltaic performance and stability trends. We then integrate these findings with a generalizable decision flowchart that guides researchers from control device fabrication and failure identification through targeted design of sol
+
+作者：Pizzo Zachary、Zeiske Stefan、Hu Zhengtao、Zhou Zirui、Liu Cheng、Chen Bin、Sargent Edward H.、Gong Xiwen | DOI：10.1021/acs.chemrev.5c00903 | 类型：journal-article</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Pizzo Zachary</dc:creator>
+<category>10.1021/acs.chemrev.5c00903</category>
+</item>
 <item>
 <title>Semilocal Exchange–Correlation Approximations in Density Functional Theory</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00170</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Basoccu Francesco</dc:creator>
 <category>10.1021/acs.chemrev.5c00882</category>
-</item>
-<item>
-<title>Harnessing Contact Electrification and Static Charge for Chemical Reactions: Fundamentals and Applications of Contact Electrocatalysis</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00349</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00349</guid>
-<description>Abstract The chemical industry is the largest industrial energy consumer and the third-largest emitter of CO2 globally. Despite efforts to enhance energy efficiency, many chemical reactions still require significant external energy due to fundamental thermodynamic barriers. Thus, transitioning to a sustainable chemical industry requires new renewable energy or catalytic technologies that reduce energy demand. In catalytic systems, flowing liquids, moving parts, and gas separation mean local static charge is often generated on the nanoscale. This review explores the static charge formation at solid–solid, solid–liquid, and solid–gas interfaces, such as those that occur in catalytic reactions, and then extends this discussion to a deeper focus on how these generated static charges can be used for catalysis, including electrostatic catalysis, static charge electrochemistry, and contact electrocatalysis (CEC). CEC, where motion-induced charge separation leads to local static charge formation, is then specifically examined, exploring why and how it has emerged as an exciting tool to enable these green chemical transformations. The focus is to highlight the most recent developments in CEC, with mechanistic interpretation, factors that affect CEC performance, and emerging applications, and to provide outlook and guidance for the field─specifically highlighting the need to build structure–property relationships for CEC performance and static charge formation for target chemical react
-
-作者：Dassanayaka Dumindu G.、Srikantamurthy Nandish Hosadoddi、Mulet Xavier、Šutka Andris、Ciampi Simone、Ellis Amanda V.、Rezk Amgad R.、Sherrell Peter C. | DOI：10.1021/acs.chemrev.6c00349 | 类型：journal-article</description>
-<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Dassanayaka Dumindu G.</dc:creator>
-<category>10.1021/acs.chemrev.6c00349</category>
 </item>
 </channel>
 </rss>

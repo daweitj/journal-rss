@@ -5,52 +5,8 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Mathematics（ISSN 1674-7283）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:47:34 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:20:08 +0800</lastBuildDate>
 <ttl>360</ttl>
-<item>
-<title>A brief introduction to some important works of George Lusztig</title>
-<link>https://doi.org/10.1007/s11425-026-2712-9</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2712-9</guid>
-<description>
-
-作者：Xi Nanhua | DOI：10.1007/s11425-026-2712-9 | 类型：journal-article</description>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Xi Nanhua</dc:creator>
-<category>10.1007/s11425-026-2712-9</category>
-</item>
-<item>
-<title>Preface</title>
-<link>https://doi.org/10.1007/s11425-026-2714-4</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2714-4</guid>
-<description>
-
-作者：Bezerukavnikov Roman、He Xuhua、Nie Sian、Williamson Geordie、Xi Nanhua | DOI：10.1007/s11425-026-2714-4 | 类型：journal-article</description>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bezerukavnikov Roman</dc:creator>
-<category>10.1007/s11425-026-2714-4</category>
-</item>
-<item>
-<title>Twisted Deligne products of semisimple tensor categories</title>
-<link>https://doi.org/10.1007/s11425-026-2713-3</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2713-3</guid>
-<description>
-
-作者：Etingof Pavel、Nikshych Dmitri、Ostrik Victor | DOI：10.1007/s11425-026-2713-3 | 类型：journal-article</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Etingof Pavel</dc:creator>
-<category>10.1007/s11425-026-2713-3</category>
-</item>
-<item>
-<title>The Drinfeld center of an oligomorphic tensor category</title>
-<link>https://doi.org/10.1007/s11425-026-2706-5</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2706-5</guid>
-<description>
-
-作者：Etingof Pavel、Snowden Andrew | DOI：10.1007/s11425-026-2706-5 | 类型：journal-article</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Etingof Pavel</dc:creator>
-<category>10.1007/s11425-026-2706-5</category>
-</item>
 <item>
 <title>Coordinate ring of the universal centralizer via Demazure operators</title>
 <link>https://doi.org/10.1007/s11425-026-2707-y</link>
@@ -63,6 +19,17 @@
 <category>10.1007/s11425-026-2707-y</category>
 </item>
 <item>
+<title>A brief introduction to some important works of George Lusztig</title>
+<link>https://doi.org/10.1007/s11425-026-2712-9</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2712-9</guid>
+<description>
+
+作者：Xi Nanhua | DOI：10.1007/s11425-026-2712-9 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xi Nanhua</dc:creator>
+<category>10.1007/s11425-026-2712-9</category>
+</item>
+<item>
 <title>AI for mathematics: Progress, challenges, and prospects</title>
 <link>https://doi.org/10.1007/s11425-026-2645-5</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2645-5</guid>
@@ -72,6 +39,39 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Ju Haocheng</dc:creator>
 <category>10.1007/s11425-026-2645-5</category>
+</item>
+<item>
+<title>Twisted Deligne products of semisimple tensor categories</title>
+<link>https://doi.org/10.1007/s11425-026-2713-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2713-3</guid>
+<description>
+
+作者：Etingof Pavel、Nikshych Dmitri、Ostrik Victor | DOI：10.1007/s11425-026-2713-3 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Etingof Pavel</dc:creator>
+<category>10.1007/s11425-026-2713-3</category>
+</item>
+<item>
+<title>Preface</title>
+<link>https://doi.org/10.1007/s11425-026-2714-4</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2714-4</guid>
+<description>
+
+作者：Bezrukavnikov Roman、He Xuhua、Nie Sian、Williamson Geordie、Xi Nanhua | DOI：10.1007/s11425-026-2714-4 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bezrukavnikov Roman</dc:creator>
+<category>10.1007/s11425-026-2714-4</category>
+</item>
+<item>
+<title>The Drinfeld center of an oligomorphic tensor category</title>
+<link>https://doi.org/10.1007/s11425-026-2706-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2706-5</guid>
+<description>
+
+作者：Etingof Pavel、Snowden Andrew | DOI：10.1007/s11425-026-2706-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Etingof Pavel</dc:creator>
+<category>10.1007/s11425-026-2706-5</category>
 </item>
 <item>
 <title>Perverse filtration on the cohomology of affine Springer fibers</title>
