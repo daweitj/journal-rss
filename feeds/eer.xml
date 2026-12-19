@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Electrochemical Energy Reviews 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:58:01 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:36:57 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Iron-based Electrocatalysts for Oxygen Reduction in PEM Fuel Cells: Progress, Challenges, and Emerging Directions</title>
+<link>https://link.springer.com/article/10.1007/s41918-026-00302-2</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-026-00302-2</guid>
+<description>Proton exchange membrane fuel cells (PEMFCs) can generate electricity efficiently while producing only water as a by-product; however, their large-scale de
+
+作者：Liu, Sixiang、Zhou, Luyu、Chen, Zhangsen、Lei, Huiyu、Pu, Zonghua、Dong, Fang、Cao, Siyi、Tian, Junlong等 | DOI：10.1007/s41918-026-00302-2 | 发布日期：2026/12/18</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu, Sixiang</dc:creator>
+<category>10.1007/s41918-026-00302-2</category>
+</item>
 <item>
 <title>Interfacial-Engineered Electrode Materials for Advanced Ceramic Membrane-Based Solid Oxide Fuel Cells and Solid Oxide Electrolysis Cells</title>
 <link>https://link.springer.com/article/10.1007/s41918-026-00306-y</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 04 Feb 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang, Lianqin</dc:creator>
 <category>10.1007/s41918-025-00269-6</category>
-</item>
-<item>
-<title>Solid-State Lithium Batteries with Liquid Additives: A Critical Review of Progress and Challenges</title>
-<link>https://link.springer.com/article/10.1007/s41918-025-00273-w</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-025-00273-w</guid>
-<description>Solid-state lithium batteries (SSLBs) are approaching practical deployment, following breakthroughs in overcoming remaining interfacial transport barriers.
-
-作者：Yu, Xingwen、He, Zizhou、Chen, Zhangsen、Yildirim, Serdar、Smith, Kayla、Wu, James、Manthiram, Arumugam、Cao, Siyi等 | DOI：10.1007/s41918-025-00273-w | 发布日期：2026/01/26</description>
-<pubDate>Mon, 26 Jan 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yu, Xingwen</dc:creator>
-<category>10.1007/s41918-025-00273-w</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 15:50:37 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:31:49 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Teaching Molecular Evolution, Comparative Genomics, and Phylogenetic Analysis through a Research-Led Bioinformatics Case Study of SARS-CoV-2 Using Publicly Available Databases</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00051</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00051</guid>
+<description>Abstract A bioinformatics case study was designed for upper-division undergraduate and early graduate students in chemistry and related disciplines to integrate molecular evolution, comparative genomics, and phylogenetic analysis with biochemical concepts, particularly nucleotide variation, amino acid properties, and sequence-structure–function relationships. Using SARS-CoV-2 as a timely and societally relevant context, students are expected to analyze publicly available RNA sequencing data sets retrieved from the European Nucleotide Archive, representing five countries (China, Japan, Germany, the United Kingdom, and the United States) and multiple stages of the COVID-19 pandemic. The activity guides students through a scaffolded, reproducible bioinformatics workflow implemented on the Galaxy platform, including sequence quality control, read alignment, variant calling, functional annotation, and phylogenetic reconstruction by using multiple tree-building methods. Working individually or in small groups over a four- to six-week period, students are expected to generate annotated variant summaries, gene-level mutation profiles, and phylogenetic trees, which form the basis of an assessed written report and oral presentation. The instructional framework is intended to support the development of computational literacy, understanding of sequence-structure–function relationships, and interpretation of evolutionary patterns from molecular data. The case study emphasizes reproducibil
+
+作者：Rusli Moh Hari、Itoh Takeshi | DOI：10.1021/acs.jchemed.6c00051 | 类型：journal-article</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Rusli Moh Hari</dc:creator>
+<category>10.1021/acs.jchemed.6c00051</category>
+</item>
 <item>
 <title>Synthesis, Characterization, and Antibacterial Activity Evaluation of Schiff Bases: A Comprehensive Organic Chemistry Experimental Practice</title>
 <link>https://doi.org/10.1021/acs.jchemed.5c01011</link>
@@ -325,17 +336,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Banisaukas John</dc:creator>
 <category>10.1021/acs.jchemed.6c01303</category>
-</item>
-<item>
-<title>A Guide for Rotation of Chair Conformations</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01640</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01640</guid>
-<description>Abstract There is a need for detailed spatial instructions in the construction and manipulation of two-dimensional drawings of three-dimensional molecules due to the lack of this kind of information in Organic Chemistry textbooks. Also, these instructions can be added to the employment of electronic devices and molecular models or replace them in contexts where they are not easily available. This need prompted us to develop a heuristic guide to help students in the process of mentally rotating and then drawing cyclohexane-like molecules in their chair conformations. Rotations of molecules about the three space axes are depicted in detail following the guide’s procedure, which is a practical aid in graphical representations of molecules in three dimensions and helps to clearly understand the relationships among several β-d-glucopyranose conformer structural representations. The utility of the guide was assessed both qualitatively and quantitatively with different groups of students. Results from the qualitative evaluations indicate mainly that students found the guide very helpful and practical in the resolution of exercises that imply several types of molecule rotations. Furthermore, the success rate of a test evaluating the guide’s utility increased significantly when it was employed as an supplementary learning tool.
-
-作者：García Mariano H.、Reymar Martín、Caballero Gerardo M. | DOI：10.1021/acs.jchemed.5c01640 | 类型：journal-article</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>García Mariano H.</dc:creator>
-<category>10.1021/acs.jchemed.5c01640</category>
 </item>
 </channel>
 </rss>

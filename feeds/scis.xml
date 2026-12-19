@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 16:20:28 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:58:08 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -107,17 +107,6 @@
 <category>10.1007/s11432-026-5273-x</category>
 </item>
 <item>
-<title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
-<link>https://doi.org/10.1007/s11432-025-4900-5</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4900-5</guid>
-<description>
-
-作者：Wang Xiangbin、Wu Qiang、Yuan Meng、Wang Ran、Tao Songjing、Zhang Hongke | DOI：10.1007/s11432-025-4900-5 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Xiangbin</dc:creator>
-<category>10.1007/s11432-025-4900-5</category>
-</item>
-<item>
 <title>Recursive binary identification with differential privacy and data tampering attacks</title>
 <link>https://doi.org/10.1007/s11432-026-5254-x</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5254-x</guid>
@@ -127,6 +116,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Jimin</dc:creator>
 <category>10.1007/s11432-026-5254-x</category>
+</item>
+<item>
+<title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
+<link>https://doi.org/10.1007/s11432-025-4900-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-4900-5</guid>
+<description>
+
+作者：Wang Xiangbin、Wu Qiang、Yuan Meng、Wang Ran、Tao Songjing、Zhang Hongke | DOI：10.1007/s11432-025-4900-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Xiangbin</dc:creator>
+<category>10.1007/s11432-025-4900-5</category>
 </item>
 <item>
 <title>Absolute pose estimation from line features by the intersections of tori in $${\mathbb S}^{3}$$</title>
