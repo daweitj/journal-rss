@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:58:08 +0800</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 16:08:53 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -19,17 +19,6 @@
 <category>10.1007/s11432-025-4978-2</category>
 </item>
 <item>
-<title>Social-guided conditional diffusion modeling for robust social recommendation</title>
-<link>https://doi.org/10.1007/s11432-025-5184-8</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid>
-<description>
-
-作者：Xu Yanwei、Xia Yifei、Fu Fangcheng、Han Gaoyong、Lai Peichao、Cui Bin | DOI：10.1007/s11432-025-5184-8 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Xu Yanwei</dc:creator>
-<category>10.1007/s11432-025-5184-8</category>
-</item>
-<item>
 <title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title>
 <link>https://doi.org/10.1007/s11432-025-5117-y</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid>
@@ -39,6 +28,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Shi Shuang</dc:creator>
 <category>10.1007/s11432-025-5117-y</category>
+</item>
+<item>
+<title>Social-guided conditional diffusion modeling for robust social recommendation</title>
+<link>https://doi.org/10.1007/s11432-025-5184-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid>
+<description>
+
+作者：Xu Yanwei、Xia Yifei、Fu Fangcheng、Han Gaoyong、Lai Peichao、Cui Bin | DOI：10.1007/s11432-025-5184-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xu Yanwei</dc:creator>
+<category>10.1007/s11432-025-5184-8</category>
 </item>
 <item>
 <title>Stability analysis for hybrid systems with interaction between differential dynamics and evolutionary games</title>
@@ -173,17 +173,6 @@
 <category>10.1007/s11432-025-5160-1</category>
 </item>
 <item>
-<title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
-<link>https://doi.org/10.1007/s11432-025-5209-1</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5209-1</guid>
-<description>
-
-作者：Li Xinhao、Yan Ziang、Meng Desen、Dong Lu、Zeng Xiangyu、He Yinan、Wang Yali、Qiao Yu | DOI：10.1007/s11432-025-5209-1 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Li Xinhao</dc:creator>
-<category>10.1007/s11432-025-5209-1</category>
-</item>
-<item>
 <title>T3Bench: benchmarking current progress in text-to-3D generation</title>
 <link>https://doi.org/10.1007/s11432-025-5103-5</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5103-5</guid>
@@ -193,6 +182,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>He Yuze</dc:creator>
 <category>10.1007/s11432-025-5103-5</category>
+</item>
+<item>
+<title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
+<link>https://doi.org/10.1007/s11432-025-5209-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5209-1</guid>
+<description>
+
+作者：Li Xinhao、Yan Ziang、Meng Desen、Dong Lu、Zeng Xiangyu、He Yinan、Wang Yali、Qiao Yu | DOI：10.1007/s11432-025-5209-1 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Xinhao</dc:creator>
+<category>10.1007/s11432-025-5209-1</category>
 </item>
 <item>
 <title>Radio-frequency parameter optimization for massive MIMO transmitters: a Sinkhorn imputation approach</title>

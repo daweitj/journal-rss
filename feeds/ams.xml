@@ -3,9 +3,9 @@
 <channel>
 <title>金属学报 — 最新发布</title>
 <link>https://www.ams.org.cn</link>
-<description>金属学报 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 12 条。</description>
+<description>金属学报 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 13 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:36:44 +0800</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 15:46:35 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>难固溶二元Lennard-Jones体系中固液界面能-温度关系的原子模拟</title>
@@ -126,6 +126,16 @@ DOI：10.11900/0412.1961.2025.00023 | 发布日期：2025-10-14</description>
 DOI：10.11900/0412.1961.2024.00443 | 发布日期：2025-08-19</description>
 <pubDate>Tue, 19 Aug 2025 00:00:00 +0800</pubDate>
 <category>10.11900/0412.1961.2024.00443</category>
+</item>
+<item>
+<title>高温钛合金中合金原子在 α2 相中占位选择的第一性原理研究</title>
+<link>https://www.ams.org.cn/CN/10.11900/0412.1961.2024.00447</link>
+<guid isPermaLink="true">https://www.ams.org.cn/CN/10.11900/0412.1961.2024.00447</guid>
+<description>合金原子在金属间化合物中的占位选择直接影响金属间化合物的性质。α2 (Ti3Al)金属间化合物相是高温钛合金中重要的强化相。受限于高温钛合金复杂的成分构成以及α2相纳米级的尺寸，合金原子在α2相中的Ti亚点阵和Al亚点阵上的占位仍不确定。本工作充分考虑了高温钛合金中α-Ti基体与α2-Ti3Al析出相间的热力学平衡，计算了常用合金化元素在高温钛合金α2相中的优先占位能，明确了这些元素的占位倾向，进而计算了各元素在两种亚点阵上的分配系数。计算结果表明，Sc、V、Cr、Mn、Fe、Y、Zr、Nb、Mo、Tc、Ru、Hf、Ta、W、Re和Os完全占据Ti亚点阵；Si、Ni、Cu、Zn、Ga、Ge、Ag、Cd、In、Sn、Pt、Au、Hg、Tl和Pb完全占据Al亚点阵；Co、Rh、Pd和Ir分布在两个亚点阵上。
+
+DOI：10.11900/0412.1961.2024.00447 | 发布日期：2025-08-19</description>
+<pubDate>Tue, 19 Aug 2025 00:00:00 +0800</pubDate>
+<category>10.11900/0412.1961.2024.00447</category>
 </item>
 </channel>
 </rss>

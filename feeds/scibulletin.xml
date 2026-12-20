@@ -5,7 +5,7 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:58:09 +0800</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 16:08:57 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Intrinsic high-temperature-resistance aerospace fibers from structure to mission scenarios</title>
@@ -41,17 +41,6 @@
 <category>10.1016/j.scib.2026.12.006</category>
 </item>
 <item>
-<title>FormulaAgent: a model-agnostic self-optimizing agent for autonomous scientific formula discovery</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.008</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.008</guid>
-<description>
-
-作者：Song Zhilong、Zhou Qionghua、Ren Chunjin、Cao Zhipeng、Ju Minggang、Ling Chongyi、Wang Jinlan | DOI：10.1016/j.scib.2026.12.008 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Song Zhilong</dc:creator>
-<category>10.1016/j.scib.2026.12.008</category>
-</item>
-<item>
 <title>Integrating multi-pathway accounting and topographic effects to reassess the greenhouse gas emission from hydropower</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.001</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.001</guid>
@@ -61,6 +50,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhou Xudong</dc:creator>
 <category>10.1016/j.scib.2026.12.001</category>
+</item>
+<item>
+<title>FormulaAgent: a model-agnostic self-optimizing agent for autonomous scientific formula discovery</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.008</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.008</guid>
+<description>
+
+作者：Song Zhilong、Zhou Qionghua、Ren Chunjin、Cao Zhipeng、Ju Minggang、Ling Chongyi、Wang Jinlan | DOI：10.1016/j.scib.2026.12.008 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Song Zhilong</dc:creator>
+<category>10.1016/j.scib.2026.12.008</category>
 </item>
 <item>
 <title>Catalyst-free upcycling of plastics via microdroplets</title>
@@ -96,17 +96,6 @@
 <category>10.1016/j.scib.2026.12.007</category>
 </item>
 <item>
-<title>IL-8–CXCR signaling mediates the protumorigenic functions of inflammation-induced intermediate basal cells and promotes antiandrogen resistance in prostate cancer</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.005</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.005</guid>
-<description>
-
-作者：Zhang Xiaoyu、Zhang Xiaoqing、Shao Ruonan、Li Rong、Liu Lingrui、Song Cailu、Xie Xiaoming、Chen Dong | DOI：10.1016/j.scib.2026.12.005 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Xiaoyu</dc:creator>
-<category>10.1016/j.scib.2026.12.005</category>
-</item>
-<item>
 <title>Dietary alkaloid engages a Muribaculum intestinale–melatonin axis to suppress intestinal tumorigenesis</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.017</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.017</guid>
@@ -116,6 +105,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhao Tong</dc:creator>
 <category>10.1016/j.scib.2026.12.017</category>
+</item>
+<item>
+<title>IL-8–CXCR signaling mediates the protumorigenic functions of inflammation-induced intermediate basal cells and promotes antiandrogen resistance in prostate cancer</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.005</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.005</guid>
+<description>
+
+作者：Zhang Xiaoyu、Zhang Xiaoqing、Shao Ruonan、Li Rong、Liu Lingrui、Song Cailu、Xie Xiaoming、Chen Dong | DOI：10.1016/j.scib.2026.12.005 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Xiaoyu</dc:creator>
+<category>10.1016/j.scib.2026.12.005</category>
 </item>
 <item>
 <title>Endothelial BACE1 impairs insulin signaling to drive cerebral small vessel disease and stroke</title>
@@ -151,17 +151,6 @@
 <category>10.1016/j.scib.2026.08.063</category>
 </item>
 <item>
-<title>AI-driven synthesis route prediction and design for inorganic crystalline materials: past, present, and future</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.003</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.003</guid>
-<description>
-
-作者：Liu Chang、Gao Ze-Feng、Han Xiao-Qi、Lu Zhong-Yi | DOI：10.1016/j.scib.2026.12.003 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Chang</dc:creator>
-<category>10.1016/j.scib.2026.12.003</category>
-</item>
-<item>
 <title>A traceless borane bridges asymmetric B–H insertion and [3,3]-sigmatropic rearrangement</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.040</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.040</guid>
@@ -171,6 +160,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Yang Zhi-Ying</dc:creator>
 <category>10.1016/j.scib.2026.12.040</category>
+</item>
+<item>
+<title>AI-driven synthesis route prediction and design for inorganic crystalline materials: past, present, and future</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.003</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.003</guid>
+<description>
+
+作者：Liu Chang、Gao Ze-Feng、Han Xiao-Qi、Lu Zhong-Yi | DOI：10.1016/j.scib.2026.12.003 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Chang</dc:creator>
+<category>10.1016/j.scib.2026.12.003</category>
 </item>
 <item>
 <title>Gate-reconfigurable vertical photodetectors enabled by field-permeable carbon nanotube array electrodes</title>

@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:31:49 +0800</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 15:41:26 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>The Mystery of Contaminated Aquarium Water: A Laboratory Escape Game Integrating Hands-On Experiments and Digital Learning Activities</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00615</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00615</guid>
+<description>Abstract This Activity presents an educational laboratory escape game titled The Mystery of Contaminated Aquarium Water, developed by extending a previously published laboratory assignment on water-quality analysis. The Activity combines three adapted laboratory investigations focusing on the pH, nitrate concentration, and Cu(II) with a newly developed water-hardness experiment. Working in small teams, students investigate the cause of fish mortality in a fictional aquarium through four interactive game modules. Experimental results are used to obtain the numerical clues needed to complete the final challenge. A distinctive feature is the conditional integration of short digital concept-focused activities into the laboratory workflow. When students select an incorrect answer following a measurement, they are directed to a supplementary digital task before returning to reconsider their experimental procedure or interpretation. The Activity was implemented repeatedly with 64 participants across lower-secondary, upper-secondary, and preservice chemistry teacher education. Formative evaluation using an Exit Ticket and a structured self-assessment card provided feedback on practical implementation and participants’ perceptions. Responses to the structured self-assessment were predominantly favorable, particularly regarding teamwork. The Activity illustrates an approach to integrating laboratory experimentation, game-based progression, and conditional digital support within chemist
+
+作者：Trčková Kateřina | DOI：10.1021/acs.jchemed.6c00615 | 类型：journal-article</description>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Trčková Kateřina</dc:creator>
+<category>10.1021/acs.jchemed.6c00615</category>
+</item>
 <item>
 <title>Teaching Molecular Evolution, Comparative Genomics, and Phylogenetic Analysis through a Research-Led Bioinformatics Case Study of SARS-CoV-2 Using Publicly Available Databases</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c00051</link>
@@ -325,17 +336,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Stephanie Elena</dc:creator>
 <category>10.1021/acs.jchemed.5c01285</category>
-</item>
-<item>
-<title>Chemistry Curricula at 49 Predominately Undergraduate Institutions with High Research Activity</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01303</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01303</guid>
-<description>Abstract Predominantly undergraduate institutions (PUIs) play a significant role in educating future chemists and producing graduates who pursue advanced degrees in the chemical sciences. Because chemistry faculty at PUIs typically maintain active undergraduate research programs while teaching substantial course loads and operating with limited personnel, curricular design requires careful balancing of degree requirements, ACS certification expectations, and opportunities for student–faculty research. To characterize how highly research-active PUIs achieve these goals, we surveyed chemistry departments at 49 institutions selected on the basis of institutional research activity and student achievement metrics. Degree requirements, curricular structures, laboratory experiences, faculty workloads, and undergraduate research expectations were analyzed and compared. The average chemistry major required 10.3 chemistry courses for a BA degree and 13.3 courses for a BS degree, with ACS-certified pathways typically requiring additional advanced coursework, laboratory experiences, and research. Across these institutions, the most common curricular pattern consisted of two semesters each of general, organic, and physical chemistry, together with one semester each of inorganic and analytical chemistry. Most institutions also required two semesters of calculus and two semesters of physics. These data provide a national benchmark for chemistry curricula at highly research-active PUIs with 
-
-作者：Banisaukas John、Daub Mary Elisabeth、Wright Laura L.、Shields George C. | DOI：10.1021/acs.jchemed.6c01303 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Banisaukas John</dc:creator>
-<category>10.1021/acs.jchemed.6c01303</category>
 </item>
 </channel>
 </rss>
