@@ -5,8 +5,19 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:08:57 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:58:19 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Single-resonance coherent destruction of tunneling</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
+<description>
+
+作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yin Jun</dc:creator>
+<category>10.1016/j.scib.2026.12.006</category>
+</item>
 <item>
 <title>Intrinsic high-temperature-resistance aerospace fibers from structure to mission scenarios</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.019</link>
@@ -28,17 +39,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Zhuohan</dc:creator>
 <category>10.1016/j.scib.2026.12.033</category>
-</item>
-<item>
-<title>Single-resonance coherent destruction of tunneling</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
-<description>
-
-作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yin Jun</dc:creator>
-<category>10.1016/j.scib.2026.12.006</category>
 </item>
 <item>
 <title>Integrating multi-pathway accounting and topographic effects to reassess the greenhouse gas emission from hydropower</title>
@@ -127,6 +127,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Li Jianyu</dc:creator>
 <category>10.1016/j.scib.2026.10.030</category>
+</item>
+<item>
+<title>From local optimization towards reusable knowledge in AI-guided nanomaterial synthesis</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.048</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.048</guid>
+<description>
+
+作者：Zhu Lei、Bai Yafeng、Wu Jiao、Yi Xiaolong、Jiang Yuhan、Yu Shiming、Xia Zhenhai、Guo Xin | DOI：10.1016/j.scib.2026.12.048 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhu Lei</dc:creator>
+<category>10.1016/j.scib.2026.12.048</category>
 </item>
 <item>
 <title>Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters</title>
@@ -272,17 +283,6 @@
 <category>10.1016/j.scib.2026.12.010</category>
 </item>
 <item>
-<title>Electroweak baryogenesis from collapsing domain walls</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.022</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.022</guid>
-<description>
-
-作者：Bai Yang、Lyu Kun-Feng、Zhao Yue | DOI：10.1016/j.scib.2026.12.022 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bai Yang</dc:creator>
-<category>10.1016/j.scib.2026.12.022</category>
-</item>
-<item>
 <title>Coordination engineering enables highly selective generation of carbonate radicals for enhanced Fenton-like reactions</title>
 <link>https://doi.org/10.1016/j.scib.2026.09.051</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.09.051</guid>
@@ -305,6 +305,17 @@
 <category>10.1016/j.scib.2026.10.052</category>
 </item>
 <item>
+<title>Electroweak baryogenesis from collapsing domain walls</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.022</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.022</guid>
+<description>
+
+作者：Bai Yang、Lyu Kun-Feng、Zhao Yue | DOI：10.1016/j.scib.2026.12.022 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bai Yang</dc:creator>
+<category>10.1016/j.scib.2026.12.022</category>
+</item>
+<item>
 <title>Rebalancing mitochondrial iron and calcium homeostasis in acute kidney injury</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.032</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.032</guid>
@@ -325,17 +336,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Shi Weiyang</dc:creator>
 <category>10.1016/j.scib.2026.08.060</category>
-</item>
-<item>
-<title>Population movement and the spread of eyed needles across Ice Age Eurasia</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.015</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.015</guid>
-<description>
-
-作者：d’Errico Francesco、Wang Yuqing、Sanchez Goni Maria Fernanda、Doyon Luc、Li Hao、Chen Fahu | DOI：10.1016/j.scib.2026.12.015 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>d’Errico Francesco</dc:creator>
-<category>10.1016/j.scib.2026.12.015</category>
 </item>
 </channel>
 </rss>

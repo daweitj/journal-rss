@@ -6,30 +6,8 @@
     <atom:link href="https://jxgccl.mat-test.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>《机械工程材料》最新论文（优先在线发表 + 当期目录），由官网元数据整理</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:51:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:39:39 +0000</lastBuildDate>
     <generator>journal-rss / feedgen_jxgccl</generator>
-    <item>
-      <title>扩散连接温度对TiC钢结硬质合金/27SiMn钢接头界面组织及剪切性能的影响</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260345</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260345</guid>
-      <prism:doi>10.11973/jxgccl260345</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-7，DOI 10.11973/jxgccl260345</p><p>在无外加中间层条件下采用真空扩散连接工艺对TiC钢结硬质合金与27SiMn钢进行连接，研究了扩散连接温度（1 375，1 400，1 425 ℃）对接头界面组织、元素扩散行为及剪切性能的影响。结果表明：不同扩散连接温度下TiC钢结硬质合金/27SiMn钢接头均呈连续且致密的冶金结合，未见明显孔隙、裂纹及未结合缺陷。1 375 ℃扩散连接温度下界面处TiC颗粒溶解程度有限；1 400 ℃扩散连接温度下TiC适度溶解，冷却后析出大量亚微米TiC颗粒，在界面处形成均匀弥散的强化结构；1 425 ℃扩散连接温度下，界面元素扩散更加充分，形成10～30 μm厚锰富集区，并伴随晶粒粗化。不同扩散连接温度下接头的抗剪强度均高于470 MPa，且随扩散连接温度升高呈先升高后降低的趋势，并在1 400 ℃时达到最大值，为511.21 MPa，这与TiC颗粒溶解-再析出形成的亚微米弥散强化结构有关。
-
-			
-机械工程材料. 2026 50(): 1-7.</p>]]></description>
-    </item>
-    <item>
-      <title>基于机器学习的焊缝疲劳寿命预测研究进展</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260225</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260225</guid>
-      <prism:doi>10.11973/jxgccl260225</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-18，DOI 10.11973/jxgccl260225</p><p>焊接接头广泛应用于工程结构中，而准确预测其焊缝疲劳寿命是抗疲劳设计的关键。传统疲劳评估方法在处理复杂几何、小样本数据及多因素耦合工况时，普遍存在精度不足、成本高等局限。近年来，机器学习凭借其强大的非线性映射能力与小样本泛化潜力，逐步成为该领域的研究热点。阐述了疲劳寿命的定义及疲劳寿命评估聚焦于接头焊缝的原因，总结了焊缝疲劳的失效机理及传统疲劳寿命预测方法的不足，从数据预处理、超参数优化、物理模型融合及可解释性分析等角度重点综述了支持向量回归、人工神经网络、随机森林和极限梯度提升等4种机器学习模型在焊缝疲劳寿命预测中的研究进展，对比了4种模型的核心原理、适用场景及优缺点，最后指出未来需要在物理信息融合模型、标准与高质量焊缝疲劳数据库建立、探索预训练与迁移学习策略等方面开展深入研究。
-
-			
-机械工程材料. 2026 50(): 1-18.</p>]]></description>
-    </item>
     <item>
       <title>多尺度有限元分析三维针刺C/C-SiC复合材料的动态压缩行为及失效模式</title>
       <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250521</link>
@@ -40,17 +18,6 @@
 
 			
 机械工程材料. 2026 50(): 1-10.</p>]]></description>
-    </item>
-    <item>
-      <title>基于机器学习的钢材腐蚀速率预测</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250090</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250090</guid>
-      <prism:doi>10.11973/jxgccl250090</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-8，DOI 10.11973/jxgccl250090</p><p>基于国家材料腐蚀与防护数据中心提供的16种钢在6个典型地区的大气暴露腐蚀数据，采用主成分分析法降低输入数据的维度，采用遗传算法、思维进化算法和粒子群算法对反向传播（BP）神经网络的初始权重和阈值进行优化，以8个主成分参数为输入，以钢的腐蚀速率为输出，建立了BP神经网络预测模型。通过在测试集上评估误差、决定系数和鲁棒性，确定了预测性能较好的模型，并将训练完成的神经网络模型转化为显式数学公式。结果表明：遗传算法优化BP神经网络模型的最大预测误差较小，均方根误差和平均绝对百分比误差最小，决定系数和Pearson相关系数最大，泛化能力优异，预测精度较高；遗传算法优化BP神经网络模型在不同数据划分下均保持稳定的预测性能，测试集Pearson相关系数平均值接近1，标准差极小。
-
-			
-机械工程材料. 2026 50(): 1-8.</p>]]></description>
     </item>
     <item>
       <title>两相流环境下小质量阻尼参数传热管的流体弹性不稳定性</title>
@@ -85,18 +52,6 @@
 机械工程材料. 2026 50(): 1-11.</p>]]></description>
     </item>
     <item>
-      <title>基于可解释性机器学习与第一性原理的Ti-45Al-8Nb合金微合金元素智能筛选及高温抗氧化机理</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260411</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260411</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260411</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-11，DOI 10.11973/jxgccl260411</p><p>针对Ti-45Al-8Nb合金在900 ℃服役条件下抗氧化性能不足的问题，构建了由可解释机器学习筛选、第一性原理计算、爬坡微动弹性带（CI-NEB）迁移能垒分析和GPR代理预测组成的研究框架。以Tisub12/subAlsub10/subNbsub2/sub近似超胞为基体模型，采用随机森林+夏普利加性解释（SHAP）从钒、铬、钼、锰、钨、硅、钽、锆、铪、铼、钇等11种候选元素中筛选重点评价对象，随后利用密度泛函理论（DFT）计算形成能、相对稳定性、氧吸附能和体模量，再通过CI-NEB计算氧迁移能垒，最后基于计算数据建立高斯过程回归代理模型，预测掺杂元素类型和含量与迁移能垒的关系，并结合文献从氧吸附、氧迁移和界面刚度匹配分析抗氧化性能。结果表明：Pilling-Bedworth比和原子半径失配度是影响Ti-45Al-8Nb合金抗氧化改进潜力的主要描述符。钒、锰、铬、铪和钼替位铌位时，模型的形成能均较基体有所降低。钒、锰、铬和钼替位铌位掺杂体系的氧吸附能变化均为负值，氧与表面的相互作用减弱，而铪替位铌位掺杂对氧吸附强度的影响较小。铬、钼和钒替位铌位掺杂体系的体模量相比基体分别提高57.8%，41.6%，33.0%，锰替位铌位掺杂体系的体模量与基体接近，而铪替位铌位掺杂体系的体模量相比基体降低10.7%。钒和钨对氧迁移能垒的提高幅度较大，对应的扩散速率比较低，对氧扩散的阻碍作用较强；钼和铬次之；锰和铪对氧迁移能垒的提升幅度较小，对应的扩散速率比较高，对氧扩散的阻碍作用较弱。GPR代理模型在训练集上的拟合决定系数italicR/italicsup2/sup为0.965，留一交叉验证italicR/italicsup2/sup为0.922，均方根误差为0.018 eV。氧在相邻四面体间隙位之间的迁移能垒随钒含量增加先快速增大，并在约原子分数4.17%后缓慢增大。综合多指标评价，推荐钒为优先掺杂元素，铬为次优候选，钼和锰为补充候选。
-
-			
-机械工程材料. 2026 50(): 1-11.</p>]]></description>
-    </item>
-    <item>
       <title>高温高压水腐蚀对BNi-7钎料钎焊核级304L不锈钢接头组织与性能的影响</title>
       <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260138</link>
       <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260138</guid>
@@ -109,30 +64,6 @@
 机械工程材料. 2026 50(): 1-8.</p>]]></description>
     </item>
     <item>
-      <title>输氢环境下X60管线钢氩电联焊接头氢脆行为及机理</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260008</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260008</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260008</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-9，DOI 10.11973/jxgccl260008</p><p>采用氩电联焊工艺对X60管线钢进行对接焊接，研究了焊接接头的显微组织和硬度，并通过纯氢和纯氮环境（压力分别均为4，7，10，12 MPa）以及总压力12 MPa下的掺氢环境（掺氢体积比分别为0，10%，25%，50%，100%，其余气体为氮气）下的慢应变速率拉伸试验，研究了输氢环境下焊接接头的氢脆行为及机理。结果表明：X60管线钢焊接接头母材组织由粒状贝氏体、少量铁素体和珠光体组成；热影响区由粒状贝氏体、板条贝氏体及少量珠光体组成，相比母材晶粒略有粗化；焊缝由针状铁素体、少量块状铁素体和马氏体/奥氏体（M/A）岛状组织组成。盖面焊层焊缝的硬度显著高于母材，热影响区的硬度最低。氢的存在显著加剧了X60管线钢焊接接头的塑性退化，表现为断后伸长率和断面收缩率显著下降，断口呈典型氢致开裂特征；随着氢气压力升高或掺氢体积比增加，母材与焊缝的氢脆指数均单调递增，焊缝的氢脆敏感性显著高于母材。焊缝M/A组元析出及热影响区的粗晶组织促进了氢原子的吸附、扩散与聚集，加速了氢致裂纹的形核与扩展，是导致焊接接头氢脆敏感性升高的主要原因。
-
-			
-机械工程材料. 2026 50(): 1-9.</p>]]></description>
-    </item>
-    <item>
-      <title>复兴号动车组受电弓限位螺杆断裂原因</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260169</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260169</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260169</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-7，DOI 10.11973/jxgccl260169</p><p>某复兴号动车组在沿海线路服役时突发受电弓限位螺杆断裂故障，通过断口宏观和微观形貌观察、化学成分分析、显微组织观察、显微硬度测试等分析限位螺杆断裂的原因。结果表明：受电弓限位螺杆的失效类型为应力腐蚀引起的沿晶脆性断裂。沿海服役环境中的硫化物、氯离子直接参与腐蚀反应；螺纹冷加工后晶界Crsub2/subsub3/subCsub6/sub析出所形成的贫铬区降低了材料耐腐蚀性能；工作应力、装配残余应力与螺纹冷加工引入的残余拉应力叠加为裂纹扩展提供了驱动力。在腐蚀介质、敏感组织和拉应力三者共同作用下，螺纹处萌生沿晶裂纹并持续扩展，最终导致限位螺杆断裂。建议采用氟橡胶防护套和螺纹紧固胶阻断腐蚀介质，采用含钼的316L不锈钢，并增加去应力退火、优化固溶处理工艺；同时，应加强沿海线路限位螺杆的定期检测与预防性更换。
-
-			
-机械工程材料. 2026 50(): 1-7.</p>]]></description>
-    </item>
-    <item>
       <title>球磨转速对碳纳米管增强铝基复合材料耐腐蚀性能的影响</title>
       <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260166</link>
       <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260166</guid>
@@ -143,54 +74,6 @@
 
 			
 机械工程材料. 2026 50(): 1-8.</p>]]></description>
-    </item>
-    <item>
-      <title>基于机器学习的锈蚀冷成型钢力学性能预测</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260375</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260375</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260375</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-10，DOI 10.11973/jxgccl260375</p><p>基于全面锈蚀深度随机场模型建立考虑表面形貌特征的冷成型钢有限元模型，获得了800个不同锈蚀率（5%～40%）冷成型钢的弹性模量、屈服强度、抗拉强度与极限应变等力学性能数据；以锈坑深度均值、非均匀锈蚀损伤参数、分形维数、锈坑径深比均值和锈坑深度偏度为输入变量，以力学性能指标为输出变量，基于机器学习建立了锈蚀冷成型钢力学性能预测模型（反向传播神经网络、偏最小二乘回归、随机森林和梯度提升回归树），结合沙普利加法解释（SHAP）方法分析了各输入变量对力学性能预测结果的影响。结果表明：随着锈蚀率由5%增加至40%，冷成型钢真应力-真应变曲线的弹性阶段曲线斜率、峰值应力、屈服平台的长度均呈下降趋势，且曲线的离散程度显著增大，同时弹性模量均值、屈服强度均值、抗拉强度均值和极限应变均值的降幅分别为38.59%，37.36%，36.88%，15.8%，且各项指标的标准差均明显增大。反向传播神经网络模型对弹性模量、屈服强度、抗拉强度、极限应变的预测效果优于其他3种模型，在4个力学性能指标中均具有最高的拟合优度和最低的误差指标；锈坑深度均值对模型预测结果的贡献最大，分形维数和非均匀锈蚀损伤参数次之，锈坑深度偏度和锈坑径深比均值对预测结果的贡献相对有限。
-
-			
-机械工程材料. 2026 50(): 1-10.</p>]]></description>
-    </item>
-    <item>
-      <title>H2S/CO2分压比对L360QS钢腐蚀行为的影响</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260277</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260277</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260277</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-9，DOI 10.11973/jxgccl260277</p><p>基于国内某气田长输管道的实际工况（温度50 ℃，输送压力为5.2 MPa，COsub2/sub分压为0.312 MPa，Hsub2/subS分压在0.2～35.0 kPa之间），通过模拟腐蚀试验和电化学腐蚀试验系统研究了Hsub2/subS/COsub2/sub分压比（1∶500，1∶300，1∶100和1∶10）对L360QS钢腐蚀速率、腐蚀形貌及电化学腐蚀动力学特征参数的影响。结果表明：随Hsub2/subS/COsub2/sub分压比增加，L360QS钢的腐蚀速率先减小后增大。当Hsub2/subS/COsub2/sub分压比为1∶500时，腐蚀速率最大，为0.854 8 mm·asup−1/sup，腐蚀产物主要为FeCOsub3/sub；当Hsub2/subS/COsub2/sub分压比增加至1∶100时，腐蚀速率最小，为0.166 2 mm·asup−1/sup，钢表面形成致密的FeS保护膜，腐蚀过程由Hsub2/subS主导；当Hsub2/subS/COsub2/sub分压比继续增加至1∶10时，腐蚀产物膜发生破损，腐蚀速率略微升高。在Hsub2/subS与COsub2/sub共存体系中，L360QS钢的腐蚀反应主要受阴极反应控制；随Hsub2/subS/COsub2/sub分压比增加，L360QS钢的自腐蚀电流密度先减小后增大，当Hsub2/subS/COsub2/sub分压比为1∶100时，自腐蚀电流密度最小，腐蚀程度最轻。
-
-			
-机械工程材料. 2026 50(): 1-9.</p>]]></description>
-    </item>
-    <item>
-      <title>数据驱动的铝合金性能预测模型研究进展</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260233</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260233</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260233</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-16，DOI 10.11973/jxgccl260233</p><p>航空航天、轨道交通等高端装备制造业的快速发展对高性能铝合金的需求日益增长，而传统经验试错法难以满足开发新型合金高效率、低成本的需求。相较传统方法，数据驱动建模无需完全依赖物理解析方程，可基于大量工艺试验与检测数据，通过算法学习深度挖掘铝合金制备过程中工艺参数、显微组织与力学性能之间的隐性关联与复杂映射，推动材料研发由传统以物理试验为主的迭代模式逐步转向数据与算法协同驱动的智能预测模式。介绍了现象本构模型、物理本构模型和经验回归模型等传统预测模型的基本原理及局限性；综述了现代数据驱动建模方法，重点阐述了监督学习、半监督学习和半监督学习模型在铝合金性能预测中的应用，并指出不同模型的应用差异；梳理了数据增强、特征构造、模型可解释性优化等提升预测精度与工程可用性的关键改进手段；最后提出未来应聚焦于由原材料到成品的全流程预测，提升模型少数据的预测能力，搭建多目标高通量平台等方面。
-
-			
-机械工程材料. 2026 50(): 1-16.</p>]]></description>
-    </item>
-    <item>
-      <title>基于机器学习的GH4169高温合金喷丸表面完整性预测</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260120</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260120</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260120</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-11，DOI 10.11973/jxgccl260120</p><p>基于Abaqus平台构建耦合Johnson-Cook本构模型与ETMB微观演化模型的三维有限元模型，设计喷丸速度60～120 m·ssup−1/sup、覆盖率50%～150%的21组仿真试验，分析喷丸速度和喷丸覆盖率参数对残余应力、等效塑性应变、表面粗糙度及位错胞尺寸等表面完整性指标的影响；基于仿真数据构建反向传播人工神经网络（BP-ANN）预测模型，对喷丸后表面完整性指标进行预测，并开展工艺参数敏感性分析。结果表明：喷丸引入的残余压应力和等效塑性应变主要集中在GH4169高温合金0～0.15 mm深度的表面和次表层，晶粒细化区域主要集中在0～0.20 mm深度的表面与次表层。随喷丸速度或覆盖率增加，最大残余压应力和残余压应力层深以及最大等效塑性应变和等效塑性应变层深均增大，最大位错胞尺寸减小，位错胞减小的区域深度增大。BP-ANN预测喷丸后GH4169高温合金残余应力、等效塑性应变、表面粗糙度和位错胞尺寸的决定系数均大于0.99，且平均绝对相对误差均不大于4%，预测值与有限元模拟值吻合良好。等效塑性应变对喷丸覆盖率更敏感，表面粗糙度对喷丸速度更敏感，位错胞尺寸对喷丸速度的敏感性随参数区间变化，残余应力则受喷丸速度和喷丸覆盖率二者的非线性耦合作用。
-
-			
-机械工程材料. 2026 50(): 1-11.</p>]]></description>
     </item>
     <item>
       <title>钇含量对CoCrNiAlYx高熵合金抗1 200 ℃氧化性能的影响</title>
@@ -217,30 +100,6 @@
 机械工程材料. 2026 50(): 1-8.</p>]]></description>
     </item>
     <item>
-      <title>316L不锈钢原位拉伸过程中孪晶界及耐腐蚀性能的演化</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250269</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250269</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl250269</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-7，DOI 10.11973/jxgccl250269</p><p>采用电子背散射衍射方法研究了316L核级不锈钢在原位拉伸过程中不同工程应变（0，3.0%，5.4%，6.8%，8.4%）下的微观结构以及在模拟核电溶液中的耐腐蚀性能变化，探讨了耐腐蚀性能与微观结构之间的相关性。结果表明：随着拉伸工程应变增加，316L不锈钢的局部取向差增大，局部晶格畸变程度提高，应变集中带沿与加载轴向呈45°方向优先扩展，部分孪晶界转变为普通大角度晶界，这与在拉伸过程中孪晶界两侧施密德因子的差异导致大量位错在晶界处塞积以及位错的相互作用有关；随着拉伸工程应变增加，316L不锈钢在模拟核电溶液中的自腐蚀电位整体呈降低趋势，自腐蚀电流密度整体呈增大趋势，316L不锈钢的耐腐蚀性能降低，这与拉伸过程中位错的塞积以及孪晶界的减少有关。
-
-			
-机械工程材料. 2026 50(): 1-7.</p>]]></description>
-    </item>
-    <item>
-      <title>SiO2添加剂含量对多孔SiC陶瓷微观结构和性能的影响</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250531</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250531</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl250531</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-6，DOI 10.11973/jxgccl250531</p><p>以商业SiC粉为基体原料、SiOsub2/sub和Bsub4/subC为添加剂、聚甲基丙烯酸甲酯为造孔剂、酚醛树脂为黏结剂，采用牺牲模板法结合无压烧结工艺制备了多孔SiC陶瓷，研究了SiOsub2/sub添加剂质量分数（0～10%）对陶瓷微观结构、力学性能和电学性能的影响。结果表明：随着SiOsub2/sub添加剂含量增加，游离碳质量分数先显著下降，当SiOsub2/sub添加剂质量分数超过4%后稳定在0.15%以下的较低水平。不同SiOsub2/sub添加剂含量下多孔SiC陶瓷的物相均主要为SiC。随着SiOsub2/sub添加剂含量增加，多孔SiC陶瓷的体积密度先增后降，开孔隙率由39%逐渐增大至71%，孔径分布范围逐渐变宽，弹性模量和弯曲强度均呈先升后降最后趋于稳定的趋势，表面电阻率先显著增大后趋于稳定。当SiOsub2/sub添加剂质量分数为2%时，多孔SiC陶瓷的体积密度最大，为1.58 g·cmsup−3/sup，弹性模量和弯曲强度达到最大，分别为67.2 GPa和110.8 MPa，此时表面电阻率为8.76×10sup8/sup Ω·cm。多孔SiC陶瓷的力学性能取决于SiOsub2/sub与游离碳原位反应生成SiC对颗粒的增强与过量SiOsub2/sub反应产气造孔的破坏作用，而其表面电阻率的升高则归因于游离碳被消耗及孔隙增加导致导电网络被破坏。
-
-			
-机械工程材料. 2026 50(): 1-6.</p>]]></description>
-    </item>
-    <item>
       <title>铁含量对Al-3Ni合金组织和性能的影响</title>
       <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260083</link>
       <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260083</guid>
@@ -248,30 +107,6 @@
       <prism:doi>10.11973/jxgccl260083</prism:doi>
       <prism:volume>50</prism:volume>
       <description><![CDATA[<p><b>出处：</b>页 1-7，DOI 10.11973/jxgccl260083</p><p>制备了不同铁含量（0%，0.3%，0.6%，0.9%，1.2%）的Al-3Ni-italicx/italicFe合金，研究了铁含量对显微组织、导热性能和拉伸性能的影响。结果表明：Al-3Ni合金主要由α-Al和（α-Al+Alsub3/subNi）共晶组织组成；当铁含量为0.3%～0.6%时，共晶组织中形成细小弥散的层片状Alsub9/subFeNi相，其随铁含量增加而数量增多、尺寸增大；当铁含量超过0.6%时，初生Alsub9/subFeNi相优先析出，并趋于粗大。随着铁含量增加，Al-3Ni-italicx/italicFe合金的热导率减小，当铁含量超过0.6%时，铁含量对热导率的不利影响显著加剧；随着铁含量增加，抗拉强度和屈服强度增大，断后伸长率减小，断裂机制由韧性向脆性转变。0.6%铁含量是Al-3Ni-italicx/italicFe合金由弥散强化主导转向界面损伤主导的临界阈值，精确调控Alsub9/subFeNi相的尺寸与分布，是平衡该体系合金强度与塑性的关键。
-
-			
-机械工程材料. 2026 50(): 1-7.</p>]]></description>
-    </item>
-    <item>
-      <title>等温相变热处理和微合金元素对过共析钢轨显微组织和断裂韧性的影响</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250423</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250423</guid>
-      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl250423</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-8，DOI 10.11973/jxgccl250423</p><p>在自主设计的含质量分数0.25%镍过共析钢中添加铈元素（质量分数0.005%，0.010%）和铜元素（质量分数0.53%），通过真空感应熔炼、900 ℃轧制、540 ℃等温相变热处理等工艺制备试验钢，研究了热处理及铈、铜微合金元素对其显微组织、断裂韧性和断口形貌的影响。结果表明：等温相变热处理后轧制态试验钢珠光体片层间距大幅减小，组织分布更均匀，渗碳体由层片状转变为粒状或短棒状。铈的添加可显著细化珠光体片层间距，铜与铈的复合添加进一步增强细化效果，而在含铜条件下随着铈含量增加，珠光体细化程度持续提高，但组织中形成铈硫化物（Cesub2/subSsub3/sub/CeS）脆性夹杂。等温相变热处理可显著提高试验钢的断裂韧度，其中未添加铈和铜试验钢的断裂韧性最优，而添加铜和质量分数0.010%铈的试验钢的断裂韧性最差。等温相变热处理使试验钢的断裂形式由轧制态的脆性断裂转变为韧脆混合断裂。随着铈、铜元素添加以及含铜条件下铈含量增加，断口中韧窝数量减少，河流花样面积增多，断裂韧性降低。
-
-			
-机械工程材料. 2026 50(): 1-8.</p>]]></description>
-    </item>
-    <item>
-      <title>钢侧坡口角度对6061铝合金/Q235镀锌钢激光熔钎焊温度场及接头组织和性能的影响</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260042</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl260042</guid>
-      <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl260042</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-7，DOI 10.11973/jxgccl260042</p><p>选用ER4043焊丝为填充材料，以6061-T6铝合金板和Q235镀锌钢板为母材，在铝合金侧坡口角度固定为60°条件下，分别采用30°，45°，60°的钢侧坡口角度进行激光熔钎焊对接试验，通过ANSYS软件模拟不同钢侧坡口角度下接头的焊接温度场以及通过试验研究接头的组织和拉伸性能。结果表明：模拟得到不同钢侧坡口角度下6061铝合金/Q235镀锌钢激光熔钎焊接头铝合金侧熔池边界与试验接头中的熔合线吻合较好，验证了模拟的准确性；随钢侧坡口角度由60°减小到30°，接头钢/焊缝界面中部的峰值温度由2 130 ℃降低至1 860 ℃，焊缝金属熔化时间由2.67 s缩至2.03 s，界面结合面积由27.7 mmsup2/sup增大至48.0 mmsup2/sup，界面的金属间化合物层厚度由11.0 μm减小至2.8 μm，接头的拉伸强度由121 MPa升高至152 MPa。不同钢侧坡口角度接头均沿钢/焊缝界面的金属间化合物层断裂，断裂模式均为脆性断裂。
 
 			
 机械工程材料. 2026 50(): 1-7.</p>]]></description>
@@ -323,18 +158,6 @@
 
 			
 机械工程材料. 2026 50(): 1-7.</p>]]></description>
-    </item>
-    <item>
-      <title>2195铝锂合金搅拌摩擦焊缝表面起皮形成机制及影响因素</title>
-      <link>https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250499</link>
-      <guid isPermaLink="true">https://jxgccl.mat-test.com/article/doi/10.11973/jxgccl250499</guid>
-      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-      <prism:doi>10.11973/jxgccl250499</prism:doi>
-      <prism:volume>50</prism:volume>
-      <description><![CDATA[<p><b>出处：</b>页 1-9，DOI 10.11973/jxgccl250499</p><p>在不同转速（300，600，1 200 r·minsup−1/sup）、焊接速度（100，200，600 mm·minsup−1/sup）、压入量（0.1，0.2，0.5，0.8 mm）和焊接次数（1，3次）下，采用搅拌摩擦焊接技术对6 mm厚T8态2195铝锂合金板进行对接试验，研究了焊缝表面起皮形貌、显微组织、化学成分、形成机制及影响因素。结果表明：2195铝锂合金搅拌摩擦焊缝表面的起皮程度随着焊接转速、焊接速度或焊接次数的增加而加剧，压入量对焊缝表面起皮影响不明显。表面起皮未对焊缝静载强度产生明显。焊缝表面起皮呈鳞片状或翘曲细丝状，开口方向与焊接方向相反，组织为晶粒尺寸0.3～0.8 μm的超细小等轴晶，起皮区域的化学成分与母材基本相同。起皮产生于距离焊缝表面0.2～0.4 mm范围，起皮根部与母材呈约70°夹角，起皮根部存在明显的疏松特征，距焊缝表面约0.4 mm范围分布着平行于焊缝表面的层间微裂纹。焊缝表面起皮源于材料低导热性和层间开裂敏感性的本征特性，在焊接过程中因轴肩影响区与搅拌针影响区塑性流变场差异及轴肩定向机械作用的叠加，导致层间流动不连续而产生分层起皮。
-
-			
-机械工程材料. 2026 50(): 1-9.</p>]]></description>
     </item>
     <item>
       <title>Co2O3和MnO2掺杂量对ZnO压敏电阻冲击老化特性的影响</title>

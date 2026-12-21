@@ -5,8 +5,19 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Chemistry（ISSN 1674-7291）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:08:46 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:57:30 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Single-molecule junctions of a light-driven molecular motor</title>
+<link>https://doi.org/10.1007/s11426-026-3977-6</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-3977-6</guid>
+<description>
+
+作者：Geng Meng、Wang Yixin、Zhao Yin、Wang Rui、Li Yingjie、Qu Da-Hui、Tian He、Feringa Ben L. | DOI：10.1007/s11426-026-3977-6 | 类型：journal-article</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Geng Meng</dc:creator>
+<category>10.1007/s11426-026-3977-6</category>
+</item>
 <item>
 <title>From 0D to 2D: dimensional evolution of S-shaped {Si2W18O66}16−-templated silver thiolate clusters</title>
 <link>https://doi.org/10.1007/s11426-026-3838-7</link>
@@ -325,17 +336,6 @@
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Li Peirou</dc:creator>
 <category>10.1007/s11426-026-4050-8</category>
-</item>
-<item>
-<title>Dual-adaptive COFs break uranium speciation barrier in complex waters</title>
-<link>https://doi.org/10.1007/s11426-026-4040-1</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11426-026-4040-1</guid>
-<description>
-
-作者：Wang Suhua、Wang Qizhao、Wang Xiangke | DOI：10.1007/s11426-026-4040-1 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Suhua</dc:creator>
-<category>10.1007/s11426-026-4040-1</category>
 </item>
 </channel>
 </rss>

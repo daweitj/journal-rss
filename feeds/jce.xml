@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 15:41:26 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:30:34 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>When ChatGPT Encounters Chemistry-Related Misinformation: Exploring Student Responses to AI-Generated Explanations</title>
+<link>https://doi.org/10.1021/acs.jchemed.5c01411</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01411</guid>
+<description>Abstract Chemistry students increasingly encounter scientific misinformation in digital environments, yet little is known about how they respond when generative artificial intelligence (GenAI) challenges their initial judgments. This study investigated (1) the factors underlying the acceptance of chemistry-related misinformation in students’ evaluations and (2) their behavioral responses following brief interactions with ChatGPT. A case study was conducted with 61 undergraduate chemistry education students in Indonesia. Participants evaluated 10 chemistry-related misinformation cases, consulted ChatGPT to determine whether each claim constituted misinformation, and then re-evaluated their initial judgments. Quantitative data were analyzed descriptively, while qualitative responses were examined using content analysis informed by established cognitive and socio-affective drivers of misinformation belief. Across 610 evaluations, 47 (7.7%) initially believed misinformation. Three primary drivers of misinformation acceptance were identified: illusory truth, intuitive thinking, and source cues, with illusory truth being the most frequent code. Analysis of these responses further revealed six behavioral patterns following interactions with ChatGPT. Most false-negative responses remained resistant to belief revision despite receiving scientifically accurate explanations, whereas only a small proportion of evaluations showed revised judgments. Resistance was associated with prior bel
+
+作者：Ardyansyah Ananta、Rahayu Sri、Munzil Munzil、Yahmin Yahmin、Habiddin Habiddin | DOI：10.1021/acs.jchemed.5c01411 | 类型：journal-article</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ardyansyah Ananta</dc:creator>
+<category>10.1021/acs.jchemed.5c01411</category>
+</item>
 <item>
 <title>The Mystery of Contaminated Aquarium Water: A Laboratory Escape Game Integrating Hands-On Experiments and Digital Learning Activities</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c00615</link>
@@ -325,17 +336,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Min Ma</dc:creator>
 <category>10.1021/acs.jchemed.6c00270</category>
-</item>
-<item>
-<title>Understanding the Impact of Temperature and pH on Enzymatic Activity Using a Proteinase K Assay</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01285</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01285</guid>
-<description>Abstract This laboratory exercise introduces third-year undergraduate students to the principles and importance of biological assay experiments by evaluating the activity of proteinase K enzyme under varying temperature and pH conditions. The experiment involves constructing a tyrosine standard calibration curve, preparing a hemoglobin substrate using urea as a denaturant, and conducting the proteinase K assay. The resulting tyrosine product is quantified using UV–visible spectroscopy, allowing students to directly observe the color change. To evaluate how the proteinase K enzyme activity varies with temperature, assays are conducted at 20, 37, 45, and 55 °C. Additionally, pH-dependent activity (pH 5.5, 7.5, and 8.5) was assessed in preliminary reference trials and is provided for comparison. The laboratory exercise concludes with a formal report and a 10 min group presentation, enabling students to compare their data and observe firsthand how temperature affects enzymatic activity, as each group investigates a different temperature condition. Additionally, the exercise emphasizes fundamental laboratory skills, helping students evaluate and enhance their technical proficiency.
-
-作者：Stephanie Elena、Elias Jaylynn、Minasian Nicholas、Endoh Maya K.、Meng Yizhi | DOI：10.1021/acs.jchemed.5c01285 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Stephanie Elena</dc:creator>
-<category>10.1021/acs.jchemed.5c01285</category>
 </item>
 </channel>
 </rss>
