@@ -5,7 +5,7 @@
 <link>https://www.engineering.org.cn</link>
 <description>中国工程科学 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:32:59 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:36:15 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>我国液化天然气加注网络建设发展研究</title>
@@ -17,17 +17,6 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>徐静</dc:creator>
 <category>10.15302/J-SSCAE-2026.09.036</category>
-</item>
-<item>
-<title>重大天气过程下我国新型电力系统供需平衡问题及应对</title>
-<link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.011</link>
-<guid isPermaLink="true">https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.011</guid>
-<description>新型电力系统源荷双侧与气象因素耦合，叠加重大天气过程频发重发，对系统供需平衡构成直接挑战，亟需探讨重大天气过程下新型电力系统供需平衡风险和应对措施。本文阐述了电力系统重大天气过程的定义与判据，区分了极端天气、气候灾害等相近概念，分析了高温、寒潮、台风过程中的重大天气过程对电力供需影响的动态机制与阶段特征；在辨识重大天气过程下新型电力系统应对供需平衡风险面临挑战的基础上，全面讨论了预报预警、新能源功率预测、负荷预测、灵活性资源规划、供电充裕性评估、需求侧主动响应等关键环节。以寒潮中的重大天气过程为例，针对典型高比例新能源接入的华北地区某省级电网，构建了供电充裕性评估指标体系并基于时序生产模拟方法评估了供电充裕性，得到了寒潮关键时段内新能源预测偏差与源荷错配叠加使系统出现显性供电缺口、多措施协同可使系统最小供电裕度由负转正等结论。可在监测预警体系、协同保供应急体系、灵活性资源配置、核心技术攻关等方面采取措施，增强新型电力系统应对重大天气过程的能力并提高供电安全裕度。
-
-作者：王伟胜、屈姬贤、石文辉、程鸣、王铮、柴荣繁 | DOI：10.15302/J-SSCAE-2026.07.011 | 发布日期：2026/12/18</description>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>王伟胜</dc:creator>
-<category>10.15302/J-SSCAE-2026.07.011</category>
 </item>
 <item>
 <title>能源强国建设的内涵特征、阶段目标及战略路径</title>
@@ -50,6 +39,17 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>郭美瑶</dc:creator>
 <category>10.15302/J-SSCAE-2026.10.019</category>
+</item>
+<item>
+<title>重大天气过程下我国新型电力系统供需平衡问题及应对</title>
+<link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.011</link>
+<guid isPermaLink="true">https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.07.011</guid>
+<description>新型电力系统源荷双侧与气象因素耦合，叠加重大天气过程频发重发，对系统供需平衡构成直接挑战，亟需探讨重大天气过程下新型电力系统供需平衡风险和应对措施。本文阐述了电力系统重大天气过程的定义与判据，区分了极端天气、气候灾害等相近概念，分析了高温、寒潮、台风过程中的重大天气过程对电力供需影响的动态机制与阶段特征；在辨识重大天气过程下新型电力系统应对供需平衡风险面临挑战的基础上，全面讨论了预报预警、新能源功率预测、负荷预测、灵活性资源规划、供电充裕性评估、需求侧主动响应等关键环节。以寒潮中的重大天气过程为例，针对典型高比例新能源接入的华北地区某省级电网，构建了供电充裕性评估指标体系并基于时序生产模拟方法评估了供电充裕性，得到了寒潮关键时段内新能源预测偏差与源荷错配叠加使系统出现显性供电缺口、多措施协同可使系统最小供电裕度由负转正等结论。可在监测预警体系、协同保供应急体系、灵活性资源配置、核心技术攻关等方面采取措施，增强新型电力系统应对重大天气过程的能力并提高供电安全裕度。
+
+作者：王伟胜、屈姬贤、石文辉、程鸣、王铮、柴荣繁 | DOI：10.15302/J-SSCAE-2026.07.011 | 发布日期：2026/12/18</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>王伟胜</dc:creator>
+<category>10.15302/J-SSCAE-2026.07.011</category>
 </item>
 <item>
 <title>超低热值煤矸石燃烧脱碳利用技术进展与展望</title>

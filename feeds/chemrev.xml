@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:30:28 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:33:39 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00401</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00401</guid>
+<description>Abstract Machine learning interatomic potentials (MLIPs) have matured from narrow, system-specific models into general-purpose tools that combine near–ab initio accuracy with the scalability of classical IPs, enabling atomistic simulations of diverse materials at length and time scales previously inaccessible to electronic-structure methods. This review provides a comprehensive, practitioner-oriented survey of MLIPs, with an emphasis on architectures, data and training, benchmarking, and application in materials science. We trace the evolution of MLIP architectures from local-environment descriptors and complete basis expansions through graph neural networks to the graph atomic cluster expansion framework that unifies many of these developments. We review extensions that incorporate long-range electrostatics, many-body dispersion, and magnetism. We critically examine the construction of large-scale reference data sets and benchmarks. We conclude by identifying open challenges and outline emerging opportunities for MLIPs in materials design and discovery.
+
+作者：Ko Tsz Wai、Liu Runze、Thakur Atul C.、Yu Zihan、Lysogorskiy Yury、Barroso-Luque Luis、Chen Chi、Drautz Ralf | DOI：10.1021/acs.chemrev.6c00401 | 类型：journal-article</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ko Tsz Wai</dc:creator>
+<category>10.1021/acs.chemrev.6c00401</category>
+</item>
+<item>
+<title>Polyhalide Reservoir Control in Aqueous Halide Flow Batteries</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00721</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00721</guid>
+<description>Abstract Halide catholytes offer high redox-equivalent density, abundant feedstocks, and rapid interfacial kinetics, but their charged electrolytes are not single X2/X– couples. They are condition-dependent distributions of molecular halogen, trihalides, high-order polyhalides, mixed-halide species, ion pairs, and phase- or host-localized states whose chemical potentials and exchange rates vary with composition, state of charge, temperature, and device location. Most prior reviews organize this field by cell chemistry, halogen, component, or material family. Here, we instead examine how molecular complexants, phase-forming agents, hosts, membranes, and interfaces convert total oxidized-halogen inventory into usable current. We connect four measurable quantities: reactive-halogen activity, reservoir-exchange time, halogen-equivalent transport flux, and rate-dependent accessible capacity. Stronger binding or greater uptake is not intrinsically beneficial. Useful control suppresses volatility, corrosion, and crossover while preserving rapid release, low resistance, and reversible electrode access. We conclude with an evidence hierarchy, normalized reporting requirements, and design rules for matching reservoir chemistry to the membrane, electrode, and operating window.
+
+作者：Li Haochen、Du Zhilin、Zhou Xinyu、Feng Dawei | DOI：10.1021/acs.chemrev.6c00721 | 类型：journal-article</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Haochen</dc:creator>
+<category>10.1021/acs.chemrev.6c00721</category>
+</item>
 <item>
 <title>Surface Passivation for Efficient and Stable Perovskite Photovoltaics</title>
 <link>https://doi.org/10.1021/acs.chemrev.5c00903</link>
@@ -314,28 +336,6 @@
 <pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Sato Yu</dc:creator>
 <category>10.1021/acs.chemrev.6c00445</category>
-</item>
-<item>
-<title>Lithium–Oxygen Batteries: Fundamental and Practical Considerations</title>
-<link>https://doi.org/10.1021/acs.chemrev.5c00647</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.5c00647</guid>
-<description>Abstract Lithium–oxygen batteries (LOBs) have emerged as a compelling next-generation energy storage technology for aviation due to their high theoretical energy densities and the use of abundant oxygen as a cathode reactant. Unlike conventional lithium-ion batteries (LIBs), which are limited by the mass of intercalation materials and one-electron redox processes, LOBs leverage multielectron oxygen redox chemistry to achieve gravimetric energy density exceeding 3,500 Wh kgLi2O2–1 based on lithium peroxide and up to 5,200 Wh kgLi2O–1 for lithium oxide. However, practical implementation of LOBs remains constrained by significant challenges including low round-trip efficiency and low system-level energy density, the latter arising from the need for oxygen management in both open and closed architectures. The electrolyte viscosity, oxygen solubility, volatility, and chemical stability toward reactive oxygen species can profoundly influence discharge capacity, rate capability, reversibility, and long-term stability. This review provides a comprehensive assessment of recent progress in LOBs, focusing on electrolyte designs, electrode engineering, and strategies for mitigating parasitic reactions as well as the interplay between material-level properties and system-level constraints, offering a critical perspective on the path toward realizing high-energy, practical LOB systems.
-
-作者：Li Matthew、Huang Xiaozhou、Park Moon Gyu、Kwabi David G.、Ye Shen、Tatara Ryoichi、Córdoba Daniel、Calvo Ernesto J. | DOI：10.1021/acs.chemrev.5c00647 | 类型：journal-article</description>
-<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Li Matthew</dc:creator>
-<category>10.1021/acs.chemrev.5c00647</category>
-</item>
-<item>
-<title>Named Reactions under Mechanochemical Conditions: A Critical Survey</title>
-<link>https://doi.org/10.1021/acs.chemrev.5c00882</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.5c00882</guid>
-<description>Abstract Mechanochemistry has progressed from a niche interest to a core method for solvent-free synthesis, providing sustainable and mechanistically unique alternatives to traditional solution-based chemistry. When controlled impact, shear, or vibrational energy is applied under solvent-free or solvent-lean conditions, reactions are promoted within dynamically renewed interfacial regions, revealing new patterns of selectivity, energy efficiency, and process design. This review surveys the historical development, fundamental principles, and analytical frameworks of mechanochemistry, together with an extensive compilation of named organic reactions conducted under mechanochemical conditions. By comparing mechanochemical reactions with their solution-phase counterparts, this review clarifies how stress-induced activation, microsolvation (η control), and auxiliary-mediated interfaces influence reaction kinetics, selectivity, and scalability. Emerging platforms, such as twin-screw extrusion (TSE), resonant acoustic mixing (RAM), and bead mills, extend these advantages toward scale-up and, in the case of TSE, continuous manufacturing, bridging laboratory-scale discoveries and industrial applications. Mechanochemistry functions both as a practical enabling platform and as a conceptual framework for Green Chemistry, embracing atom economy, solvent reduction, and operational safety within a unified solid-state synthetic framework.
-
-作者：Basoccu Francesco、Fartade Dipak J.、Bera Shyamal K.、Caboni Pietro、Linda Astha、Scipione Roberto、Porcheddu Andrea | DOI：10.1021/acs.chemrev.5c00882 | 类型：journal-article</description>
-<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Basoccu Francesco</dc:creator>
-<category>10.1021/acs.chemrev.5c00882</category>
 </item>
 </channel>
 </rss>

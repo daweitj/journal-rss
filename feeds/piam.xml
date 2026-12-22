@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:37:44 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 16:40:25 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Configuration-adaptive five-axis slicing and experimental validation for multi-material fused deposition modeling</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02146-0</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02146-0</guid>
+<description>Five-axis fused deposition modeling (FDM) requires geometric paths to be converted into executable machine commands while coordinating extrusion and materi
+
+作者：Cheng, Tianhao、Tang, Xufeng、Zhu, Lida、Zheng, Zhongpeng | DOI：10.1007/s40964-026-02146-0 | 发布日期：2026/12/21</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cheng, Tianhao</dc:creator>
+<category>10.1007/s40964-026-02146-0</category>
+</item>
 <item>
 <title>Microstructural evolution, crystallographic texture, and corrosion behaviour along the build direction in WAAM fabricated Al-5356 alloy</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02137-1</link>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Conde, Fábio Faria</dc:creator>
 <category>10.1007/s40964-026-02124-6</category>
-</item>
-<item>
-<title>A systematic review of 3D-printed flexible piezoelectric nanogenerators: materials, processes, applications, and future outlook</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02115-7</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02115-7</guid>
-<description>Flexible piezoelectric nanogenerators (PENGs) find extensive applications in wearable electronics, soft robotics, biomedical sensing, and self-powered Inte
-
-作者：Thadikkal Abdul Muthalif, Nafeesa、Al Rashid, Ans、Koç, Muammer | DOI：10.1007/s40964-026-02115-7 | 发布日期：2026/12/04</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Thadikkal Abdul Muthalif, Nafeesa</dc:creator>
-<category>10.1007/s40964-026-02115-7</category>
 </item>
 </channel>
 </rss>

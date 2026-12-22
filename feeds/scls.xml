@@ -5,8 +5,30 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Life Sciences（ISSN 1674-7305）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 16:57:37 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:00:35 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Structural insights into the neutralization mechanism of HEPN-MNT toxin-antitoxin system from the cyanobacterium Planktothricoides raciborskii</title>
+<link>https://doi.org/10.1007/s11427-026-3495-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3495-x</guid>
+<description>
+
+作者：Zhang Hong-Yan、Yu Rong-Cheng、Li Jing、Cheng Wen-Bin、Zhou Cong-Zhao、Jiang Yong-Liang | DOI：10.1007/s11427-026-3495-x | 类型：journal-article</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Hong-Yan</dc:creator>
+<category>10.1007/s11427-026-3495-x</category>
+</item>
+<item>
+<title>Axon initial segment barrier dysfunction impairs nbM-cortical cholinergic projections in Down syndrome human PSC-derived assembloids</title>
+<link>https://doi.org/10.1007/s11427-026-3500-7</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3500-7</guid>
+<description>Abstract Down syndrome (DS) is a common genetic cause of neuropsychiatric disorders. Dysfunction of basal forebrain cholinergic projections is thought to contribute significantly to cognitive impairment in DS, yet the underlying molecular mechanisms remain unclear. Here, we generated human nucleus basalis of Meynert (nbM) organoids (hnbMOs) and nbM-cortex assembloids from control and DS-induced induced pluripotent stem cells (iPSCs) to model cholinergic projection development. DS-derived cholinergic neurons exhibited reduced projection capacity accompanied by decreased electrophysiological activity. We further observed upregulation of DSCAM-ANK3 in DS, which may disrupt axon initial segment (AIS) organization and neuronal polarity, thereby constraining axon growth and long-range projections. Notably, CRISPR interference (CRISPRi)-mediated suppression of DSCAM partially reversed aberrant neurodevelopment and increased cholinergic projections. Together, these findings establish iPSC-derived hnbMOs and nbM-cortex assembloids as a platform to dissect the cellular and molecular basis of cholinergic projection deficits in DS and suggest the DSCAM pathway as a potential target for phenotypic rescue.
+
+作者：Zhang Xinyue、Wang Da、Ma Yuhang、Yu Hanwen、Feng Keyang、Wu Shanshan、Cai Jinrui、Zhu Wanying | DOI：10.1007/s11427-026-3500-7 | 类型：journal-article</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Xinyue</dc:creator>
+<category>10.1007/s11427-026-3500-7</category>
+</item>
 <item>
 <title>Human Streptococcus suis meningitis associated with undercooked pork dishes</title>
 <link>https://doi.org/10.1007/s11427-026-3649-9</link>
@@ -314,28 +336,6 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Bi Rui</dc:creator>
 <category>10.1007/s11427-026-3430-y</category>
-</item>
-<item>
-<title>Huangjing fructose-fructan composite: rethinking fructose in its carbohydrate context</title>
-<link>https://doi.org/10.1007/s11427-026-3577-7</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11427-026-3577-7</guid>
-<description>
-
-作者：Shi Yan、Si Dun、Chen Donghong、Jiang Jianchun、Si Jinping | DOI：10.1007/s11427-026-3577-7 | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Shi Yan</dc:creator>
-<category>10.1007/s11427-026-3577-7</category>
-</item>
-<item>
-<title>Cisplatin sensitizes triple-negative breast cancers to anti-PD-L1 immunotherapy and inhibits RNFT1-mediated lysosomal degradation of PD-L1</title>
-<link>https://doi.org/10.1007/s11427-025-3482-y</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11427-025-3482-y</guid>
-<description>
-
-作者：Chu Jiahui、Mei Jie、Zhang Yifan、Li Xingwang、Yang Kai、Zhao Shuhan、Li Ao、Sun Yanting | DOI：10.1007/s11427-025-3482-y | 类型：journal-article</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chu Jiahui</dc:creator>
-<category>10.1007/s11427-025-3482-y</category>
 </item>
 </channel>
 </rss>
