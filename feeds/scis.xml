@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:01:31 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:58:55 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -19,17 +19,6 @@
 <category>10.1007/s11432-025-4978-2</category>
 </item>
 <item>
-<title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title>
-<link>https://doi.org/10.1007/s11432-025-5117-y</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid>
-<description>
-
-作者：Shi Shuang、Wang Zekun、Fei Zhongyang、Wu Zhengguang | DOI：10.1007/s11432-025-5117-y | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Shi Shuang</dc:creator>
-<category>10.1007/s11432-025-5117-y</category>
-</item>
-<item>
 <title>Social-guided conditional diffusion modeling for robust social recommendation</title>
 <link>https://doi.org/10.1007/s11432-025-5184-8</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid>
@@ -39,6 +28,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Xu Yanwei</dc:creator>
 <category>10.1007/s11432-025-5184-8</category>
+</item>
+<item>
+<title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title>
+<link>https://doi.org/10.1007/s11432-025-5117-y</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid>
+<description>
+
+作者：Shi Shuang、Wang Zekun、Fei Zhongyang、Wu Zhengguang | DOI：10.1007/s11432-025-5117-y | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Shi Shuang</dc:creator>
+<category>10.1007/s11432-025-5117-y</category>
 </item>
 <item>
 <title>Stability analysis for hybrid systems with interaction between differential dynamics and evolutionary games</title>
@@ -74,15 +74,15 @@
 <category>10.1007/s11432-026-5283-4</category>
 </item>
 <item>
-<title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
-<link>https://doi.org/10.1007/s11432-026-5287-8</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5287-8</guid>
+<title>Cordis: an open-source meta-framework with spatiotemporal composability</title>
+<link>https://doi.org/10.1007/s11432-026-5273-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5273-x</guid>
 <description>
 
-作者：Han Guangyi、Zhai Wei、Yang Yuhang、Wang Zining、Cao Yang、Zha Zheng-Jun | DOI：10.1007/s11432-026-5287-8 | 类型：journal-article</description>
+作者：Shi Yifan、Zhang Wei | DOI：10.1007/s11432-026-5273-x | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Han Guangyi</dc:creator>
-<category>10.1007/s11432-026-5287-8</category>
+<dc:creator>Shi Yifan</dc:creator>
+<category>10.1007/s11432-026-5273-x</category>
 </item>
 <item>
 <title>SEU-PML-HCM: an HCM-based 6G wireless channel map dataset verified by channel measurements</title>
@@ -96,26 +96,15 @@
 <category>10.1007/s11432-026-5278-6</category>
 </item>
 <item>
-<title>Cordis: an open-source meta-framework with spatiotemporal composability</title>
-<link>https://doi.org/10.1007/s11432-026-5273-x</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5273-x</guid>
+<title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
+<link>https://doi.org/10.1007/s11432-026-5287-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5287-8</guid>
 <description>
 
-作者：Shi Yifan、Zhang Wei | DOI：10.1007/s11432-026-5273-x | 类型：journal-article</description>
+作者：Han Guangyi、Zhai Wei、Yang Yuhang、Wang Zining、Cao Yang、Zha Zheng-Jun | DOI：10.1007/s11432-026-5287-8 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Shi Yifan</dc:creator>
-<category>10.1007/s11432-026-5273-x</category>
-</item>
-<item>
-<title>Recursive binary identification with differential privacy and data tampering attacks</title>
-<link>https://doi.org/10.1007/s11432-026-5254-x</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5254-x</guid>
-<description>
-
-作者：Wang Jimin、Ke Jieming、Guo Jin、Zhao Yanlong | DOI：10.1007/s11432-026-5254-x | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Jimin</dc:creator>
-<category>10.1007/s11432-026-5254-x</category>
+<dc:creator>Han Guangyi</dc:creator>
+<category>10.1007/s11432-026-5287-8</category>
 </item>
 <item>
 <title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
@@ -127,6 +116,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Wang Xiangbin</dc:creator>
 <category>10.1007/s11432-025-4900-5</category>
+</item>
+<item>
+<title>Recursive binary identification with differential privacy and data tampering attacks</title>
+<link>https://doi.org/10.1007/s11432-026-5254-x</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5254-x</guid>
+<description>
+
+作者：Wang Jimin、Ke Jieming、Guo Jin、Zhao Yanlong | DOI：10.1007/s11432-026-5254-x | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang Jimin</dc:creator>
+<category>10.1007/s11432-026-5254-x</category>
 </item>
 <item>
 <title>Absolute pose estimation from line features by the intersections of tori in $${\mathbb S}^{3}$$</title>
@@ -173,17 +173,6 @@
 <category>10.1007/s11432-025-5160-1</category>
 </item>
 <item>
-<title>T3Bench: benchmarking current progress in text-to-3D generation</title>
-<link>https://doi.org/10.1007/s11432-025-5103-5</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5103-5</guid>
-<description>Abstract Recent methods in text-to-3D leverage powerful pretrained models to produce high-quality 3D generations. Due to the open-ended nature of the task, most studies evaluate their results with subjective case studies and user experiments, thereby presenting a challenge in quantitatively addressing the question: How has current progress in text-to-3D gone so far? In this paper, we introduce T 3 Bench, a comprehensive text-to-3D benchmark containing diverse text prompts of three increasing complexity levels that are specially designed for 3D generation. For a holistic evaluation, we introduce two automatic metrics based on multi-view images produced by the 3D content to assess both its subjective quality and its text alignment. The quality metric combines multi-view text-image scores and regional convolution to detect quality and view inconsistency. The alignment metric uses multi-view captioning and GPT-4 evaluation to measure text-3D consistency. Through manual verification, we find that both metrics closely correlate with different dimensions of human judgments, demonstrating the reliability of this evaluation paradigm. The benchmarking results reveal performance differences among 13 prevalent text-to-3D methods developed over the past two years. Our analysis further highlights the common struggles for current methods on generating surroundings and multi-object scenes, as well as the bottleneck of leveraging 2D guidance for 3D generation. Code and all test prompts are pu
-
-作者：He Yuze、Bai Yushi、Lin Matthieu、Wen Kairui、Zhao Wang、Hu Yubin、Sheng Jenny、Yi Ran | DOI：10.1007/s11432-025-5103-5 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>He Yuze</dc:creator>
-<category>10.1007/s11432-025-5103-5</category>
-</item>
-<item>
 <title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
 <link>https://doi.org/10.1007/s11432-025-5209-1</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5209-1</guid>
@@ -193,6 +182,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Li Xinhao</dc:creator>
 <category>10.1007/s11432-025-5209-1</category>
+</item>
+<item>
+<title>T3Bench: benchmarking current progress in text-to-3D generation</title>
+<link>https://doi.org/10.1007/s11432-025-5103-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5103-5</guid>
+<description>Abstract Recent methods in text-to-3D leverage powerful pretrained models to produce high-quality 3D generations. Due to the open-ended nature of the task, most studies evaluate their results with subjective case studies and user experiments, thereby presenting a challenge in quantitatively addressing the question: How has current progress in text-to-3D gone so far? In this paper, we introduce T 3 Bench, a comprehensive text-to-3D benchmark containing diverse text prompts of three increasing complexity levels that are specially designed for 3D generation. For a holistic evaluation, we introduce two automatic metrics based on multi-view images produced by the 3D content to assess both its subjective quality and its text alignment. The quality metric combines multi-view text-image scores and regional convolution to detect quality and view inconsistency. The alignment metric uses multi-view captioning and GPT-4 evaluation to measure text-3D consistency. Through manual verification, we find that both metrics closely correlate with different dimensions of human judgments, demonstrating the reliability of this evaluation paradigm. The benchmarking results reveal performance differences among 13 prevalent text-to-3D methods developed over the past two years. Our analysis further highlights the common struggles for current methods on generating surroundings and multi-object scenes, as well as the bottleneck of leveraging 2D guidance for 3D generation. Code and all test prompts are pu
+
+作者：He Yuze、Bai Yushi、Lin Matthieu、Wen Kairui、Zhao Wang、Hu Yubin、Sheng Jenny、Yi Ran | DOI：10.1007/s11432-025-5103-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>He Yuze</dc:creator>
+<category>10.1007/s11432-025-5103-5</category>
 </item>
 <item>
 <title>Radio-frequency parameter optimization for massive MIMO transmitters: a Sinkhorn imputation approach</title>
@@ -294,17 +294,6 @@
 <category>10.1007/s11432-025-5104-x</category>
 </item>
 <item>
-<title>Dual-disturbance observer-based fully actuated anti-disturbance predictive control</title>
-<link>https://doi.org/10.1007/s11432-025-5207-3</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5207-3</guid>
-<description>
-
-作者：Zhang Da-Wei、Liu Guo-Ping | DOI：10.1007/s11432-025-5207-3 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Da-Wei</dc:creator>
-<category>10.1007/s11432-025-5207-3</category>
-</item>
-<item>
 <title>D3DM: high-fidelity image-to-3D generation with direct 3D diffusion model</title>
 <link>https://doi.org/10.1007/s11432-025-5115-3</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5115-3</guid>
@@ -314,6 +303,17 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Liu Pengkun</dc:creator>
 <category>10.1007/s11432-025-5115-3</category>
+</item>
+<item>
+<title>Dual-disturbance observer-based fully actuated anti-disturbance predictive control</title>
+<link>https://doi.org/10.1007/s11432-025-5207-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5207-3</guid>
+<description>
+
+作者：Zhang Da-Wei、Liu Guo-Ping | DOI：10.1007/s11432-025-5207-3 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Da-Wei</dc:creator>
+<category>10.1007/s11432-025-5207-3</category>
 </item>
 <item>
 <title>Data-driven H∞ predictive control for constrained systems: a Lagrange duality approach</title>

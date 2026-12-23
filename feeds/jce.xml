@@ -5,8 +5,74 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:33:50 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:29:07 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>A Rate–pH Maximum as Undergraduate Evidence for Proton-Coupled Electron Transfer at an Oxide–Water Interface</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01370</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01370</guid>
+<description>Abstract Proton-coupled electron transfer (PCET) governs catalysis, energy conversion, and biological redox chemistry, yet undergraduates still learn interfacial redox reactivity as electron bookkeeping alone. This guided-inquiry experiment, developed for an upper-division physical, analytical, or environmental chemistry laboratory, gives students a route to evidence for interfacial PCET using only a spectrophotometer, a pH meter, and a buret. Across two 4 h periods separated by at least 1 week, students measure pseudo-first-order rate constants for the CuO-catalyzed oxidation of 2,6-dimethylphenol by peroxymonosulfate at eight buffered pH values between 6.0 and 9.0. Each student measures one value and a working group covers all eight, so the rate–pH profile exists only in the pooled class data set; when it is assembled, students confront a maximum that an electron-only mechanism does not predict. They then titrate the catalyst suspension, an independent thermodynamic measurement sharing no calibration with the kinetics, and judge whether the two agree. In instructor benchmarks the maximum falls at pH 6.2 ± 0.1 while the surface pKa,1 is 6.53 ± 0.02, close but separated by about 3.2 combined standard deviations, so students must weigh what could produce the residual offset rather than confirm a coincidence. A proton-order analysis yields slopes shallower than the canonical 0.5, obliging students to interpret a value rather than recover one.
+
+作者：Pei Qiong-Yu、Liu Yan、Chen Yao、Han Lu、Du Hai-Xin、Liu Rui-Qiao、Liu Lin-Dong | DOI：10.1021/acs.jchemed.6c01370 | 类型：journal-article</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Pei Qiong-Yu</dc:creator>
+<category>10.1021/acs.jchemed.6c01370</category>
+</item>
+<item>
+<title>Scaffolding Lab-Report Writing in a Multisection General Chemistry Laboratory: A Multisemester Study of Student Confidence and Instructional Design</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00957</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00957</guid>
+<description>Abstract Undergraduate chemistry students are frequently expected to produce formal laboratory reports, yet many enter introductory courses with limited experience in discipline-specific writing. This study examines students’ confidence in lab-report writing and formal writing conventions across four consecutive semesters in a multisection general chemistry laboratory during a period of instructional redesign. Early semester surveys indicate that respondents began the course with relatively low confidence in their ability to write chemistry lab reports, despite reporting moderate confidence in general writing skills. Within the late-semester survey, respondents retrospectively rated their confidence before and after the lab-report experience; across all four semesters, the mean difference was approximately one point on a five-point scale. Instructional changes implemented during the study included standardized teaching materials, teaching assistant (TA) calibration exercises, and the integration of scaffolded writing tasks into weekly laboratory assignments. Student responses were generally positive regarding the clarity of expectations, the consistency of feedback, and the usefulness of instructional support, with some ratings becoming more positive across semesters as the instructional model was revised. These patterns are interpreted as associations rather than evidence that any individual component of the redesign caused the observed differences. These findings suggest th
+
+作者：Lamothe John、McGahran A. J. | DOI：10.1021/acs.jchemed.6c00957 | 类型：journal-article</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Lamothe John</dc:creator>
+<category>10.1021/acs.jchemed.6c00957</category>
+</item>
+<item>
+<title>Navigating Uncharted Laboratory Space: Supporting-Deterring Meaningful Learning via Proxemics</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01295</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01295</guid>
+<description>Abstract Few have investigated instruction for meaningful learning from the perspective of a teaching assistant (TA). In particular, how a TA perceives, structures, and employs environmental and interpersonal laboratory spaces for teaching demands more attention. This comparative case study used multimethods to explore how two laboratory teaching assistant participants engaged in instruction for meaningful learning in a renovated vs unrenovated laboratory space, respectively. The experiment taught by both participants was qualitative analysis of metal cation precipitation, oxidation–reduction, and complex-ion formation. Quantitative findings suggested that both participants holistically engaged in similar pedagogical behavior. Qualitative proxemic findings showcased nuanced pedagogy at social and intimate-personal distances that may shape meaningful learning opportunities in (un)intended ways. Implications include new considerations for integrating proxemics into both TA research and training efforts.
+
+作者：Ochiai Diego Kaz、Wu Meng-Yang Matthew | DOI：10.1021/acs.jchemed.6c01295 | 类型：journal-article</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ochiai Diego Kaz</dc:creator>
+<category>10.1021/acs.jchemed.6c01295</category>
+</item>
+<item>
+<title>Virtual Laboratory Resources for Postgraduate Education: Development and Evaluation of a Video and Immersive Virtual Reality Experiment for Capillary Electrophoresis</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01501</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01501</guid>
+<description>Abstract Student access to costly analytical instrumentation is often limited, but time spent in the laboratory can be used more effectively by incorporating virtual resources at the prelab stage to build familiarity and confidence. We found that our incoming (bio)analytical chemistry postgraduate students have little prior experience with capillary electrophoresis (CE). Thus, we have developed two new virtual resources: a 2D video and an immersive and highly interactive virtual reality (VR) experiment, the latter offering single-player and multiplayer capabilities. Both are adapted from a real-lab CE experiment included in our current laboratory rotations that investigates how voltage and ionic strength affect the separation of amino acids. The new virtual resources cover instrument setup, sample preparation, analysis, and common issues encountered with CE. Two cohorts (n = 51) were involved in beta-testing the VR experiment to identify issues and gauge student opinions. Then, an equally split final cohort (n = 34) evaluated the improved VR experiment or the video. The student reception was generally positive for both the VR and the video. In pre- and postintervention theory quizzes, both groups significantly increased their scores, although the video group had a higher average score postintervention. An evaluation of students by completion of four practical tasks postintervention showed a greater proportion who self-identified as, or were assessed by an expert as, performin
+
+作者：Boertjes Janine、Burke Christopher S.、Hogan Anna Maria、Whelton Edel、Daly William、O’Sullivan Aoife、O’Connor Ian、Pearson Gary | DOI：10.1021/acs.jchemed.6c01501 | 类型：journal-article</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Boertjes Janine</dc:creator>
+<category>10.1021/acs.jchemed.6c01501</category>
+</item>
+<item>
+<title>Targeting Learning Difficulties in Undergraduate Electrochemistry: A Three-Year Longitudinal Study on Collaborative Learning</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00979</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00979</guid>
+<description>Abstract Electrochemistry is a conceptually demanding area of undergraduate physical chemistry, particularly when students must connect equations with interfacial processes, current–potential behavior, batteries, and corrosion. This study evaluates a voluntary collaborative small-group intervention designed around recurrent learning difficulties and informed by constructive alignment between the targeted content, instructional activity, and course assessment. Over three consecutive years (2023–2025), the intervention involved small-group work on complex electrochemical problems, structured consultation sessions with instructors, and short student presentations. Academic performance was analyzed using longitudinal course records, year-standardized scores, and nonparametric comparisons between participating and nonparticipating students. The first midterm assessment (E1) served as an indicator of prior course performance, whereas the second (E2) assessed the content targeted by the intervention; achievement of six learning objectives was also examined in E2 responses. No statistically significant differences were observed between groups in E1, whereas participants achieved significantly higher E2 scores in all three years (p ≤ 0.013; r = 0.27–0.41). Compared with prepandemic cohorts, participants showed no statistically significant differences in E2 performance, whereas nonparticipants obtained significantly lower E2 scores. Participants also showed higher achievement across mu
+
+作者：Portugau Patrice、Torres Brunengo Martin、De Los Santos Carolina、Musso Mauricio、Molinari Daniel、Castiglioni Jorge | DOI：10.1021/acs.jchemed.6c00979 | 类型：journal-article</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Portugau Patrice</dc:creator>
+<category>10.1021/acs.jchemed.6c00979</category>
+</item>
+<item>
+<title>From Answer-Seekers to Question-Creators: An Inverted Inquiry-Based Methodology for Deep Learning in First-Year University Chemistry</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01055</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01055</guid>
+<description>Abstract The transition from secondary to university chemistry is a well-documented obstacle; in Spain, it is shaped by two years of preparation for a university entrance examination that has historically rewarded procedural fluency over conceptual understanding. This work reports an inverted inquiry-based methodology, designed to turn students from answer-seekers into question-creators, implemented in a first-year general chemistry course (one theory group of 55 students, 2025–26). Each unit followed a four-stage cycle (directed curiosity, active exploration, collaborative creation and metacognition) in which students’ anonymous questions preceded and shaped the instructor’s explanations. Across three embedded quizzes (N = 147 responses), the share of students scoring at least 70% was 39%, 79% and 55% (mean scores 67.8%, 77.1% and 71.8%); because each quiz assessed a different unit, these results describe performance across units rather than learning gain. In every quiz, at least 88% of students reported having learned or clarified concepts, and in Quiz 2, 64% chose active in-class modalities as those from which they learned most. A single video prompted 57 anonymous questions, almost half of them asking for an explanation or a cause. In 370 open-ended answers, students most valued the questioning, interactive atmosphere after the first unit and the physical molecular models at the end of the course, well ahead of any digital tool. Overall, 59% of students reported using AI 
+
+作者：Blondeau Pascal | DOI：10.1021/acs.jchemed.6c01055 | 类型：journal-article</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Blondeau Pascal</dc:creator>
+<category>10.1021/acs.jchemed.6c01055</category>
+</item>
 <item>
 <title>When ChatGPT Encounters Chemistry-Related Misinformation: Exploring Student Responses to AI-Generated Explanations</title>
 <link>https://doi.org/10.1021/acs.jchemed.5c01411</link>
@@ -270,72 +336,6 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Xiong Xinbo</dc:creator>
 <category>10.1021/acs.jchemed.6c00659</category>
-</item>
-<item>
-<title>Teaching Solvent Selection in Conservation Chemistry with Teas Solubility Parameters: A Visual Framework for Risk-Aware Chemical Reasoning</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00928</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00928</guid>
-<description>Abstract Solvent selection is a fundamental topic in chemistry education because it requires students to connect intermolecular forces, polarity, hydrogen bonding, solubility behavior, and material compatibility with practical decision-making. This Article presents and evaluates a visual pedagogical module that uses Teas fractional solubility parameters to teach solvent–material interactions in conservation chemistry. The module guides students through three linked tasks: locating common solvents on a Teas diagram, comparing solvent positions with approximate material-sensitivity regions, and interpreting binary solvent mixtures as shifts through Teas space. Conservation-relevant materials, including natural resins, acrylic coatings, oil paint, and proteinaceous binders, are used to promote risk-aware chemical reasoning. The module was implemented with 36 students and evaluated using an eight-criterion rubric assessing Teas chart use, target-material reasoning, substrate risk, swelling versus dissolution, selectivity, mixture interpretation, model limitations, and quality of justification. Overall, 24 of 36 students achieved satisfactory or excellent performance, and 24 of 29 complete responses fell within these performance bands. Students performed strongest in Teas chart use, target-material reasoning, and substrate-risk recognition, while persistent difficulties involved swelling versus dissolution, mixture interpretation, and recognizing the limitations of Teas diagrams. 
-
-作者：Stergiopoulos Chrysanthos | DOI：10.1021/acs.jchemed.6c00928 | 类型：journal-article</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Stergiopoulos Chrysanthos</dc:creator>
-<category>10.1021/acs.jchemed.6c00928</category>
-</item>
-<item>
-<title>Formalizing the Proposal Process for Perspectives and Tutorials in the Journal</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01952</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01952</guid>
-<description>Abstract The two most recent manuscript types embraced by the Journal of Chemical Education, Perspective and Tutorial, have included a proposal component since their inception. Building from the initial experience of how the email-based proposal system has worked, a new process with anticipated improvements in workflows is being established. This new method for considering proposal is set to move forward early in 2027 and is described here.
-
-作者：Holme Thomas | DOI：10.1021/acs.jchemed.6c01952 | 类型：journal-article</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Holme Thomas</dc:creator>
-<category>10.1021/acs.jchemed.6c01952</category>
-</item>
-<item>
-<title>Customizing White-Light Emission from Lanthanide Coordination Polymers: An Interdisciplinary Laboratory Module on Student Fabrication of White LEDs</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01750</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01750</guid>
-<description>Abstract Interdisciplinary experimental research is essential for both scientific progress and undergraduate chemical education. This study develops an interdisciplinary laboratory module for Applied Chemistry undergraduates. First, students synthesize and systematically characterize a series of functional ligands that integrate fluorescent 1,8-naphthalimide and terpyridine chelating moieties, linked by alkyl chains. Then, students synthesize the corresponding europium coordination polymers (CPs) and investigate their colorimetric properties and full-spectrum luminescence tuning to deepen their understanding of structure-luminescence relationships. Building on these investigations, students prepare Eu/Zn heteronuclear CPs to achieve nearly white-light emission (WLE). This activity reinforces their understanding of ligand-sensitized lanthanide luminescence and introduces key parameters for evaluating emission quality, including International Commission on Illumination (CIE) chromaticity coordinates, correlated color temperature, and color rendering index. Finally, students fabricate white light-emitting diodes (LEDs) using the resulting CPs as luminescent coatings and evaluate the device performance. Integrating multidisciplinary foundational concepts with practical training, this laboratory module covers materials engineering, instrumental characterization, and optoelectronic device applications. It effectively deepens students’ understanding of core photophysical principles,
-
-作者：Wang Jun、Chen Hujun、Lu Anshu、Xu Liang、Li Mei、Chen Zhiming | DOI：10.1021/acs.jchemed.5c01750 | 类型：journal-article</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Jun</dc:creator>
-<category>10.1021/acs.jchemed.5c01750</category>
-</item>
-<item>
-<title>A No-Code Machine-Learning Module for Materials Design: A Scalable Approach for Graduate and Undergraduate Chemistry and Materials Science Education</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01051</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01051</guid>
-<description>Abstract The integration of machine learning (ML) into materials science has opened new avenues for accelerated materials design, yet its incorporation into chemistry and materials science curricula at both the undergraduate and graduate levels remain limited, often hindered by the programming expertise required for conventional ML workflows. This paper presents a hands-on instructional module designed to introduce students to ML-driven materials analysis and design through a no-code workflow enabled by ASCENDS, a beginner-oriented data science platform. The module guides students through a complete ML pipeline, including data set construction, feature engineering, model training, validation, and rethink, without requiring prior programming experience. It was implemented in a graduate course with 75 postgraduate students. The module enabled student groups to complete a no-code ML workflow for predicting lattice parameters of oxides and exploring. Analysis of student-selected projects reveals that learners not only acquired technical competence in ML workflows but also developed the ability to critically evaluate model predictions against physical principles and to translate data-driven insights into actionable design decisions. The module’s no-code, replication-based design makes it scalable and adaptable for integration into undergraduate and graduate curricula in chemistry and materials science.
-
-作者：Wang Junjun、Pan Yawen、Wang Shulin、Xue Jun、Zhang Zhanhui、Xu Man、Peng Jian | DOI：10.1021/acs.jchemed.6c01051 | 类型：journal-article</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Junjun</dc:creator>
-<category>10.1021/acs.jchemed.6c01051</category>
-</item>
-<item>
-<title>Validity Evidence for Adapted Intrinsic Motivation Inventory Subscales in a Climate Change Chemistry Project for Preservice Teachers</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00574</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00574</guid>
-<description>Abstract This study examined validity and reliability evidence for adapted Intrinsic Motivation Inventory interest/enjoyment and value/usefulness subscales in a climate change chemistry project for preservice teachers (PSTs). The same project was implemented in two course contexts: a demonstration-based online context during the COVID-19 period and a hands-on in-person context after the return to campus. Because delivery format, modality, historical period, and cohort varied together and cannot be separated in these data, the two contexts are treated as descriptive implementations rather than as isolated experimental conditions. Grounded in Self-Determination Theory and Expectancy-Value Theory as sensitizing frameworks, the study focused on interest/enjoyment as an indicator of intrinsic motivation and value/usefulness as an indicator of perceived value. Across 223 PSTs’ responses, confirmatory factor analyses supported a two-factor structure, and McDonald’s omega coefficients indicated strong internal consistency in both contexts. Measurement invariance analyses provided evidence for cross-context comparability as changes in the approximate fit indices met commonly recommended criteria. Descriptive statistics showed positive motivational responses in both contexts, with high perceived value in both groups and a small descriptive difference in intrinsic motivation. Open-ended comments were used illustratively to identify design features that students noticed, including visual
-
-作者：Liu Yujuan、Wang Xisen | DOI：10.1021/acs.jchemed.6c00574 | 类型：journal-article</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Yujuan</dc:creator>
-<category>10.1021/acs.jchemed.6c00574</category>
-</item>
-<item>
-<title>Integrating Tibetan Ethnomedicinal Knowledge into a Natural Products Chemistry Laboratory: A Culturally Responsive Undergraduate Laboratory Module</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00270</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00270</guid>
-<description>Abstract The integration of ethnomedicinal knowledge into pharmacy laboratory education responds to the culturally responsive teaching movement in STEM. However, existing laboratory modules predominantly employ nontoxic medicinal plants and lack designs centered on the “toxicity-to-detoxification” paradigm. This paper describes a 4-h natural products chemistry laboratory module for third-year pharmacy students (N = 42). Students investigated Aconitum pendulum Busch, a traditional Tibetan toxic medicinal substance, and its highland barley wine-processed product. Total alkaloids were enriched by ethanol reflux extraction followed by acid–base extraction. Thin-layer chromatography (TLC) was employed to compare alkaloid profiles of raw and processed materials. Analysis of laboratory report scores (mean 85.9/100, excellence rate 61.9%) and student reflective writings provided preliminary evidence that the module was associated with improvements in students’ TLC operational skills, understanding of diester diterpenoid alkaloid hydrolysis, and appreciation of Tibetan medicinal processing wisdom. Given the pilot nature of this single-cohort implementation, these findings warrant further investigation in controlled settings. By transforming Tibetan “toxicity-to-efficacy” knowledge into an operable chemical experiment, this module offers a potential model of culturally responsive teaching in pharmacy education.
-
-作者：Min Ma、Wang Miaoxin、Yu Hao、Chen Siqi、Ma Xiulan、Jia Wa、Min Wang | DOI：10.1021/acs.jchemed.6c00270 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Min Ma</dc:creator>
-<category>10.1021/acs.jchemed.6c00270</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Electrochemical Energy Reviews 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:39:53 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:35:17 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries</title>
+<link>https://link.springer.com/article/10.1007/s41918-026-00307-x</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-026-00307-x</guid>
+<description>The transition to decarbonized energy systems requires the development of advanced energy storage technologies that balance a high energy density with oper
+
+作者：Wang, Didi、Wen, Jiayun、Jiang, Jinlong、Bai, Yun、Zhang, Jianbo、Hong, Zhuozheng、Wu, Chao | DOI：10.1007/s41918-026-00307-x | 发布日期：2026/12/22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Wang, Didi</dc:creator>
+<category>10.1007/s41918-026-00307-x</category>
+</item>
 <item>
 <title>Iron-based Electrocatalysts for Oxygen Reduction in PEM Fuel Cells: Progress, Challenges, and Emerging Directions</title>
 <link>https://link.springer.com/article/10.1007/s41918-026-00302-2</link>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 13 Feb 2026 00:00:00 +0800</pubDate>
 <dc:creator>Chen, Kang</dc:creator>
 <category>10.1007/s41918-025-00276-7</category>
-</item>
-<item>
-<title>From Membranes to Electrodes: Aligned Membrane Electrode Assemblies for Ion-Exchange Membrane Fuel Cells and Water Electrolyzers</title>
-<link>https://link.springer.com/article/10.1007/s41918-025-00269-6</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s41918-025-00269-6</guid>
-<description>Ion-exchange membrane fuel cells (IEMFCs) and ion-exchange membrane water electrolyzers (IEMWEs) have become the focus of research in the field of clean en
-
-作者：Wang, Lianqin、Xiao, Yang、Guan, Shan、Cao, Xinyi、Zhang, Junfeng、Yin, Yan、Wang, Tianyou、Guiver, Michael D. | DOI：10.1007/s41918-025-00269-6 | 发布日期：2026/02/04</description>
-<pubDate>Wed, 04 Feb 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang, Lianqin</dc:creator>
-<category>10.1007/s41918-025-00269-6</category>
 </item>
 </channel>
 </rss>

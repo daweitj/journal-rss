@@ -5,8 +5,19 @@
 <link>https://link.springer.com</link>
 <description>Progress in Additive Manufacturing 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:40:25 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:35:41 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Temperature and deformation field prediction of cylindrical components in wire arc additive manufacturing based on machine learning</title>
+<link>https://link.springer.com/article/10.1007/s40964-026-02118-4</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02118-4</guid>
+<description>Residual stress and deformation are often caused by the complex thermal cycles in wire and arc additive manufacturing (WAAM), which impact the dimensional
+
+作者：Jia, Caixin、Lin, Jian、Chi, Jiaxuan、Yu, Shuang、Zhou, Ziang、Li, Quan、Wan, Zhandong | DOI：10.1007/s40964-026-02118-4 | 发布日期：2026/12/22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Jia, Caixin</dc:creator>
+<category>10.1007/s40964-026-02118-4</category>
+</item>
 <item>
 <title>Configuration-adaptive five-axis slicing and experimental validation for multi-material fused deposition modeling</title>
 <link>https://link.springer.com/article/10.1007/s40964-026-02146-0</link>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Di Nardo, Mario Emanuele</dc:creator>
 <category>10.1007/s40964-026-02041-8</category>
-</item>
-<item>
-<title>Contraction during martensite formation: variant selection in martensitic transformation of crystallographically textured maraging steel parts produced by LPBF</title>
-<link>https://link.springer.com/article/10.1007/s40964-026-02124-6</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1007/s40964-026-02124-6</guid>
-<description>Maraging steels are regaining interest in laser powder bed fusion (LPBF) additive manufacturing due to their excellent strength-to-toughness ratio, dimensi
-
-作者：Conde, Fábio Faria、Alvarez, Miguel Vicente、Andrade, Dany Michell、de Souza, Samuel da Silva、Vila, Pere Barriobero、Burgos, Ariel、Luzin, Vladimir、Oliveira, João Pedro等 | DOI：10.1007/s40964-026-02124-6 | 发布日期：2026/12/04</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Conde, Fábio Faria</dc:creator>
-<category>10.1007/s40964-026-02124-6</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,19 @@
 <link>https://www.engineering.org.cn</link>
 <description>中国工程科学 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:36:15 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:31:34 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>新地缘政治格局下我国能源安全风险评估与启示</title>
+<link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.09.032</link>
+<guid isPermaLink="true">https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.09.032</guid>
+<description>新地缘政治格局下，能源安全风险已由传统的供给不足和价格波动，扩展至进口通道、关键矿产供应和能源系统韧性等多个维度，然而面向未来关键年份、兼顾总体水平与结构性短板的我国能源安全评估仍显不足。本文构建了涵盖能源自给水平、应急储备能力、进口通道安全和能源系统韧性四个类别的能源安全评估体系，包含18个二级维度和66项三级指标，并基于2016—2025年数据与2030年、2035年、2040年和2050年等未来关键年份预测数据，采用数据预处理、主客观组合赋权与递阶综合评估方法进行测算。结果表明，我国能源安全综合评估指数由2016年的0.519 6提高至2050年的0.899 9，整体呈改善趋势；其中系统灵活性提升空间较大，关键矿产自给能力和环境与气候韧性等转型支撑能力相对不足，而市场韧性可能在未来成为新的承压环节。为此建议，未来应在保持传统能源必要保障能力的同时，加强关键矿产供应保障、进口通道多元化和能源系统灵活性建设，并根据支撑能力协调能源转型速度。
+
+作者：贾堰林、夏磊、徐静、杨雁、王新鑫、王国荣、钟林 | DOI：10.15302/J-SSCAE-2026.09.032 | 发布日期：2026/12/22</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>贾堰林</dc:creator>
+<category>10.15302/J-SSCAE-2026.09.032</category>
+</item>
 <item>
 <title>我国液化天然气加注网络建设发展研究</title>
 <link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.09.036</link>
@@ -303,17 +314,6 @@
 <pubDate>Tue, 29 Sep 2026 00:00:00 +0800</pubDate>
 <dc:creator>李梓彤</dc:creator>
 <category>10.15302/J-SSCAE-2026.07.025</category>
-</item>
-<item>
-<title>生成式人工智能红队测试技术综述</title>
-<link>https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.02.020</link>
-<guid isPermaLink="true">https://www.engineering.org.cn/sscae/CN/10.15302/J-SSCAE-2026.02.020</guid>
-<description>随着大语言模型等生成式人工智能技术的广泛应用，其伴生的安全风险日益凸显。红队测试作为主动发现和评估潜在威胁的关键手段，已在学术界、产业界及政策制定部门引起广泛重视。区别于现有综述多聚焦单一模型类型且偏重攻击方法归纳，本文将研究对象从大语言模型扩展至多模态模型、智能体及检索增强生成等多类系统，以“攻击生成”与“效果评判”为主线构建新的分类视角，系统梳理了国内外代表性产业实践。首先，厘清生成式人工智能红队测试的核心概念与风险分类体系；其次，从单轮与多轮交互视角梳理面向大语言模型的自动化红队攻击技术，并将攻击效果评判方法归纳为判别式、生成式与端侧三大类；进而，探讨多模态模型、智能体及检索增强生成系统所带来的新型安全威胁与测试范式创新；最后，深入剖析该领域在攻防技术持续演进及多方协同治理等方面面临的核心挑战，并对未来研究方向进行展望。本研究旨在为我国构建生成式人工智能安全测评体系、增强风险主动防御能力提供系统化技术参考与实践支撑。
-
-作者：吴世忠、周碧玉、汤启瑞、肖文杰、张潇丹、汤学海、彭勇、虎嵩林 | DOI：10.15302/J-SSCAE-2026.02.020 | 发布日期：2026/09/29</description>
-<pubDate>Tue, 29 Sep 2026 00:00:00 +0800</pubDate>
-<dc:creator>吴世忠</dc:creator>
-<category>10.15302/J-SSCAE-2026.02.020</category>
 </item>
 <item>
 <title>新型数据基础设施建设的理论构想与原型系统研究</title>

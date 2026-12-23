@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:33:39 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:28:41 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Integrating Cost Modeling with Manufacturing Methods for Single Crystal Cathode Materials: Industrial Insights and Innovation Pathways</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00295</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00295</guid>
+<description>Abstract Cathode active material (CAM) manufacturing is intrinsically intertwined with the process design, scalability, and economic viability. However, cost considerations are often treated separately from electrochemical performance metrics in early research stages of materials development. In this work, we present a cost-oriented overview of CAM manufacturing processes, emphasizing how manufacturing pathways and production scales directly influence the overall cost structure. We examine synthesis approaches employed in the large-scale manufacturing of single crystal and polycrystalline CAMs and highlight how differences in synthesis routes translate into distinct cost structures. Because cost modeling is highly sensitive to resource intensity, energy consumption, and plant location, we also discuss the challenges associated with developing reliable and transferable cost models. We then present a simplified cost framework that provides a fundamental understanding of the primary cost components and demonstrates how these components can be estimated for preliminary techno-economic evaluation of single crystal CAMs. Finally, we present an industry-informed perspective on innovations and emerging technologies aimed at reducing the CAM production costs.
+
+作者：Gu Yuntao、Sayed Sayed Youssef、Yadav Vamakshi、Wang Lei、Taha Raneen、Jiang Qixuan、Conlon Dylan Matthew、Wu Bingbin | DOI：10.1021/acs.chemrev.6c00295 | 类型：journal-article</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gu Yuntao</dc:creator>
+<category>10.1021/acs.chemrev.6c00295</category>
+</item>
 <item>
 <title>Machine Learning Interatomic Potentials for Accurate, Large-Scale Simulations of Materials</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00401</link>
@@ -325,17 +336,6 @@
 <pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Carrillo Luisa</dc:creator>
 <category>10.1021/acs.chemrev.6c00544</category>
-</item>
-<item>
-<title>Transition-Metal-Catalyzed Multicomponent Cycloadditions</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00445</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00445</guid>
-<description>Abstract Transition-metal-catalyzed multicomponent cycloadditions provide a powerful strategy for constructing complex cyclic frameworks from simple unsaturated building blocks with high atom and step efficiencies. This Review highlights the progress made in transition-metal-catalyzed multicomponent cycloadditions based on the size of the cyclic products formed. First, reactions that construct five-membered rings, including [2 + 2 + 1], [3 + 1 + 1], and [2 + 1 + 1 + 1] cycloadditions, are discussed with an emphasis on key reactive intermediates, such as carbon monoxide, vinylidenes, carbenoids, and nitrenes. Next, six-membered-ring-forming processes, particularly [2 + 2 + 2], [3 + 2 + 1], [4 + 1 + 1], and [2 + 1 + 2 + 1] cycloadditions, are described, highlighting combinations of alkynes, alkenes, and heteroatom-containing components. The Review then covers strategies for constructing seven-membered rings via [3 + 2 + 2] and [4 + 2 + 1] cycloadditions. Finally, emerging methods that enable the formation of eight- and nine-membered rings through higher-order multicomponent cycloadditions are described. This Review aims to provide a comprehensive overview of the conceptual framework, mechanistic principles, and synthetic possibilities of transition-metal-catalyzed multicomponent cycloadditions by organizing them according to ring size and cycloaddition components.
-
-作者：Sato Yu、Yoshimura Go、Yamashiro Kairi、Tanaka Ken | DOI：10.1021/acs.chemrev.6c00445 | 类型：journal-article</description>
-<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Sato Yu</dc:creator>
-<category>10.1021/acs.chemrev.6c00445</category>
 </item>
 </channel>
 </rss>
