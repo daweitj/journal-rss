@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/amrcda</link>
 <description>Accounts of Materials Research（ISSN 2643-6728）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:26:40 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:24:22 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Beyond Perovskites: Extending the Reach of Oxide Epitaxy</title>
+<link>https://doi.org/10.1021/accountsmr.6c00350</link>
+<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00350</guid>
+<description>
+
+作者：De Luca Gabriele | DOI：10.1021/accountsmr.6c00350 | 类型：journal-article</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>De Luca Gabriele</dc:creator>
+<category>10.1021/accountsmr.6c00350</category>
+</item>
 <item>
 <title>Bioresponsive Hydrogels: From Bioelectronic Sensing to Intelligent Healthcare</title>
 <link>https://doi.org/10.1021/accountsmr.6c00331</link>
@@ -325,17 +336,6 @@
 <pubDate>Fri, 16 Oct 2026 00:00:00 +0800</pubDate>
 <dc:creator>Lee Chan Uk</dc:creator>
 <category>10.1021/accountsmr.6c00246</category>
-</item>
-<item>
-<title>Coating-Free Low-Voltage Scanning Electron Microscopy for Native-Surface Imaging across Scale, Depth, and Time</title>
-<link>https://doi.org/10.1021/accountsmr.6c00223</link>
-<guid isPermaLink="true">https://doi.org/10.1021/accountsmr.6c00223</guid>
-<description>Conspectus Organic and hybrid materials derive their functions not only from molecular structure but also from how molecules organize across a hierarchy of length scales─their meso-hierarchies. Understanding such materials therefore requires one to observe them in their native states before imaging alters their structures. Scanning electron microscopy (SEM) is one of the most direct pathways to visualize these hierarchies; however, imaging organic materials has long been hindered by an intrinsic dilemma: high-resolution imaging relies on electrons, which inevitably causes charging on insulating specimens. While conductive metal coatings represent routine solutions, they inevitably alter the specimens by adding mass, obscuring nanostructural details, complicating elemental analysis, and preventing repeated observations of treated specimens. We encountered an analogous problem in transmission electron microscopy (TEM), where electron irradiation causes ionization that can alter the composition of insulating organic molecules. Our solution was to encapsulate individual molecules within carbon nanotubes or mount them onto their conductive walls to dissipate charge and suppress ionization, forming the foundation of a field we have termed “cinematic chemistry”. Fifteen years ago, we investigated whether an analogous strategy could be applied to observe the native surface instead of its metal-coated replica using SEM. The results revealed that observing the native surface was far mo
-
-作者：Harano Koji、Okada Satoshi、Nakamura Eiichi | DOI：10.1021/accountsmr.6c00223 | 类型：journal-article</description>
-<pubDate>Thu, 15 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>Harano Koji</dc:creator>
-<category>10.1021/accountsmr.6c00223</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:28:41 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:24:31 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Introduction: Metals in Biology</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c01181</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c01181</guid>
+<description>
+
+作者：Britt R. David、Butler Alison、Suess Daniel L. M. | DOI：10.1021/acs.chemrev.6c01181 | 类型：journal-article</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Britt R. David</dc:creator>
+<category>10.1021/acs.chemrev.6c01181</category>
+</item>
 <item>
 <title>Integrating Cost Modeling with Manufacturing Methods for Single Crystal Cathode Materials: Industrial Insights and Innovation Pathways</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00295</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Chen Lei</dc:creator>
 <category>10.1021/acs.chemrev.6c00252</category>
-</item>
-<item>
-<title>Vinylcyclopropanes in Rearrangement Reactions</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00544</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00544</guid>
-<description>Abstract Vinylcyclopropanes constitute highly versatile, strained building blocks whose unique reactivity has enabled the development of a broad variety of synthetically valuable rearrangement and cycloisomerization processes. Over more than six decades of development, vinylcyclopropane chemistry has undergone remarkable evolution, particularly in recent years. Accordingly, these transformations have emerged as powerful tools for the generation of molecular complexity through strain-release-driven reaction manifolds involving both homolytic and heterolytic bond-cleavage mechanistic pathways. This Review provides a comprehensive account of the current state of the art in vinylcyclopropane rearrangement chemistry, with particular emphasis on the mechanistic principles governing these transformations and on their synthetic applications in modern organic synthesis. The different rearrangement modes accessible to vinylcyclopropane derivatives are discussed, including stereomutation processes, vinylcyclopropane-cyclopentene rearrangements, divinylcyclopropane-cycloheptadiene rearrangements, vinylcyclopropane-to-skipped-1,4-diene rearrangements, and cycloisomerization reactions involving specifically functionalized vinylcyclopropane substrates. Particular attention is devoted to the influence of substrate structure, stereochemical features, catalyst design, and thermodynamic and kinetic factors on reaction outcome, in terms of efficiency and selectivity. The broad applicability of t
-
-作者：Carrillo Luisa、Reyes Efraím、Uria Uxue、Prieto Liher、Vicario Jose L. | DOI：10.1021/acs.chemrev.6c00544 | 类型：journal-article</description>
-<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Carrillo Luisa</dc:creator>
-<category>10.1021/acs.chemrev.6c00544</category>
 </item>
 </channel>
 </rss>

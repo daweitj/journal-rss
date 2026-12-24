@@ -5,7 +5,7 @@
 <link>https://link.springer.com</link>
 <description>MRS Bulletin 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:35:33 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:35:36 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Toward self-driving laboratories for electrolyte discovery and optimization</title>
@@ -41,15 +41,15 @@
 <category>10.1557/s43577-026-01255-z</category>
 </item>
 <item>
-<title>Toward efficient and deterministic all-optical switching in ferromagnetic multilayers and heterostructures</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01253-1</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01253-1</guid>
-<description>All-optical switching (AOS) offers a promising route toward ultrafast magnetic recording, but reliable and energy-efficient writing remains challenging. Th
+<title>MXenes from the vapor phase</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01259-9</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01259-9</guid>
+<description>
 
-作者：Villar, Aritz、Vavassori, Paolo、Porro, Jose M. | DOI：10.1557/s43577-026-01253-1 | 发布日期：2026/12/14</description>
+作者：Balasubramanian, N. | DOI：10.1557/s43577-026-01259-9 | 发布日期：2026/12/14</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Villar, Aritz</dc:creator>
-<category>10.1557/s43577-026-01253-1</category>
+<dc:creator>Balasubramanian, N.</dc:creator>
+<category>10.1557/s43577-026-01259-9</category>
 </item>
 <item>
 <title>In situ Ni catalysis accelerates one-step sustainable master alloy production</title>
@@ -63,15 +63,15 @@
 <category>10.1557/s43577-026-01260-2</category>
 </item>
 <item>
-<title>MXenes from the vapor phase</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01259-9</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01259-9</guid>
-<description>
+<title>Toward efficient and deterministic all-optical switching in ferromagnetic multilayers and heterostructures</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01253-1</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01253-1</guid>
+<description>All-optical switching (AOS) offers a promising route toward ultrafast magnetic recording, but reliable and energy-efficient writing remains challenging. Th
 
-作者：Balasubramanian, N. | DOI：10.1557/s43577-026-01259-9 | 发布日期：2026/12/14</description>
+作者：Villar, Aritz、Vavassori, Paolo、Porro, Jose M. | DOI：10.1557/s43577-026-01253-1 | 发布日期：2026/12/14</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Balasubramanian, N.</dc:creator>
-<category>10.1557/s43577-026-01259-9</category>
+<dc:creator>Villar, Aritz</dc:creator>
+<category>10.1557/s43577-026-01253-1</category>
 </item>
 <item>
 <title>Unusual ductility in Ag2S: Mechanisms, reassessment, and emerging applications for flexible electronics</title>
@@ -183,6 +183,17 @@ DOI：10.1557/s43577-026-01210-y | 发布日期：2026/11/24</description>
 <category>10.1557/s43577-026-01210-y</category>
 </item>
 <item>
+<title>Generative design of polymeric materials</title>
+<link>https://link.springer.com/article/10.1557/s43577-026-01232-6</link>
+<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01232-6</guid>
+<description>Polymeric materials play an extremely important role in many key fields. However, polymer research still remains constrained by vast, sparsely sampled desi
+
+作者：Zhou, Xinyi、Wang, Xiaonan | DOI：10.1557/s43577-026-01232-6 | 发布日期：2026/11/19</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhou, Xinyi</dc:creator>
+<category>10.1557/s43577-026-01232-6</category>
+</item>
+<item>
 <title>A roadmap for polymer informatics superintelligence</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01200-0</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01200-0</guid>
@@ -202,17 +213,6 @@ DOI：10.1557/s43577-026-01210-y | 发布日期：2026/11/24</description>
 DOI：10.1557/s43577-026-01248-y | 发布日期：2026/11/19</description>
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
 <category>10.1557/s43577-026-01248-y</category>
-</item>
-<item>
-<title>Generative design of polymeric materials</title>
-<link>https://link.springer.com/article/10.1557/s43577-026-01232-6</link>
-<guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01232-6</guid>
-<description>Polymeric materials play an extremely important role in many key fields. However, polymer research still remains constrained by vast, sparsely sampled desi
-
-作者：Zhou, Xinyi、Wang, Xiaonan | DOI：10.1557/s43577-026-01232-6 | 发布日期：2026/11/19</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhou, Xinyi</dc:creator>
-<category>10.1557/s43577-026-01232-6</category>
 </item>
 <item>
 <title>Transmission electron microscopy study of dislocation–precipitate interactions in nickel-based alloys</title>

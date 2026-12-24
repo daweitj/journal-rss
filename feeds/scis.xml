@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 16:58:55 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 16:59:52 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -19,17 +19,6 @@
 <category>10.1007/s11432-025-4978-2</category>
 </item>
 <item>
-<title>Social-guided conditional diffusion modeling for robust social recommendation</title>
-<link>https://doi.org/10.1007/s11432-025-5184-8</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid>
-<description>
-
-作者：Xu Yanwei、Xia Yifei、Fu Fangcheng、Han Gaoyong、Lai Peichao、Cui Bin | DOI：10.1007/s11432-025-5184-8 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Xu Yanwei</dc:creator>
-<category>10.1007/s11432-025-5184-8</category>
-</item>
-<item>
 <title>Tensor-TBG-based prescribed-time tracking control for constrained MIMO switched systems</title>
 <link>https://doi.org/10.1007/s11432-025-5117-y</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5117-y</guid>
@@ -39,6 +28,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Shi Shuang</dc:creator>
 <category>10.1007/s11432-025-5117-y</category>
+</item>
+<item>
+<title>Social-guided conditional diffusion modeling for robust social recommendation</title>
+<link>https://doi.org/10.1007/s11432-025-5184-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5184-8</guid>
+<description>
+
+作者：Xu Yanwei、Xia Yifei、Fu Fangcheng、Han Gaoyong、Lai Peichao、Cui Bin | DOI：10.1007/s11432-025-5184-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Xu Yanwei</dc:creator>
+<category>10.1007/s11432-025-5184-8</category>
 </item>
 <item>
 <title>Stability analysis for hybrid systems with interaction between differential dynamics and evolutionary games</title>
@@ -74,6 +74,17 @@
 <category>10.1007/s11432-026-5283-4</category>
 </item>
 <item>
+<title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
+<link>https://doi.org/10.1007/s11432-026-5287-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5287-8</guid>
+<description>
+
+作者：Han Guangyi、Zhai Wei、Yang Yuhang、Wang Zining、Cao Yang、Zha Zheng-Jun | DOI：10.1007/s11432-026-5287-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Han Guangyi</dc:creator>
+<category>10.1007/s11432-026-5287-8</category>
+</item>
+<item>
 <title>Cordis: an open-source meta-framework with spatiotemporal composability</title>
 <link>https://doi.org/10.1007/s11432-026-5273-x</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5273-x</guid>
@@ -94,17 +105,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Huang Chen</dc:creator>
 <category>10.1007/s11432-026-5278-6</category>
-</item>
-<item>
-<title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
-<link>https://doi.org/10.1007/s11432-026-5287-8</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5287-8</guid>
-<description>
-
-作者：Han Guangyi、Zhai Wei、Yang Yuhang、Wang Zining、Cao Yang、Zha Zheng-Jun | DOI：10.1007/s11432-026-5287-8 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Han Guangyi</dc:creator>
-<category>10.1007/s11432-026-5287-8</category>
 </item>
 <item>
 <title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>
@@ -173,17 +173,6 @@
 <category>10.1007/s11432-025-5160-1</category>
 </item>
 <item>
-<title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
-<link>https://doi.org/10.1007/s11432-025-5209-1</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5209-1</guid>
-<description>
-
-作者：Li Xinhao、Yan Ziang、Meng Desen、Dong Lu、Zeng Xiangyu、He Yinan、Wang Yali、Qiao Yu | DOI：10.1007/s11432-025-5209-1 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Li Xinhao</dc:creator>
-<category>10.1007/s11432-025-5209-1</category>
-</item>
-<item>
 <title>T3Bench: benchmarking current progress in text-to-3D generation</title>
 <link>https://doi.org/10.1007/s11432-025-5103-5</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5103-5</guid>
@@ -193,6 +182,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>He Yuze</dc:creator>
 <category>10.1007/s11432-025-5103-5</category>
+</item>
+<item>
+<title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
+<link>https://doi.org/10.1007/s11432-025-5209-1</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5209-1</guid>
+<description>
+
+作者：Li Xinhao、Yan Ziang、Meng Desen、Dong Lu、Zeng Xiangyu、He Yinan、Wang Yali、Qiao Yu | DOI：10.1007/s11432-025-5209-1 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Xinhao</dc:creator>
+<category>10.1007/s11432-025-5209-1</category>
 </item>
 <item>
 <title>Radio-frequency parameter optimization for massive MIMO transmitters: a Sinkhorn imputation approach</title>
@@ -294,17 +294,6 @@
 <category>10.1007/s11432-025-5104-x</category>
 </item>
 <item>
-<title>D3DM: high-fidelity image-to-3D generation with direct 3D diffusion model</title>
-<link>https://doi.org/10.1007/s11432-025-5115-3</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5115-3</guid>
-<description>
-
-作者：Liu Pengkun、Xiao Hang、Wang Yikai、Xue Hongxiang、Wang Ling、Wen Xiaofeng、Sun Fuchun | DOI：10.1007/s11432-025-5115-3 | 类型：journal-article</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Pengkun</dc:creator>
-<category>10.1007/s11432-025-5115-3</category>
-</item>
-<item>
 <title>Dual-disturbance observer-based fully actuated anti-disturbance predictive control</title>
 <link>https://doi.org/10.1007/s11432-025-5207-3</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5207-3</guid>
@@ -314,6 +303,17 @@
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhang Da-Wei</dc:creator>
 <category>10.1007/s11432-025-5207-3</category>
+</item>
+<item>
+<title>D3DM: high-fidelity image-to-3D generation with direct 3D diffusion model</title>
+<link>https://doi.org/10.1007/s11432-025-5115-3</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5115-3</guid>
+<description>
+
+作者：Liu Pengkun、Xiao Hang、Wang Yikai、Xue Hongxiang、Wang Ling、Wen Xiaofeng、Sun Fuchun | DOI：10.1007/s11432-025-5115-3 | 类型：journal-article</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Pengkun</dc:creator>
+<category>10.1007/s11432-025-5115-3</category>
 </item>
 <item>
 <title>Data-driven H∞ predictive control for constrained systems: a Lagrange duality approach</title>
