@@ -5,8 +5,41 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:24:46 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:42:43 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>How Can Hydrogen Bonds Contribute to Entropy? A Maximum Entropy Approach for Water</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01233</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01233</guid>
+<description>Abstract Hydrogen bonds are commonly discussed in terms of reducing entropy by constraining molecular motion. However, hydrogen bond networks themselves possess a large number of accessible microstates, revealing a potential configurational entropy contribution. In this work, a combinatorial maximum entropy framework is presented to derive the distribution of hydrogen bonds directly from chemical information, namely the total number of molecules, the average coordination number and the Lewis structure. This approach leads naturally to a binomial distribution as the least biased solution and provides an accessible route to connect counting arguments with thermodynamic quantities. The corresponding hydrogen bond associated entropy can be evaluated directly and is on the order of 10–20 J mol–1 K–1 for liquid water, comparable to its melting entropy. For classroom implementation, a simple counting example that reproduces the essential logic and physical outcome of the maximum entropy workflow is used.
+
+作者：Stalke Sebastian | DOI：10.1021/acs.jchemed.6c01233 | 类型：journal-article</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Stalke Sebastian</dc:creator>
+<category>10.1021/acs.jchemed.6c01233</category>
+</item>
+<item>
+<title>Unified Charge-Transfer Diagrams for Teaching Molecule–Surface Interactions: The Case of Graphene</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00543</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00543</guid>
+<description>Abstract This work presents a structured instructional approach for introducing charge transfer at molecule–surface interfaces in upper-level undergraduate or graduate chemistry curricula. Using graphene as a representative two-dimensional material, molecular electronic descriptors are organized into a unified visual diagram that supports student understanding of doping behavior. The diagram integrates concepts from molecular orbital theory, chemical hardness, and band structure within a format designed for classroom adoption. Guided examples illustrate how students can classify molecular adsorbates according to p-type, n-type, or negligible charge-transfer regimes using readily accessible molecular properties. The accompanying Supporting Information provides a lesson plan outlining course placement, prerequisite knowledge, suggested instructional pacing, and assessment strategies. The framework also enables discussion of how nonideal conditions, including vacuum-level misalignment, structural defects, and finite-temperature effects, may alter the energetic relationships represented in the diagram, providing directions for system-specific application and validation. By offering a coherent and transferable visualization tool, this work aims to facilitate interdisciplinary integration of surface chemistry concepts across physical chemistry, materials chemistry, and nanoscience courses.
+
+作者：Maqs Antônio | DOI：10.1021/acs.jchemed.6c00543 | 类型：journal-article</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Maqs Antônio</dc:creator>
+<category>10.1021/acs.jchemed.6c00543</category>
+</item>
+<item>
+<title>Expansion of a Classic Physical Chemistry Experiment: Integrating IR Spectroscopy and Quantum Chemistry Calculation to Investigate the Dipole Moment of n -Butanol</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00362</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00362</guid>
+<description>Abstract The determination of molecular dipole moments using Debye’s polarization method is a classic experiment in undergraduate physical chemistry laboratories worldwide. Conventional pedagogical approaches emphasize the method’s principles and measurement procedures, leaving limited opportunity for students to examine its inherent limitations or develop a concrete, molecular-level understanding of dipole moments. To bridge these pedagogical gaps, we expand the classical experiment by integrating infrared (IR) spectroscopy and quantum chemistry calculations with the conventional method. Using the n-butanol/cyclohexane system, this multitechnique approach guides students to investigate how intermolecular interactions─specifically the solvent–solute interaction and hydrogen bonding─affect the dipole moment. The activity progresses from macroscopic dielectric measurements to structural analysis by IR spectroscopy and then to computational analysis of interaction effects at the molecular level. This integrated learning sequence helps students connect experimental measurements with molecular structure, interpret multidimensional data, and combine experimental and computational approaches. This experiment provides a practical example for updating physical chemistry laboratory instruction.
+
+作者：Li Shanfeng、Li Lulu、Cheng Yifei、Yang Jiahui、Wu Qianghua、Wu Hong、Li Hongchun | DOI：10.1021/acs.jchemed.6c00362 | 类型：journal-article</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li Shanfeng</dc:creator>
+<category>10.1021/acs.jchemed.6c00362</category>
+</item>
 <item>
 <title>A Rate–pH Maximum as Undergraduate Evidence for Proton-Coupled Electron Transfer at an Oxide–Water Interface</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01370</link>
@@ -303,39 +336,6 @@
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Barnabas Joseph Nifu</dc:creator>
 <category>10.1021/acs.jchemed.6c01173</category>
-</item>
-<item>
-<title>Effective Communication in Undergraduate Chemistry Education: A Perspective on the Evidence behind Curricular and Cocurricular Practice</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01454</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01454</guid>
-<description>Abstract Communication is now an expected outcome of undergraduate chemistry degrees, and the chemistry education literature describes many ways to teach it: dedicated literature and communication courses, writing- and presentation-intensive content courses, writing-to-learn and laboratory-report pedagogies, podcasts, videos, science journalism, arts-based projects, cross-institutional collaborations, and community outreach. In this Perspective, we argue that this literature is wide but shallow. Most published interventions are evaluated with student self-report collected at the end of a single course; few use rubric-scored or audience-judged performance, almost none compare approaches with one another, and the few studies with stronger designs report smaller or more mixed effects than self-report suggests. We appraise each category of practice by the strength of its evidence rather than at face value, identify the design features that recur in the better-supported approaches (repeated practice, structured feedback followed by revision, and an authentic audience), and question two common assumptions: that outreach automatically builds communication skills and that embedding communication in content courses outperforms stand-alone courses. We also consider how generative artificial intelligence changes writing-intensive assignments and their assessments. We close with evidence-weighted recommendations for departments and a set of unresolved questions that we believe the field 
-
-作者：Verma Abha、Goyal Navneet | DOI：10.1021/acs.jchemed.6c01454 | 类型：journal-article</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Verma Abha</dc:creator>
-<category>10.1021/acs.jchemed.6c01454</category>
-</item>
-<item>
-<title>Teaching Quadrupolar NMR through Borane Cluster Synthesis: An Advanced Undergraduate Inorganic Chemistry Laboratory Experiment</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01467</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01467</guid>
-<description>Abstract Quadrupolar NMR spectroscopy is an important technique in inorganic chemistry but is rarely encountered in undergraduate teaching laboratories. We describe an advanced undergraduate laboratory experiment in which students synthesize borane clusters [Bu4N][B3H8], [Et3NH]2[B12H12] and Cs[B3H8] and interpret the experimentally acquired IR, 1H NMR, and 11B NMR spectra. The laboratory practical was implemented over three academic years and evaluated through retrospective analysis of 223 student laboratory reports. The experiment proved highly robust; more than 90% of students successfully prepared the principal borane products, while 85% successfully prepared the salt-metathesis product. Analysis of student work demonstrated strong understanding of quadrupolar 11B NMR spectroscopy, but identified persistent misconceptions relating to interpretation of 1H NMR spectra exhibiting coupling to quadrupolar nuclei, and the distinction between molecular symmetry and fluxionality. The experiment develops students’ ability to interpret experimentally acquired multinuclear NMR data through the lens of borane cluster synthesis, encouraging chemical reasoning beyond simple spectral assignment.
-
-作者：Midson Megan O.、Campbell Craig D.、Worrall Andrew F. | DOI：10.1021/acs.jchemed.6c01467 | 类型：journal-article</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Midson Megan O.</dc:creator>
-<category>10.1021/acs.jchemed.6c01467</category>
-</item>
-<item>
-<title>Empowering High School Students in Chemical Inquiry: Using the Qianwen Large Language Model as a Cognitive Tool for Data Analysis in a Ferric Hydroxide Colloid Preparation Experiment</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00659</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00659</guid>
-<description>Abstract Inquiry-based chemistry learning often burdens students with concurrent conceptual and analytical tasks. Whether this cognitive load could be alleviated by using the Qianwen large language model (LLM) was investigated. The preparation of ferric hydroxide colloid, a standard experiment in the Chinese high school curriculum, served as the case. Specifically, an examination was conducted on whether untrained students could perform three-factor, four-level orthogonal experiment data analysis via natural language interaction with Qianwen. The Qianwen LLM precisely replicated SPSS software results, identifying optimal conditions as A4B1C1 (4 drops of 10% FeCl3, 1 drop of 10% NaOH, 15 °C). By shifting computation to the model, students concentrated on interpreting results. In an exploratory single-group implementation with 46 Chinese high school students, 84.78% completed the full analysis (56.5% independently, the remainder with teacher intervention), and preto-post-test gains were observed (mean increase of 19.6 points, p &amp;lt; 0.001, Cohen’s dz = 5.32). While situated in China, this pedagogical approach is transferable internationally.
-
-作者：Xiong Xinbo、Zhou XiaoJiang | DOI：10.1021/acs.jchemed.6c00659 | 类型：journal-article</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Xiong Xinbo</dc:creator>
-<category>10.1021/acs.jchemed.6c00659</category>
 </item>
 </channel>
 </rss>

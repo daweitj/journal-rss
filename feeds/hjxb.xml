@@ -5,18 +5,106 @@
 <link>https://hjxb.hwi.com.cn</link>
 <description>焊接学报 最新发布内容（标题、作者、摘要、DOI），由列表页与文章页元信息生成。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:52:52 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 17:08:26 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
-<title>2219铝合金穿透式搅拌摩擦焊接头组织性能研究</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260611002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260611002</guid>
-<description>针对常规搅拌摩擦焊接头易出现根部弱结合缺陷的问题，采用穿透式搅拌摩擦焊对6 mm厚2219铝合金进行焊接，旨在消除接头根部弱连接缺陷，实现可重复使用贮箱的高质量固相连接. 通过宏观形貌观测、微观组织表征、硬度测试、力学性能测试与断口形貌分析，系统研究了穿透式搅拌摩擦焊接头的焊缝成形特征、微观组织演变规律、硬度分布特征与断裂行为. 结果表明，受底部垫块与工件背面摩擦作用影响，焊缝宏观截面呈典型“工”字形，接头除轴肩影响区与搅拌针影响区外，焊缝底部形成特征明显的静轴肩影响区. 在优化工艺参数下，接头抗拉强度可达340 MPa，强度系数达到77.3%. 接头硬度整体呈“W”形分布，沿厚度方向自上而下硬度逐级降低，焊核区硬度高于两侧热力影响区，接头存在韧性断裂与混合型断裂两类典型断裂模式.
+<title>光束摆动对多层铝箔激光焊气孔缺陷的影响机理</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260402001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260402001</guid>
+<description>基于数值模拟方法研究了多层铝箔激光搭接焊过程中不同光束摆动路径下的气孔演化机理.首先，通过工艺试验研究，发现多层铝箔激光焊过程中匙孔型气孔敏感性较低，而以冶金型氢气孔为主，通过“∞”形光束摆动可有效抑制气孔缺陷及熔合线位置开裂.接着，通过数值模拟对比了直线(无摆动)、圆形摆动及“∞”形摆动路径下的熔池行为，发现直线路径下熔池尺寸小，形状狭窄，匙孔坍塌后易重新打开，而在圆形和“∞”形摆动路径下，匙孔稳定性提高，均不易形成匙孔型气孔.通过对熔池氢元素对流传质以及凝固过程氢析出的仿真计算，发现与直线路径相比，光束摆动特别是“∞”形摆动下焊缝氢含量分布相对更均匀，且熔合线位置的过饱和氢聚集程度下降，即不易形成大量氢气孔，从而有利于降低熔合线位置的开裂倾向.
 
-作者：陈志威、王岐蔓、申威、赵慧慧 | DOI：10.12073/j.hjxb.20260611002</description>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>陈志威</dc:creator>
-<category>10.12073/j.hjxb.20260611002</category>
+作者：卓仲林、邵晨东、郑镇钢、林文法、芦凤桂 | DOI：10.12073/j.hjxb.20260402001</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>卓仲林</dc:creator>
+<category>10.12073/j.hjxb.20260402001</category>
+</item>
+<item>
+<title>激光-同步超声冲击复合增材修复7N01合金及其腐蚀行为</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251228003</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20251228003</guid>
+<description>采用Al-Mg-Sc-Zr粉末作为修复材料，通过激光-同步超声冲击复合工艺对7N01合金进行增材修复，研究修复区的缺陷和耐腐蚀性能. 利用光学显微镜和扫描电子显微镜分析修复区的缺陷分布及腐蚀形貌，通过盐雾腐蚀与晶间腐蚀试验评估其腐蚀行为. 结果表明，相比于激光增材修复工艺，同步超声冲击的引入能够显著降低修复区的孔隙缺陷，在送粉速率0.3 r/min、超声冲击力150 N的最优参数组合下，修复区孔隙率由1.81%降低至0.07%. 试样在盐雾环境，修复区内的Al6(Fe, Mn)相作为低电位相优先溶解形成蚀坑，同步超声冲击通过降低缺陷率，同时引入残余压应力，从而显著提升整体耐腐蚀性能. 在晶间腐蚀过程中，同步超声冲击引起晶粒细化使晶界数量增加，晶界变得短小、曲折，进而改善抗晶间腐蚀能力. 研究成果为高强度铝合金损伤件的低缺陷、高性能修复提供了新方案，具有重要的理论价值和工程意义.
+
+作者：李树伟、王义朋、任欣、章煜、祝弘滨、李红 | DOI：10.12073/j.hjxb.20251228003</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>李树伟</dc:creator>
+<category>10.12073/j.hjxb.20251228003</category>
+</item>
+<item>
+<title>基于线控柔性焊枪的冗余焊接机器人系统轨迹规划方法</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260327002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260327002</guid>
+<description>针对受限空间复杂焊缝智能化焊接过程中工业机器人灵巧性不足的问题，设计并研制了一种双万向节6线驱动4自由度柔性焊枪，并与工业机器人组成冗余焊接机器人系统，提出了面向该系统的轨迹规划方法. 完成了线控柔性焊枪设计，构建了冗余焊接机器人系统正运动学模型，并建立了柔性焊枪关节空间与驱动空间之间的映射关系. 针对轨迹规划中的位姿约束、避障约束及运动平滑性要求，采用结合非线性约束优化和最短路径搜索的轨迹生成方法，实现了关节运动轨迹的近似求解；结合线控柔性焊枪关节控制需求，对关节加速度进行优化，获得最终关节轨迹. 以管板环形焊缝为例进行仿真与实际焊接实验，结果表明，提出的轨迹规划算法可在多重约束条件下求解运动轨迹，最大绝对位置误差1.27 mm，最大绝对姿态误差5.86°，能满足受限空间下柔性机器人焊接应用需求.
+
+作者：严志鹏、张与非、钟文琦、王晓宇、倪中华、李永哲 | DOI：10.12073/j.hjxb.20260327002</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>严志鹏</dc:creator>
+<category>10.12073/j.hjxb.20260327002</category>
+</item>
+<item>
+<title>基于时序注意力U-Net的焊缝分割与偏差估计方法</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260425002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260425002</guid>
+<description>针对 EH36 船用板激光-MAG 平板对接焊过程中，焊缝图像易受弧光、飞溅、背景纹理及亮度波动干扰，导致焊缝特征提取困难和偏差测量稳定性不足的问题，提出了一种基于 TFA-UNet 图像分割与 RANSAC 中心线拟合的焊缝偏差测量方法. 该方法利用当前帧及其前两帧的高层语义特征进行自适应加权融合，以提高焊缝区域提取的连续性和稳定性；随后以原始图像中的激光引导点作为参考基准，对分割结果进行逐列中心点提取，并采用 RANSAC 拟合焊缝中心线；最后根据参考点与中心线之间的纵向距离，结合相机标定完成焊缝偏差估计. 结果表明，TFA-UNet 能够在较小参数增量下提高焊缝分割精度，Dice 和 IoU 分别达到 0.801 和 0.667，其与 RANSAC 结合后实现了更稳定的毫米级偏差估计，MAE 和 RMSE 分别为 0.110 mm 和 0.147 mm，相较于综合性能次优方案，分别降低 16.7% 和27.6% ，单张图像平均推理时间为 4.83 ms .研究结果为激光-MAG平板对接焊过程中的焊缝偏差在线测量提供了一种可行方案，并为后续智能焊接跟踪与控制研究提供了参考.
+
+作者：浦娟、宋佳俊、华学明、李芳、魏晓鹏、宋晓国 | DOI：10.12073/j.hjxb.20260425002</description>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>浦娟</dc:creator>
+<category>10.12073/j.hjxb.20260425002</category>
+</item>
+<item>
+<title>GH4169镍基高温合金电阻点焊工艺及力学性能</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260501002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260501002</guid>
+<description>为了解决目前高功率发动机使用的陶瓷涂层垫片脆性大、加工工艺复杂等问题，对0.25 mm厚GH4169镍基高温合金进行电阻点焊，研究工艺参数和热处理对点焊接头微观组织与力学性能的影响. 结果表明，随着焊接电流和焊接时间的增加，点焊接头的熔透率均增大；随着电极压力的增加，点焊接头的熔透率减小；随着焊接电流、焊接时间、电极压力的分别增加，点焊接头的最大拉伸剪切力均呈现先增大后减小的趋势. 电阻点焊最佳工艺参数为：焊接电流7.0 kA、焊接时间0.06 s、电极压力6.5 kN. 在最佳工艺参数下，点焊接头内无飞溅、裂纹等明显缺陷且热影响区由等轴晶组成，熔透率达60.18%，最大拉伸剪切力为2.18 kN. 经热处理后，点焊接头晶界处存在灰白色γ′′相，最大拉伸剪切力提高至2.59 kN，与未经热处理的点焊接头相比提高18.8%. 对最佳工艺参数下未热处理与热处理后的点焊接头分别在800 ℃，900 ℃和1 000 ℃进行高温拉伸，热处理后的点焊接头高温拉伸性能更优. 研究结果为研制高功率发动机用新型镍基高温合金垫片提供了理论依据与数据基础.
+
+作者：雷虎军、陈芙蓉、李国伟、解瑞军、曹四龙 | DOI：10.12073/j.hjxb.20260501002</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>雷虎军</dc:creator>
+<category>10.12073/j.hjxb.20260501002</category>
+</item>
+<item>
+<title>爆炸焊制备网状Mo/Cu复合材料的界面结合机理与微观组织</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260807001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260807001</guid>
+<description>为提供半导体封装钼-铜复合材料的制造新思路，采用爆炸焊方法制备了以Mo1钼网为增强骨架、T2铜为基体的三维网状Mo-Cu复合材料. 以T2铜板为复板、Q235钢板为临时基板，将钼网置于复板、临时基板间作为增强相进行爆炸复合，焊后去除Q235钢临时基板. 利用扫描电子显微镜(SEM)、光学显微镜(OM)和能谱仪(EDS)对复合界面的微观形貌和元素分布进行表征和分析，结合数值模拟结果进行讨论. 结果表明，界面处存在富含 Mo，Fe和Cu 的界面混合区，其中，平行于爆轰波传播方向的界面混合区内，两个测点的Mo原子分数分别为44.94%和46.11%，材料流动与机械混合可能参与该区域的形成. 界面形貌随取向而异，平行于爆轰波传播方向的界面形成厚度约10 μm的均匀界面混合区，垂直于爆轰波传播方向的界面未见明显混合区，动态塑性变形促成的紧密接触可能有利于固相结合. 此外，在钼丝交叉点处观察到以Fe和Cu为主要富集元素的界面混合区.
+
+作者：王子、刘泽功、毕志雄、汪泉、谢兴华 | DOI：10.12073/j.hjxb.20260807001</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>王子</dc:creator>
+<category>10.12073/j.hjxb.20260807001</category>
+</item>
+<item>
+<title>基于深度学习的焊缝识别和ROI检测方法研究</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260408001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260408001</guid>
+<description>针对焊缝识别中现有方法在计算资源与精度方面的局限，提出一种基于轻量化改进YOLOv10n(lightweight improved YOLOv10n，LW_YOLOv10n)的实时高精度识别模型.该方法首先对对接接头、搭接接头、角接接头、V形坡口对接接头4种典型接头焊缝的激光条纹图像特征进行分析，以提供可区分依据.通过引入高性能GPU网络V2(High Performance GPU Network V2,PP-HGNetV2)轻量化骨干网络替代原主干，并采用基于移动端倒残差瓶颈卷积(Mobile Inverted Bottleneck Convolution,MBConv)的共享检测头优化特征提取，同时嵌入DySample轻量动态上采样模块以增强对焊缝边缘与几何特征的感知能力.使用EIoU损失函数提升定位精度与收敛速度.在包含8260张增强图像的自建数据集上，LW_YOLOv10n实现96.4%的交并比阈值为 0.5 时的平均精度均值(mean Average Precision at Intersection over Union threshold of 0.5,mAP@0.5)，平均处理速度36毫秒/帧，精度较原模型提升3.7%，参数量降低27.68%、计算量降低27.38%.该网络模型可为焊缝ROI提取与特征点定位提供可靠基础，有效增强智能焊接系统的实时性、准确性与鲁棒性.
+
+作者：冷岳峰、金子俊、王宏波、郑永铎、王琮越、刘佳智 | DOI：10.12073/j.hjxb.20260408001</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>冷岳峰</dc:creator>
+<category>10.12073/j.hjxb.20260408001</category>
+</item>
+<item>
+<title>BNi-2钎料真空钎焊Inconel625/ODS MoLa合金异种接头的界面组织演变及力学性能</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260323001</guid>
+<description>采用Ni基钎料BNi-2对氧化物弥散强化(oxide dispersion-strengthened，ODS) MoLa合金与Inconel 625镍基高温合金进行了真空钎焊连接，系统研究了钎焊温度对异种接头界面微观结构演化及力学性能的影响. 在1120 ~ 1210 ℃条件下制备 Inconel 625/ ODS MoLa合金钎焊接头，利用扫描电子显微镜(scanning electron microscopy，SEM)和能谱分析(energy dispersive spectroscopy，EDS)对接头界面组织及元素分布进行表征，并通过剪切试验评价接头力学性能. 结果表明，钎焊接头界面形成明显的多层反应结构，自ODS MoLa合金侧至Inconel625侧依次为Mo-Ni金属间化合物层、Mo-Ni-Si金属间化合物层、Ni基固溶体钎缝区和Cr-B型硼化物反应层. 随着钎焊温度升高，元素扩散增强，钎缝宽度逐渐增大，界面脆性相的形态及分布发生变化. 接头抗剪强度随钎焊温度升高呈先增大后减小的趋势，在1180 ℃ / 20 min条件下接头的平均抗剪强度相对较高，表现出较优的综合性能. 结合界面组织特征，分析了接头在液态扩散、等温凝固和冷却阶段的组织演变机制.
+
+作者：赵玉敏、徐瑞、王策、许雪梅、武通、林铁松、何鹏 | DOI：10.12073/j.hjxb.20260323001</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>赵玉敏</dc:creator>
+<category>10.12073/j.hjxb.20260323001</category>
+</item>
+<item>
+<title>SiCf/SiC全陶瓷接头MAX相中间层设计及优化</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260430002</guid>
+<description>连续碳化硅纤维增强碳化硅陶瓷基复合材料(SiCf/SiC)是新一代航空航天热端构件的核心候选材料，但可靠连接技术是制约其工程化应用的关键瓶颈. 为了突破瓶颈，文中提出Ti-Si-C体系直接反应合成Ti3SiC2 MAX相与Ti-Al-C前驱体体系转化形成Ti3SiC2 MAX相这两条技术路线，设计中间层体系，探究TiH2-SiC-C、表面覆碳Ti-Si共晶液相及Ti2AlC中间层 对接头微观组织与力学性能的影响规律.结果表明：Ti-Si-C体系受富Si环境制约，易生成Ti-Si脆性相，接头最大剪切强度仅32 MPa.Ti2AlC前驱体通过拓扑置换反应原位生成Ti3SiC2，可显著抑制脆性相产生，在1 250 ℃/5 min条件下获得接头剪切强度达52 MPa，组织致密、界面结合良好，更适合SiCf/SiC全陶瓷接头制备.可为MAX相中间层连接SiCf/SiC的工艺优化与机理分析提供理论依据与技术支撑.
+
+作者：路英瑶、马婷婷、陈新悦、刘善华、徐景亮、林盼盼、林铁松、何鹏 | DOI：10.12073/j.hjxb.20260430002</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>路英瑶</dc:creator>
+<category>10.12073/j.hjxb.20260430002</category>
 </item>
 <item>
 <title>P92钢焊接接头蠕变微观组织演化及IV型裂纹形成机制</title>
@@ -41,37 +129,81 @@
 <category>10.12073/j.hjxb.20260817003</category>
 </item>
 <item>
-<title>硅与蓝宝石的超快激光焊接工艺特性及机理分析</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260105001</guid>
-<description>为了实现硅(Si)与透明蓝宝石(Al2O3)的高精度可靠连接，采用波长为1 064 nm、脉宽为12 ps的超快激光系统开展异质焊接试验，系统探究激光功率、扫描速度、扫描间距对焊缝成形、界面结合及抗剪强度的影响规律.通过扫描电子显微镜(scanning electron microscope，SEM)及能谱仪(energy dispersive X-ray spectroscopy，EDS)分析了焊缝截面的微观结构及元素扩散行为.采用推拉力试验机定量评价了焊接接头的抗剪强度，并结合光学显微镜和激光共聚焦显微镜对断口形貌进行了二维与三维分析.结果表明，当激光功率0.6 W、扫描速度0.5 mm/s、扫描间距50 μm时，接头综合性能最优，抗剪强度29.4 MPa，焊缝致密无明显缺陷.其焊接机理主要归因于超快激光诱导的界面局部融化，形成Si-Al-O冶金结合层与微互锁结构，为脆性、异质光电材料的可靠连接提供了重要的工艺依据和理论支撑.
+<title>摇动电弧窄间隙焊炬位置的被动视觉检测方法</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</guid>
+<description>针对窄间隙焊接烟尘、弧光及飞溅等干扰引起焊接图像灰度分布不均，进而导致焊炬位置检测精度降低的问题，提出一种基于RANSAC双极性梯度极值(RANSAC bipolar gradient extrema, RANSAC-BGE)的焊丝图像分割与焊炬位置检测方法.该方法建立电弧位于坡口侧壁或中心的图像采集机制，研究焊丝ROI(region of interest)窗口尺寸对焊丝中心位置检测精度的影响规律，通过双极性梯度极值提取与双重极值过滤剔除由焊接干扰引起的异常边缘点，并基于RANSAC重构焊丝边缘以检测焊炬位置.窄间隙焊接试验结果表明，RANSAC-BGE方法检测焊炬位置的标准差为0.058 mm，优于常规阈值方法，检测值极差为0.345 mm，小于0.35 mm.所提方法有效克服了常规阈值分割方法在焊丝图像分割中的局限性，为窄间隙焊缝偏差的精确检测与智能跟踪控制提供了技术支撑.
 
-作者：黄怡晨、王旭、张子浩、李俐群、杨立军、祝温泊、李明雨 | DOI：10.12073/j.hjxb.20260105001</description>
+作者：吴坤宇、苏娜、王加友 | DOI：10.12073/j.hjxb.20260703002</description>
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>黄怡晨</dc:creator>
-<category>10.12073/j.hjxb.20260105001</category>
+<dc:creator>吴坤宇</dc:creator>
+<category>10.12073/j.hjxb.20260703002</category>
 </item>
 <item>
-<title>梯度结晶度导能筋对CF/PEEK超声波焊边缘效应的调控机制</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</guid>
-<description>针对碳纤维增强热塑性复合材料超声波焊中的边缘过焊现象(即边缘效应)，以碳纤维增强聚醚醚酮(carbon fiber-reinforced polyetheretherketone, CF/PEEK)为对象，提出一种梯度结晶度导能筋(crystallinity-gradient energy director, CG-ED)界面调控方法.通过选区热处理构建边缘无定形区(non-crystalline region, NCR)和中心结晶区(crystalline region, CR)协同分布的CG-ED，研究NCR宽度d对焊接过程和接头质量的影响.结果表明，NCR宽度对边缘效应调控具有明显影响，当d = 2 mm时，NCR对边缘效应形成匹配补偿，中心结晶区维持主体焊点稳定，接头搭接抗剪强度最高，达到34.7 MPa；d = 1 mm时补偿不足，边缘孔洞缺陷仍较明显；d = 3 mm和4 mm时补偿过度，导致流动失稳和缺陷富集.CG-ED将结晶度空间调控引入ED设计，为改善CF/PEEK超声波焊质量均匀性提供了新思路.
+<title>Cr-Nb与V增强铁基堆焊涂层组织及高温摩擦学性能</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615003</guid>
+<description>为了明确不同合金化方式对铁基堆焊涂层高温摩擦磨损性能的影响，采用埋弧堆焊在Q235钢表面制备Cr-Nb和V涂层，分析其显微组织、室温硬度、高温硬度及600 ℃摩擦磨损性能，并通过XPS表征磨损表面化学状态.结果表明，两种涂层均含M7C3，并分别形成NbC和VC，碳化物体积分数分别为62.9% ± 4.2%和53.8% ± 1.8%；Cr-Nb涂层第2层室温基体区平均硬度为807.1 HV0.5，较V涂层高12.0%，V涂层在200 ~ 700 ℃下的硬度较高；600 ℃下，V涂层平均摩擦系数为0.43，比磨损率为1.06 × 10−4 mm3/(N·m)，较Cr-Nb涂层和Q235基体分别降低43.6%和69.7%；其磨损表面存在与V2O5化学态相符的含钒氧化物，结合磨损形貌，推测碳化物承载与含钒氧化物的界面减摩作用共同促进了耐磨性的改善.较高的碳化物含量和室温硬度并未对应更低的高温磨损率，涂层的高温耐磨性还受到摩擦表面氧化行为的影响.
 
-作者：杨苑铎、王禹尧、王柯皓、敖三三、李洋 | DOI：10.12073/j.hjxb.20260615002</description>
-<pubDate>Sat, 14 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>杨苑铎</dc:creator>
-<category>10.12073/j.hjxb.20260615002</category>
+作者：姚鑫、殷子强、闫春成、温道胜、段鹏、甄啸、孙延蓝、夏佃秀等 | DOI：10.12073/j.hjxb.20260615003</description>
+<pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>姚鑫</dc:creator>
+<category>10.12073/j.hjxb.20260615003</category>
 </item>
 <item>
-<title>基于偏移风险的人机协同运枪轨迹调控方法研究</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260208001</guid>
-<description>文中以焊缝轨迹偏移工况为研究对象，研究不同操作者行为状态下的人机协同运枪轨迹调控方法.在统一的人机协作控制框架下，将操作者施加的交互力与机器人辅助行为统一映射至力空间，构建融合轨迹偏差幅值及变化趋势的偏移风险指标，用于表征焊枪轨迹偏移状态并支撑协作决策.针对操作者修正行为明确与修正行为受限两类典型情景，分别设计基于控制权切换的协作策略，以及基于偏移风险调制的控制权共享与虚拟力场引导机制.基于协作机器人试验平台构建可控轨迹偏移试验环境，并从焊枪轨迹误差、人机交互平滑性和操作者施力强度等方面开展对比分析.试验结果表明，所提出的人机协作策略能够适应不同操作者行为状态，在保证交互稳定性的同时降低操作者操作负担，提高协作运枪过程的平滑性与系统稳定性，为复杂焊接任务中的人机协作轨迹调控提供了一种可行方法.
+<title>3D组装中双面凸点转接板键合技术及可靠性</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260413003</guid>
+<description>为了满足电子设备小型化、高集成化及三维立体组装对高可靠垂直互连的需求，开展双面凸点转接板大尺寸焊球键合技术研究.采用重熔法制备1.2 mm和2.0 mm的Sn63Pb37焊球，并结合激光植球、热冲击(-55 ~ 125 ℃，200周期)与随机振动(15 g rms)试验及有限元分析开展研究.结果表明，所制备焊球组织致密，富Pb相均匀分布，焊点抗剪强度达25 MPa以上，界面形成约0.1 μm连续金属间化合物层；热冲击后，0.76 mm焊球焊点发生失效，而1.2 mm和2.0 mm焊点保持稳定；随机振动后，小尺寸焊点均发生焊盘剥离，大尺寸焊点结构完整.随着焊球直径由0.76 mm增至2.0 mm，应变能密度由0.294 MPa降至0.0426 MPa，下降了85.5%；寿命由259次循环增至3605次循环，提升了13.9倍.大尺寸焊球可显著降低应力集中并提升热-机械可靠性.
 
-作者：胡一杰、肖珺、陈树君、盖胜男、许知非 | DOI：10.12073/j.hjxb.20260208001</description>
-<pubDate>Fri, 24 Apr 2026 00:00:00 +0800</pubDate>
-<dc:creator>胡一杰</dc:creator>
-<category>10.12073/j.hjxb.20260208001</category>
+作者：刘宝磊、董姝含、吴致均、田茹玉、郭旭光、冯佳运、田艳红 | DOI：10.12073/j.hjxb.20260413003</description>
+<pubDate>Sat, 07 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>刘宝磊</dc:creator>
+<category>10.12073/j.hjxb.20260413003</category>
+</item>
+<item>
+<title>基于趋势分解与多尺度表征的系泊链闪光对焊异常检测方法</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260614001</guid>
+<description>闪光对焊是系泊链制造中最核心的工序，其过程同时涉及电、热、力及冶金耦合作用，具有强非平稳性、多阶段工艺演化以及多变量强耦合等特点，现有方法难以有效在线识别闪光对焊过程的异常.针对该问题，文中提出一种基于HP滤波分解与趋势支路Mamba增强的多尺度Transformer异常检测方法(TD-Mamba).首先，利用HP分解将系泊链闪光对焊过程中采集的原始多元时序信号解耦为反映预热循环、连续闪光及顶锻响应等阶段演化规律的趋势项，以及表征电流尖峰、位置抖动和压力突变等局部扰动的残差项；其次，在趋势支路引入Mamba状态空间模块，增强对闪光对焊阶段演化和位移趋势变化等长程依赖的建模能力，残差支路采用多尺度Transformer捕捉短时异常与跨阶段关联特征；最后，通过多视角特征分布的KL散度构造无监督异常分数.试验结果表明，TD-Mamba方法在自建系泊链闪光对焊数据集上取得92.7%的精确率、100.0%的召回率和96.2%的F1分数，并在多数公开时序数据集上优于现有主流方法，尤其对长期趋势异常具有较高的检测灵敏度与稳定性.
+
+作者：苏世杰、宋玲玲、王海荣、夏小裕 | DOI：10.12073/j.hjxb.20260614001</description>
+<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>苏世杰</dc:creator>
+<category>10.12073/j.hjxb.20260614001</category>
+</item>
+<item>
+<title>振荡激光-TIG双丝复合焊制备异种钢窄间隙接头组织与性能分析</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260617003</guid>
+<description>低合金钢与奥氏体不锈钢的高质量连接是核电接管安全端制造的关键环节.两类材料理化性能差异显著，窄间隙多道焊热循环易加剧界面组织失配与应力集中，影响接头综合性能.文中围绕此问题开发了振荡激光-钨极氩弧焊(tungsten inert gas welding, TIG)双丝复合焊技术，以Inconel 52M镍基合金为填充金属、Inconel 690为过渡层，实现了40 mm厚SA508Ⅲ/316LN窄间隙接头高质量焊接.宏观成形方面，窄间隙接头无宏观焊接缺陷且异种金属界面间呈连续冶金结合.显微组织分析表明，Inconel 690/SA508Ⅲ界面具有非共格异相特征，且元素过渡区不足.该界面存在显著的晶体结构和材料硬度失配，SA508Ⅲ侧局部应力集中，因而成为整个接头的薄弱区.接头在室温及350 ℃条件下的抗拉强度分别为609 MPa和475 MPa，断后伸长率分别为24%和28%，低温冲击功为202.4 J，断口呈典型塑性断裂特征.研究为异种钢窄间隙高效高质量连接提供了新的技术路径.
+
+作者：滕彬、武鹏博、曹宇堃、刘金戈、刘万存、范成磊 | DOI：10.12073/j.hjxb.20260617003</description>
+<pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>滕彬</dc:creator>
+<category>10.12073/j.hjxb.20260617003</category>
+</item>
+<item>
+<title>药芯焊丝堆焊补强工艺下X80管道环焊接头的微观组织和断裂行为</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260727002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260727002</guid>
+<description>为了解决长输管道连接处往往较为薄弱的问题，本文基于结构补强思路，采用12.48 kJ/cm的小热输入药芯焊丝熔化极堆焊工艺，对环焊接头进行了8 mm厚的管端堆焊增厚. 结合OM、SEM、EBSD、硬度测试、拉伸DIC测试和有限元仿真等技术，系统分析了堆焊补强工艺下环焊接头的微观组织和断裂行为. 结果表明，全壁厚横向拉伸试验中，堆焊补强工艺通过补偿热影响区软化区的强度损失，将断裂位置从热影响区软化区转移至了增厚母材，同时将接头抗拉强度从644 MPa提高至了693 MPa. 全尺寸管道仿真分析中，堆焊补强工艺通过抑制环焊接头的失效行为，将断裂位置从软化区转移至了未增厚段，断裂位置转移显著提高了环焊接头的服役可靠性. 本文区别于传统冶金调控改善热影响区软化的研究方案，通过管端局部增厚的技术策略，提升了软化区的承载能力，使其不再构成焊接接头的薄弱环节，为高钢级管道环焊缝失效控制提供了一种几何强化途径.
+
+作者：王海杰、程方杰、郑震旦、闫帅、陈嘉铭、肖辉英、张健、武少杰 | DOI：10.12073/j.hjxb.20260727002</description>
+<pubDate>Tue, 27 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>王海杰</dc:creator>
+<category>10.12073/j.hjxb.20260727002</category>
+</item>
+<item>
+<title>焊缝金属中非金属夹杂物的形成、演化与组织调控</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260907001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260907001</guid>
+<description>为了阐明熔焊过程中非金属夹杂物的形成、演化及其组织调控作用，采用文献综述和机制归纳方法，系统分析焊缝金属中夹杂物的来源、类型、形成演化、组织效应和服役影响.结果表明，夹杂物主要来源于母材和焊接材料中的原有颗粒、熔池脱氧，脱硫及氮化反应、熔渣−金属反应、保护气氛和外源污染；其尺寸、成分、形貌、数量密度、空间分布和界面状态受O，S和N活度、微合金元素、熔池流动、快速凝固、多道热循环和工艺参数耦合控制.细小、弥散且成分适宜的复合夹杂物可通过晶格错配、Mn贫化区、界面能降低和热膨胀失配等机制诱导晶内铁素体或针状铁素体形核，细化焊缝组织；而粗大、尖锐、团聚或界面结合较弱的夹杂物易诱发裂纹、疲劳、氢致开裂和局部腐蚀，高强钢焊缝对此类缺陷更敏感.因此，焊缝金属夹杂物工程应从单纯控制含量转向面向服役性能的成分−工艺−夹杂物−组织−性能一体化调控.
+
+作者：邸新杰、阎申、荆文、利成宁 | DOI：10.12073/j.hjxb.20260907001</description>
+<pubDate>Sun, 18 Oct 2026 00:00:00 +0800</pubDate>
+<dc:creator>邸新杰</dc:creator>
+<category>10.12073/j.hjxb.20260907001</category>
 </item>
 </channel>
 </rss>

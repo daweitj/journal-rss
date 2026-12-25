@@ -5,7 +5,7 @@
 <link>https://www.gncl.cn</link>
 <description>功能材料 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 29 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:32:25 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:45:59 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>原位自组装三金属CuNiFeLDH/NF复合材料:形貌调控与高效析氧性能研究</title>
@@ -116,16 +116,6 @@ DOI：10.3969/j.issn.1001-9731.2026.11.010 | 发布日期：2026-11-30</descript
 DOI：10.3969/j.issn.1001-9731.2026.11.011 | 发布日期：2026-11-30</description>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
 <category>10.3969/j.issn.1001-9731.2026.11.011</category>
-</item>
-<item>
-<title>羧甲基纤维素/瓜尔胶复合水凝胶纤维的制备及其性能研究</title>
-<link>https://www.gncl.cn/CN/10.3969/j.issn.1001-9731.2026.11.012</link>
-<guid isPermaLink="true">https://www.gncl.cn/CN/10.3969/j.issn.1001-9731.2026.11.012</guid>
-<description>为解决纯羧甲基纤维素(CMC)水凝胶纤维力学性能不足、传统海藻酸钠共混改性提升有限的问题,研究以瓜尔胶(Guar)为改性材料、Cu2+为凝固浴交联剂,采用湿法纺丝制备了CMC/Guar复合水凝胶纤维,探究了瓜尔胶对复合纤维结构与性能的影响。结果表明,瓜尔胶与CMC通过氢键形成互穿网络,并与Cu2+交联协同提升网络致密性;当瓜尔胶添加量为10%时,纺丝原液流变性能最优,所得到的复合水凝胶纤维表面光滑,断裂强度达222.31 MPa、断裂伸长率为17.59%,较纯CMC纤维分别提升92.7%、212.4%;在蒸馏水和PBS溶液中兼具适度优良的吸液能力与结构稳定性,对大肠杆菌和金黄色葡萄球菌的抗菌率达99.99%以上且无细胞毒性。研究为天然多糖基水凝胶纤维的性能提升及其在生物医用敷料领域的应用提供了新路径。
-
-DOI：10.3969/j.issn.1001-9731.2026.11.012 | 发布日期：2026-11-30</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<category>10.3969/j.issn.1001-9731.2026.11.012</category>
 </item>
 <item>
 <title>多壁碳纳米管/碲化铋复合材料的制备及电磁波吸收性能研究</title>
@@ -296,6 +286,13 @@ DOI：10.3969/j.issn.1001-9731.2026.11.028 | 发布日期：2026-11-30</descript
 DOI：10.3969/j.issn.1001-9731.2026.11.029 | 发布日期：2026-11-30</description>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
 <category>10.3969/j.issn.1001-9731.2026.11.029</category>
+</item>
+<item>
+<title>（无标题）</title>
+<link>https://www.gncl.cn/CN/10.3969/j.issn.1001-9731.2026.11.012</link>
+<guid isPermaLink="true">https://www.gncl.cn/CN/10.3969/j.issn.1001-9731.2026.11.012</guid>
+<description></description>
+<pubDate>Fri, 25 Dec 2026 16:45:59 +0800</pubDate>
 </item>
 </channel>
 </rss>

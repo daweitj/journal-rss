@@ -5,7 +5,7 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 17:00:15 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 17:12:33 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Corrigendum to “Comprehensive metabolic programming by enzymatic nanovesicle for acute kidney injury therapy” [Sci. Bull. 71(13) (2026):3278–3282]</title>
@@ -19,17 +19,6 @@
 <category>10.1016/j.scib.2026.12.042</category>
 </item>
 <item>
-<title>Single-resonance coherent destruction of tunneling</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
-<description>
-
-作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yin Jun</dc:creator>
-<category>10.1016/j.scib.2026.12.006</category>
-</item>
-<item>
 <title>Intrinsic high-temperature-resistance aerospace fibers from structure to mission scenarios</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.019</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.019</guid>
@@ -39,6 +28,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhu Ziyuan</dc:creator>
 <category>10.1016/j.scib.2026.12.019</category>
+</item>
+<item>
+<title>Single-resonance coherent destruction of tunneling</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
+<description>
+
+作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yin Jun</dc:creator>
+<category>10.1016/j.scib.2026.12.006</category>
 </item>
 <item>
 <title>Outdoor-to-indoor transport modifies toxicity of outdoor-origin PM2.5 across urban China</title>
@@ -162,17 +162,6 @@
 <category>10.1016/j.scib.2026.12.048</category>
 </item>
 <item>
-<title>Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.028</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.028</guid>
-<description>
-
-作者：Chen Hong、Huang Jingjing、Zheng Su-Jun、Zhang Meng-Meng、Cai Jinmeng、Zang Shuang-Quan | DOI：10.1016/j.scib.2026.12.028 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chen Hong</dc:creator>
-<category>10.1016/j.scib.2026.12.028</category>
-</item>
-<item>
 <title>Tuning copper proximity through bridge bonds for high-energy Li-S batteries</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.053</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.053</guid>
@@ -182,6 +171,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Guo Kunhuang</dc:creator>
 <category>10.1016/j.scib.2026.12.053</category>
+</item>
+<item>
+<title>Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.028</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.028</guid>
+<description>
+
+作者：Chen Hong、Huang Jingjing、Zheng Su-Jun、Zhang Meng-Meng、Cai Jinmeng、Zang Shuang-Quan | DOI：10.1016/j.scib.2026.12.028 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Hong</dc:creator>
+<category>10.1016/j.scib.2026.12.028</category>
 </item>
 <item>
 <title>ROMO1 loss in cholinergic neurons induces mitochondrial ultrastructural damage and ALS-like neuromuscular degeneration</title>
@@ -217,15 +217,15 @@
 <category>10.1016/j.scib.2026.12.040</category>
 </item>
 <item>
-<title>Stability, not just crisis: a long-term view of climate and society</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.004</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.004</guid>
+<title>AI-powered earthquake detection uncovers hidden active faults spanning the eastern Qinghai-Xizang Plateau to North China</title>
+<link>https://doi.org/10.1016/j.scib.2026.05.042</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.05.042</guid>
 <description>
 
-作者：Lin Guangning、Yang Bao、Qin Chun、Wang Feng、Zhang Peng、Ljungqvist Fredrik Charpentier、Schneider Lea、Trouet Valerie | DOI：10.1016/j.scib.2026.12.004 | 类型：journal-article</description>
+作者：Wang Shiguang、Wang Weilai、Fang Lihua、Replumaz Anne、Hong Shunying、Wang Dun、Zheng Wenjun、Li Haibing | DOI：10.1016/j.scib.2026.05.042 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Lin Guangning</dc:creator>
-<category>10.1016/j.scib.2026.12.004</category>
+<dc:creator>Wang Shiguang</dc:creator>
+<category>10.1016/j.scib.2026.05.042</category>
 </item>
 <item>
 <title>MeCP2 stabilizes the glucocorticoid system in active chromatin regions</title>
@@ -239,15 +239,15 @@
 <category>10.1016/j.scib.2026.10.066</category>
 </item>
 <item>
-<title>AI-powered earthquake detection uncovers hidden active faults spanning the eastern Qinghai-Xizang Plateau to North China</title>
-<link>https://doi.org/10.1016/j.scib.2026.05.042</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.05.042</guid>
+<title>Stability, not just crisis: a long-term view of climate and society</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.004</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.004</guid>
 <description>
 
-作者：Wang Shiguang、Wang Weilai、Fang Lihua、Replumaz Anne、Hong Shunying、Wang Dun、Zheng Wenjun、Li Haibing | DOI：10.1016/j.scib.2026.05.042 | 类型：journal-article</description>
+作者：Lin Guangning、Yang Bao、Qin Chun、Wang Feng、Zhang Peng、Ljungqvist Fredrik Charpentier、Schneider Lea、Trouet Valerie | DOI：10.1016/j.scib.2026.12.004 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Shiguang</dc:creator>
-<category>10.1016/j.scib.2026.05.042</category>
+<dc:creator>Lin Guangning</dc:creator>
+<category>10.1016/j.scib.2026.12.004</category>
 </item>
 <item>
 <title>Gate-reconfigurable vertical photodetectors enabled by field-permeable carbon nanotube array electrodes</title>
@@ -316,6 +316,17 @@
 <category>10.1016/j.scib.2026.12.010</category>
 </item>
 <item>
+<title>Electroweak baryogenesis from collapsing domain walls</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.022</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.022</guid>
+<description>
+
+作者：Bai Yang、Lyu Kun-Feng、Zhao Yue | DOI：10.1016/j.scib.2026.12.022 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bai Yang</dc:creator>
+<category>10.1016/j.scib.2026.12.022</category>
+</item>
+<item>
 <title>Coordination engineering enables highly selective generation of carbonate radicals for enhanced Fenton-like reactions</title>
 <link>https://doi.org/10.1016/j.scib.2026.09.051</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.09.051</guid>
@@ -325,17 +336,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Huang Yuxiong</dc:creator>
 <category>10.1016/j.scib.2026.09.051</category>
-</item>
-<item>
-<title>Mosaic chromosomal alterations for colorectal cancer risk stratification in a large multicenter case-control study</title>
-<link>https://doi.org/10.1016/j.scib.2026.10.052</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.052</guid>
-<description>
-
-作者：Guo Jiayi、Cai Yimin、Shi Ke、Xu Li、Jiang Yuan、Zhang Ming、Lu Zequn、Ning Caibo | DOI：10.1016/j.scib.2026.10.052 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Guo Jiayi</dc:creator>
-<category>10.1016/j.scib.2026.10.052</category>
 </item>
 </channel>
 </rss>

@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 16:24:31 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 16:41:23 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Technical Advances in Multidimensional Electronic Spectroscopy and Microspectroscopy</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00414</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00414</guid>
+<description>Abstract Coherent multidimensional electronic spectroscopy is a powerful technique that can be used to study light-induced ultrafast phenomena in various types of quantum systems, involving electronically excited states. Using sequences of femtosecond laser pulses with controlled time delays and phases together with Fourier transform methods characterizes the nonlinear optical response of materials in gases, liquids, and solids. Here, we review technical advances in multidimensional electronic spectroscopy as well as microspectroscopy and provide a broad survey of experimental schemes that have been reported in the literature. After an introductory motivation and a short history of pioneering developments, we include an extensive tutorial on the basics of two-dimensional electronic spectroscopy (2DES). We subsequently explain methods within three categories characterized by their experimental observables: in coherent detection, optical signals are coherently emitted into a particular spatial direction; in action detection, incoherent optical signals such as fluorescence or other nonoptical observables are measured; and in microscopy, additional high spatial resolution is implemented. We also discuss challenges that are encountered in any of these techniques, such as sources for various artifacts. A section on advanced schemes introduces variations that can be added to the conventional 2DES. Finally, we speculate about the future directions of the field.
+
+作者：Brixner Tobias、Lüttig Julian、Müller Stefan、Hensen Matthias | DOI：10.1021/acs.chemrev.6c00414 | 类型：journal-article</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Brixner Tobias</dc:creator>
+<category>10.1021/acs.chemrev.6c00414</category>
+</item>
 <item>
 <title>Introduction: Metals in Biology</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c01181</link>
@@ -325,17 +336,6 @@
 <pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zdražil Lukáš</dc:creator>
 <category>10.1021/acs.chemrev.6c00408</category>
-</item>
-<item>
-<title>Manufacturing Halide Perovskite PV: Considerations To Enable Wide-Scale Deployment</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00252</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00252</guid>
-<description>Abstract Perovskite photovoltaic (PV) technologies have witnessed rapid progress during the past decade and are rapidly approaching the stage of commercialization. With small-area perovskite solar cells rapidly overtaking many conventional PV technology records, scaling and material stability have become roadblocks to commercialization. Wide-scale market adoption of perovskite-based PV technologies can only be achieved when key challenges for all three pillars of efficiency, scalability, and stability/reliability are successfully addressed. Although lab-scale material stability and performance are often measured in controlled laboratory settings, module-scale reliability must be demonstrated in real-world conditions. Here, we aim to provide a comprehensive review of the current challenges to commercialization as well as recent innovations and pathways to overcome these challenges. For recent material and processing innovations, we focus on solution-based approaches, but we also briefly discuss some vapor-based approaches. For reliability considerations, we review module packaging approaches, current state of real-world demonstrations, and efforts to field test modules. We also discuss economic considerations and potential next steps on remaining challenges toward commercialization of perovskite PV technologies.
-
-作者：Chen Lei、Liu Tianran、Wen Jin、Cordell Jacob J.、Owen-Bellini Michael、Schelhas Laura T.、Zhu Kai | DOI：10.1021/acs.chemrev.6c00252 | 类型：journal-article</description>
-<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chen Lei</dc:creator>
-<category>10.1021/acs.chemrev.6c00252</category>
 </item>
 </channel>
 </rss>
