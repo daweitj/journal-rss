@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 14:23:57 +0800</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 16:41:51 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -173,17 +173,6 @@
 <category>10.1007/s11432-025-5160-1</category>
 </item>
 <item>
-<title>T3Bench: benchmarking current progress in text-to-3D generation</title>
-<link>https://doi.org/10.1007/s11432-025-5103-5</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5103-5</guid>
-<description>Abstract Recent methods in text-to-3D leverage powerful pretrained models to produce high-quality 3D generations. Due to the open-ended nature of the task, most studies evaluate their results with subjective case studies and user experiments, thereby presenting a challenge in quantitatively addressing the question: How has current progress in text-to-3D gone so far? In this paper, we introduce T 3 Bench, a comprehensive text-to-3D benchmark containing diverse text prompts of three increasing complexity levels that are specially designed for 3D generation. For a holistic evaluation, we introduce two automatic metrics based on multi-view images produced by the 3D content to assess both its subjective quality and its text alignment. The quality metric combines multi-view text-image scores and regional convolution to detect quality and view inconsistency. The alignment metric uses multi-view captioning and GPT-4 evaluation to measure text-3D consistency. Through manual verification, we find that both metrics closely correlate with different dimensions of human judgments, demonstrating the reliability of this evaluation paradigm. The benchmarking results reveal performance differences among 13 prevalent text-to-3D methods developed over the past two years. Our analysis further highlights the common struggles for current methods on generating surroundings and multi-object scenes, as well as the bottleneck of leveraging 2D guidance for 3D generation. Code and all test prompts are pu
-
-作者：He Yuze、Bai Yushi、Lin Matthieu、Wen Kairui、Zhao Wang、Hu Yubin、Sheng Jenny、Yi Ran | DOI：10.1007/s11432-025-5103-5 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>He Yuze</dc:creator>
-<category>10.1007/s11432-025-5103-5</category>
-</item>
-<item>
 <title>VideoChat-R1: enhancing spatio-temporal perception via reinforcement fine-tuning</title>
 <link>https://doi.org/10.1007/s11432-025-5209-1</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5209-1</guid>
@@ -193,6 +182,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Li Xinhao</dc:creator>
 <category>10.1007/s11432-025-5209-1</category>
+</item>
+<item>
+<title>T3Bench: benchmarking current progress in text-to-3D generation</title>
+<link>https://doi.org/10.1007/s11432-025-5103-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-025-5103-5</guid>
+<description>Abstract Recent methods in text-to-3D leverage powerful pretrained models to produce high-quality 3D generations. Due to the open-ended nature of the task, most studies evaluate their results with subjective case studies and user experiments, thereby presenting a challenge in quantitatively addressing the question: How has current progress in text-to-3D gone so far? In this paper, we introduce T 3 Bench, a comprehensive text-to-3D benchmark containing diverse text prompts of three increasing complexity levels that are specially designed for 3D generation. For a holistic evaluation, we introduce two automatic metrics based on multi-view images produced by the 3D content to assess both its subjective quality and its text alignment. The quality metric combines multi-view text-image scores and regional convolution to detect quality and view inconsistency. The alignment metric uses multi-view captioning and GPT-4 evaluation to measure text-3D consistency. Through manual verification, we find that both metrics closely correlate with different dimensions of human judgments, demonstrating the reliability of this evaluation paradigm. The benchmarking results reveal performance differences among 13 prevalent text-to-3D methods developed over the past two years. Our analysis further highlights the common struggles for current methods on generating surroundings and multi-object scenes, as well as the bottleneck of leveraging 2D guidance for 3D generation. Code and all test prompts are pu
+
+作者：He Yuze、Bai Yushi、Lin Matthieu、Wen Kairui、Zhao Wang、Hu Yubin、Sheng Jenny、Yi Ran | DOI：10.1007/s11432-025-5103-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>He Yuze</dc:creator>
+<category>10.1007/s11432-025-5103-5</category>
 </item>
 <item>
 <title>Radio-frequency parameter optimization for massive MIMO transmitters: a Sinkhorn imputation approach</title>
