@@ -42,7 +42,7 @@ def get(url, tries=3, timeout=30):
 
 
 def clean(text):
-    """元信息里的上下标常被转义两次：Li/CF&lt;sub&gt;x&lt;/sub&gt; -> Li/CFx
+    """元信息里的上下标常被转义两次：Li/CF&lt;sub&gt;x&lt;/sub&gt; -&gt; Li/CFx
     剥标签不能补空格，否则会变成 'Li/CF x'"""
     if not text:
         return ""
@@ -140,7 +140,10 @@ def parse(url, date_fields):
             break
         except Exception:
             pass
-    return dict(title=title or "（无标题）", link=url, desc=desc, doi=doi,
+    if not title:
+        # 详情页尚未发布或被风控时可能抓到无标题空页，返回 None 让上层丢弃
+        return None
+    return dict(title=title, link=url, desc=desc, doi=doi,
                 authors=authors, raw_date=raw_date, dt=dt)
 
 
@@ -160,7 +163,7 @@ def build(items, name, site, out, limit, self_url=""):
     if self_url:
         buf.append(f'<atom:link href="{escape(self_url)}" rel="self" type="application/rss+xml"/>')
     for it in items[:limit]:
-        dt = it["dt"] or now
+        dt = it["dt"]  # 无真实发布日时不伪造当前时间，避免空条目被阅读器顶到最新
         tail = [f"作者：{'、'.join(it['authors'][:8])}{'等' if len(it['authors']) > 8 else ''}" if it["authors"] else "",
                 f"DOI：{it['doi']}" if it["doi"] else "",
                 f"发布日期：{it['raw_date']}" if it["raw_date"] else ""]
@@ -169,8 +172,9 @@ def build(items, name, site, out, limit, self_url=""):
                 f"<title>{escape(it['title'])}</title>",
                 f"<link>{escape(it['link'])}</link>",
                 f'<guid isPermaLink="true">{escape(it["link"])}</guid>',
-                f"<description>{body}</description>",
-                f"<pubDate>{dt.strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>"]
+                f"<description>{body}</description>"]
+        if dt:
+            buf.append(f"<pubDate>{dt.strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>")
         if it["authors"]:
             buf.append(f"<dc:creator>{escape(it['authors'][0])}</dc:creator>")
         if it["doi"]:
@@ -194,7 +198,7 @@ def main():
                     help="只保留最新一篇往前 N 天内的条目，0 表示不过滤")
     ap.add_argument("--sort-id", action="store_true",
                     help="按 URL 末尾数字倒序取最新（sitemap 的 lastmod 被批量刷新时用）")
-    ap.add_argument("--list-url", default="", help="列表页地址（无 sitemap 时使用；多个用英文逗号分隔）")
+    ap.add_argument("--list-url", default="", help="列表页地址（无 sitemap 时使用）")
     ap.add_argument("--link-pattern", default="", help="列表页里文章链接的正则，默认同 --article-pattern")
     ap.add_argument("--workers", type=int, default=4, help="并发抓取详情页的线程数")
     ap.add_argument("--prefetch", type=int, default=1,
@@ -218,13 +222,11 @@ def main():
     else:
         arts = collect(a.site, a.sitemap, a.article_pattern)
         print(f"候选文章 {len(arts)} 条，抓取前 {take} 篇…", file=sys.stderr)
-
     if a.sort_id:
         def _id(u):
             m = re.search(r"(\d+)(?:\.s?html)?$", u)
             return int(m.group(1)) if m else 0
         arts.sort(key=lambda t: _id(t[0]), reverse=True)
-
     def one(u):
         try:
             return parse(u, a.date_fields.split(","))
@@ -234,6 +236,10 @@ def main():
 
     with ThreadPoolExecutor(max_workers=max(1, a.workers)) as ex:
         items = [x for x in ex.map(one, [u for u, _ in arts[:take]]) if x]
+    # 丢弃空壳/占位条目（标题缺失、占位“（无标题）”或无链接），避免假条目被阅读器顶到最新
+    items = [x for x in items
+             if (x.get("title") or "").strip() and x["title"] != "（无标题）"
+             and (x.get("link") or "").strip()]
     # 按真实发布日排序（sitemap lastmod 可能是批量刷新时间，不能当发布时间）
     items.sort(key=lambda x: (x["dt"] or datetime.min.replace(tzinfo=TZ)), reverse=True)
     # sitemap lastmod 被批量重建时会把多年前的旧文顶到前排，按最新一篇为基准丢弃过旧条目
