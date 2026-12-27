@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Mathematics（ISSN 1674-7283）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 16:40:51 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 16:47:48 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Coordinate ring of the universal centralizer via Demazure operators</title>
@@ -30,17 +30,6 @@
 <category>10.1007/s11425-026-2712-9</category>
 </item>
 <item>
-<title>AI for mathematics: Progress, challenges, and prospects</title>
-<link>https://doi.org/10.1007/s11425-026-2645-5</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2645-5</guid>
-<description>
-
-作者：Ju Haocheng、Dong Bin | DOI：10.1007/s11425-026-2645-5 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Ju Haocheng</dc:creator>
-<category>10.1007/s11425-026-2645-5</category>
-</item>
-<item>
 <title>Twisted Deligne products of semisimple tensor categories</title>
 <link>https://doi.org/10.1007/s11425-026-2713-3</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2713-3</guid>
@@ -50,6 +39,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Etingof Pavel</dc:creator>
 <category>10.1007/s11425-026-2713-3</category>
+</item>
+<item>
+<title>AI for mathematics: Progress, challenges, and prospects</title>
+<link>https://doi.org/10.1007/s11425-026-2645-5</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11425-026-2645-5</guid>
+<description>
+
+作者：Ju Haocheng、Dong Bin | DOI：10.1007/s11425-026-2645-5 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ju Haocheng</dc:creator>
+<category>10.1007/s11425-026-2645-5</category>
 </item>
 <item>
 <title>Preface</title>

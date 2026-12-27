@@ -5,7 +5,7 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 16:42:09 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 16:50:55 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Corrigendum to “Comprehensive metabolic programming by enzymatic nanovesicle for acute kidney injury therapy” [Sci. Bull. 71(13) (2026):3278–3282]</title>
@@ -107,17 +107,6 @@
 <category>10.1016/j.scib.2026.12.017</category>
 </item>
 <item>
-<title>A self-adaptive molecular-bridging cathode binder with mediated catalysis and enhanced Li+ transport enabling solid-state Li-S batteries</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.007</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.007</guid>
-<description>
-
-作者：Zhang Yifan、Wang Wenqiang、Ye Mingjie、Ding Chao、Jia Zhichao、Wang Gengchao、Li Chunzhong | DOI：10.1016/j.scib.2026.12.007 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Yifan</dc:creator>
-<category>10.1016/j.scib.2026.12.007</category>
-</item>
-<item>
 <title>IL-8–CXCR signaling mediates the protumorigenic functions of inflammation-induced intermediate basal cells and promotes antiandrogen resistance in prostate cancer</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.005</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.005</guid>
@@ -127,6 +116,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhang Xiaoyu</dc:creator>
 <category>10.1016/j.scib.2026.12.005</category>
+</item>
+<item>
+<title>A self-adaptive molecular-bridging cathode binder with mediated catalysis and enhanced Li+ transport enabling solid-state Li-S batteries</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.007</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.007</guid>
+<description>
+
+作者：Zhang Yifan、Wang Wenqiang、Ye Mingjie、Ding Chao、Jia Zhichao、Wang Gengchao、Li Chunzhong | DOI：10.1016/j.scib.2026.12.007 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang Yifan</dc:creator>
+<category>10.1016/j.scib.2026.12.007</category>
 </item>
 <item>
 <title>Endothelial BACE1 impairs insulin signaling to drive cerebral small vessel disease and stroke</title>
@@ -162,17 +162,6 @@
 <category>10.1016/j.scib.2026.12.048</category>
 </item>
 <item>
-<title>Tuning copper proximity through bridge bonds for high-energy Li-S batteries</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.053</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.053</guid>
-<description>
-
-作者：Guo Kunhuang、Ye Chao | DOI：10.1016/j.scib.2026.12.053 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Guo Kunhuang</dc:creator>
-<category>10.1016/j.scib.2026.12.053</category>
-</item>
-<item>
 <title>Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.028</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.028</guid>
@@ -182,6 +171,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Chen Hong</dc:creator>
 <category>10.1016/j.scib.2026.12.028</category>
+</item>
+<item>
+<title>Tuning copper proximity through bridge bonds for high-energy Li-S batteries</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.053</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.053</guid>
+<description>
+
+作者：Guo Kunhuang、Ye Chao | DOI：10.1016/j.scib.2026.12.053 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Guo Kunhuang</dc:creator>
+<category>10.1016/j.scib.2026.12.053</category>
 </item>
 <item>
 <title>ROMO1 loss in cholinergic neurons induces mitochondrial ultrastructural damage and ALS-like neuromuscular degeneration</title>
