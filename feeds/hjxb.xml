@@ -5,7 +5,7 @@
 <link>https://hjxb.hwi.com.cn</link>
 <description>焊接学报 最新发布内容（标题、作者、摘要、DOI），由列表页与文章页元信息生成。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 16:39:18 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:54:35 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>激光能量对L-CMT + P复合增材制造双相不锈钢成形及组织和性能的影响</title>
@@ -19,70 +19,59 @@
 <category>10.12073/j.hjxb.20251223003</category>
 </item>
 <item>
-<title>金属超声波焊接分子动力学模拟研究进展</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260117001</guid>
-<description>超声波焊接技术具有过程短、接头力学性能好等优点，且具有绿色节能、环境友好的特性，目前在新能源车身及动力锂电池组和电气连接上得到广泛应用.然而，目前对于超声波机理的认识仍停留在宏观层面，对于界面上纳米尺寸的冶金机理认识有限.而分子动力学模拟能够在原子或分子层面直观呈现超声波焊接过程中材料相互作用及结构变化，不仅能够预测不同工艺参数对焊接质量的影响，还能帮助深入理解超声波焊接形成机制.文中对超声波焊接分子动力学模拟研究进行了全面综述，涵盖了国内外学者的最新进展，深入探讨了超声波焊接在原子或分子层面的应用范围和存在的理论问题，还提出了具体的焊接质量优化策略.在展望部分，围绕人工智能的应用、边界条件及势函数、建模方法和试验验证，提出了未来研究方向，为提升超声波焊接性能和效率、推动该技术的推广应用提供了理论支撑.
+<title>水导激光切割GH4169高温合金薄板工艺特性分析</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260526002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260526002</guid>
+<description>针对镍基高温合金GH4169在高精度加工过程中易产生热影响区、重铸层及微裂纹等难题，深入开展了水导激光切割GH4169的工艺特性与机制研究.通过系统设计单因素及多因素试验，深入分析了激光功率、扫描速度和喷嘴直径对材料去除率(material removal rate，MRR)与切缝表面粗糙度的影响规律.研究结果表明，激光功率是影响材料去除率的主导因素，而扫描速度对表面粗糙度起决定性作用.试验采用70 μm喷嘴直径，40 W功率和5 mm/s扫描速度，获得了高去除率与低粗糙度协同的优选工艺窗口.通过SEM与EDS分析，揭示了切口形貌的形成机理，发现水导激光的极速冷热交替作用导致切面呈现规律的“平整−凸起”形貌，且凸起区域因Nb元素偏析与瞬时热应力易诱发微裂纹，而底部出口处则易发生氧化.为优化高温合金水导激光加工工艺、提升表面完整性提供了坚实的理论依据与数据支撑.
 
-作者：李欢、李源 | DOI：10.12073/j.hjxb.20260117001</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>李欢</dc:creator>
-<category>10.12073/j.hjxb.20260117001</category>
+作者：杨萌、孙谦、徐富家、韩东宇、朱本正、邹吉鹏 | DOI：10.12073/j.hjxb.20260526002</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>杨萌</dc:creator>
+<category>10.12073/j.hjxb.20260526002</category>
 </item>
 <item>
-<title>曲面电子装联的激光软钎焊机器人轨迹生成</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260121001</guid>
-<description>曲面电子装联广泛应用于飞行器智能蒙皮、电子皮肤及可穿戴器件等领域，但曲面多焊点机器人激光软钎焊过程中存在焊点空间分布离散、局部法向变化显著、末端姿态随动困难及连续作业节拍波动等问题.针对上述问题，文中构建面向曲面电子装联的机器人激光软钎焊系统，提出曲面焊点位姿获取与轨迹时间协同优化方法.结合RGB-D(red-green-blue plus depth)视觉、手眼标定及点云几何分析，实现曲面焊点三维位置获取、局部表面法向估计及激光器姿态构造；通过轨迹光顺、姿态连续插值及时间参数化，实现曲面多焊点连续焊接轨迹生成与速度规划.以无人机机翼蒙皮样件开展焊接试验，结果表明，所提方法能够稳定完成曲面多焊点连续激光软钎焊任务，实现焊点位姿准确获取和机器人平稳运动.轨迹时间协同优化后，测试段执行时间由116.078 s降至77.744 s，效率提升约33%；速度标准差由0.017 34 m/s降至0.002 23 m/s.焊点铺展充分、成形均匀，无明显连锡与飞溅现象，验证了文中方法在曲面电子装联机器人激光软钎焊场景中的有效性与工程适用性.
+<title>基于线控柔性焊枪的冗余焊接机器人系统轨迹规划方法</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260327002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260327002</guid>
+<description>针对受限空间复杂焊缝智能化焊接过程中工业机器人灵巧性不足的问题，设计并研制了一种双万向节6线驱动4自由度柔性焊枪，并与工业机器人组成冗余焊接机器人系统，提出了面向该系统的轨迹规划方法. 完成了线控柔性焊枪设计，构建了冗余焊接机器人系统正运动学模型，并建立了柔性焊枪关节空间与驱动空间之间的映射关系. 针对轨迹规划中的位姿约束、避障约束及运动平滑性要求，采用结合非线性约束优化和最短路径搜索的轨迹生成方法，实现了关节运动轨迹的近似求解；结合线控柔性焊枪关节控制需求，对关节加速度进行优化，获得最终关节轨迹. 以管板环形焊缝为例进行仿真与实际焊接实验，结果表明，提出的轨迹规划算法可在多重约束条件下求解运动轨迹，最大绝对位置误差1.27 mm，最大绝对姿态误差5.86°，能满足受限空间下柔性机器人焊接应用需求.
 
-作者：李健轲、曹鹏彬、张聪、张立钊、王志向、肖伟 | DOI：10.12073/j.hjxb.20260121001</description>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>李健轲</dc:creator>
-<category>10.12073/j.hjxb.20260121001</category>
+作者：严志鹏、张与非、钟文琦、王晓宇、倪中华、李永哲 | DOI：10.12073/j.hjxb.20260327002</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>严志鹏</dc:creator>
+<category>10.12073/j.hjxb.20260327002</category>
 </item>
 <item>
-<title>铝合金电沉积焊接低温固相连接新方法</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260302001</guid>
-<description>面向集成电路封装中铝合金结构件对低热损伤、超薄板可靠连接的迫切需求，基于电化学原理提出了电沉积焊低温固相连接新方法，通过在铝合金待连接界面驱动铜离子定向还原与沉积，实现了厚度为500 μm的6061-T6铝合金低温固相焊接.研究了坡口角度分别为45°与70°，水浴温度分别为20 ℃、30 ℃、40 ℃和50 ℃对接头成形的影响，并重点分析了20 ℃、30 ℃和40 ℃下接头的微观组织及力学性能.结果表明，电化学毛化预处理在待连接区域表面形成了纳米多孔氧化层，通过界面互锁效应提升了铜沉积区与铝母材的结合强度.70°坡口角度和30 ℃水浴温度下获得了无缺陷优质接头，焊缝区域由平均晶粒尺寸为0.71 ± 0.29 μm的细晶铜组织构成，并通过多孔氧化层与母材形成优异界面，铜沉积区平均硬度为195 HV，接头抗拉强度达到219 ± 3 MPa.实现了超薄板铝合金低温可靠连接，有利于实现集成电路轻量化基板的可靠连接.
+<title>P92钢焊接接头蠕变微观组织演化及IV型裂纹形成机制</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260520001</guid>
+<description>针对P92钢焊接接头易发生IV型蠕变开裂的问题，以在605 ℃、25 MPa条件下服役70 000 h的P92钢主蒸汽管道为母材制备焊接接头，在650 ℃、55 MPa条件下开展分阶段蠕变试验，结合扫描电镜、电子背散射衍射及显微硬度测试，研究热影响区组织演化与蠕变损伤.结果表明：接头断裂寿命为7548 h，断裂发生于细晶热影响区(fine-grained heat-affected zone FGHAZ).该区蠕变孔洞在蠕变断裂时间的30%-40%阶段明显增多，蠕变断裂时间的50%开始聚合，随后形成孔洞链和微裂纹，蠕变断裂时间的80%-100%阶段聚合尤为严重.细晶区Laves相平均尺寸由297.56 nm增至352.55 nm，面积分数由0.793%增至1.20%；断裂时平均硬度降至约148 HV，为各区域最低.电子背散射衍射结果表明，细晶区相较于粗晶区发生更明显的回复与再结晶，几何必需位错密度较低.晶界析出相粗化及回复以及再结晶引起的局部软化共同促进孔洞形核、增殖和聚合，最终形成IV型蠕变裂纹.
 
-作者：王祎然、谢聿铭、孟祥晨、黄永宪 | DOI：10.12073/j.hjxb.20260302001</description>
-<pubDate>Fri, 20 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>王祎然</dc:creator>
-<category>10.12073/j.hjxb.20260302001</category>
+作者：车畅、赵玉隆、于建明、高凯、向勇、廖晓炜 | DOI：10.12073/j.hjxb.20260520001</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>车畅</dc:creator>
+<category>10.12073/j.hjxb.20260520001</category>
 </item>
 <item>
-<title>梯度结晶度导能筋对CF/PEEK超声波焊边缘效应的调控机制</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260615002</guid>
-<description>针对碳纤维增强热塑性复合材料超声波焊中的边缘过焊现象(即边缘效应)，以碳纤维增强聚醚醚酮(carbon fiber-reinforced polyetheretherketone, CF/PEEK)为对象，提出一种梯度结晶度导能筋(crystallinity-gradient energy director, CG-ED)界面调控方法.通过选区热处理构建边缘无定形区(non-crystalline region, NCR)和中心结晶区(crystalline region, CR)协同分布的CG-ED，研究NCR宽度d对焊接过程和接头质量的影响.结果表明，NCR宽度对边缘效应调控具有明显影响，当d = 2 mm时，NCR对边缘效应形成匹配补偿，中心结晶区维持主体焊点稳定，接头搭接抗剪强度最高，达到34.7 MPa；d = 1 mm时补偿不足，边缘孔洞缺陷仍较明显；d = 3 mm和4 mm时补偿过度，导致流动失稳和缺陷富集.CG-ED将结晶度空间调控引入ED设计，为改善CF/PEEK超声波焊质量均匀性提供了新思路.
+<title>面向复杂曲面构件的电弧增材制造方法</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260223001</guid>
+<description>为解决承载曲面与附生薄壁结构共存的复杂曲面构件在电弧增材制造(wire arc additive manufacturing，WAAM)中区域几何差异大、姿态变化剧烈和连续成形稳定性不足的问题，提出一种分区路径规划与双轴变位机协同的制造方法.依据各区域曲率和材料沉积方向，采用差异化切片与路径规划策略，以改善路径连续性与层间沉积稳定性.在此基础上，利用离散焊道路径的空间几何关系，确定双轴变位机协同下的沉积姿态演化规律，实现沉积姿态的连续调节；同时结合工艺约束生成对应的沉积控制指令，以球面基底-薄壁叶片复合结构为试验对象开展沉积试验.结果表明，构件可在无人工干预下连续成形，未发生路径中断、碰撞或明显层间错位.球面基底上端直径与叶片长度的相对误差分别为1.0%和4.2%，均处于结合设备工艺参数、制造环境及后续加工处理需求所预设的近净成形阶段允许偏差范围内，所提方法具备复杂曲面复合构件WAAM成形的工程可行性.
 
-作者：杨苑铎、王禹尧、王柯皓、敖三三、李洋 | DOI：10.12073/j.hjxb.20260615002</description>
-<pubDate>Sat, 14 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>杨苑铎</dc:creator>
-<category>10.12073/j.hjxb.20260615002</category>
+作者：王志丹、王学武、苏明都、孙浩 | DOI：10.12073/j.hjxb.20260223001</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>王志丹</dc:creator>
+<category>10.12073/j.hjxb.20260223001</category>
 </item>
 <item>
-<title>基于逆运动学的双臂类人焊接机器人</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260306002</guid>
-<description>为克服传统单臂焊接机器人在复杂姿态与多变轨迹作业适应能力方面的局限性，文中提出一种双臂类人焊接机器人系统.该系统能够执行类似焊工的操作，其左臂用于递送焊丝、右臂执行焊接操作；采用基于逆运动学的控制策略实现拟人化运动，防止因极端关节构型引起的碰撞；根据人工输入的焊缝起止位置与预设工具姿态，提出基于阻尼最小二乘的关节构型方法，并生成双臂运动轨迹.在固定工件及预设工艺参数条件下，开展304不锈钢平焊、对接焊和补片焊试验，以及Q355钢平焊试验.试验验证了所构建系统执行预设轨迹下双臂协同钨极惰性气体保护焊(tungsten inert gas welding，TIG)焊接任务的可行性，结果表明，在所列12组目标位姿下，逆运动学求解的平均位置残差范数为0.091 mm.为使用类人焊接机器人推进焊接智能化提供可借鉴的科学方法和技术途径.
+<title>摇动电弧窄间隙焊炬位置的被动视觉检测方法</title>
+<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</link>
+<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260703002</guid>
+<description>针对窄间隙焊接烟尘、弧光及飞溅等干扰引起焊接图像灰度分布不均，进而导致焊炬位置检测精度降低的问题，提出一种基于RANSAC双极性梯度极值(RANSAC bipolar gradient extrema, RANSAC-BGE)的焊丝图像分割与焊炬位置检测方法.该方法建立电弧位于坡口侧壁或中心的图像采集机制，研究焊丝ROI(region of interest)窗口尺寸对焊丝中心位置检测精度的影响规律，通过双极性梯度极值提取与双重极值过滤剔除由焊接干扰引起的异常边缘点，并基于RANSAC重构焊丝边缘以检测焊炬位置.窄间隙焊接试验结果表明，RANSAC-BGE方法检测焊炬位置的标准差为0.058 mm，优于常规阈值方法，检测值极差为0.345 mm，小于0.35 mm.所提方法有效克服了常规阈值分割方法在焊丝图像分割中的局限性，为窄间隙焊缝偏差的精确检测与智能跟踪控制提供了技术支撑.
 
-作者：王振民、刘媛、迟鹏、廖海鹏、蒋振楠、吴祥淼、张芩 | DOI：10.12073/j.hjxb.20260306002</description>
-<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>王振民</dc:creator>
-<category>10.12073/j.hjxb.20260306002</category>
-</item>
-<item>
-<title>增强数据驱动的激光-电弧复合焊工艺参数多目标优化</title>
-<link>https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</link>
-<guid isPermaLink="true">https://hjxb.hwi.com.cn/hjxb/article/doi/10.12073/j.hjxb.20260311001</guid>
-<description>针对小样本条件下船用薄钢板激光-电弧复合焊(laser-arc hybrid welding, LAHW)工艺参数优化效果不理想的问题，提出增强数据驱动的LAHW工艺参数多目标优化方法.基于正交试验获取必要的试验数据，以焊接速度、光丝间距、激光功率和送丝速度为优化变量，将焊接最大残余应力和变形角度作为优化目标.为建立工艺参数到优化目标的准确映射，引入基于多目标子堆栈策略的多模型集成(multi objective sub-stacking strategy-based multi-model ensemble, MOSSMME)预测方法，并通过生成对抗网络(generative adversarial networks, GANs)对原始数据进行增强，以提高预测模型的泛化性能.在此基础上，采用第二代非支配排序遗传算法(non-dominated sorting genetic algorithm-Ⅱ, NSGA-Ⅱ)对该多目标优化问题进行求解.最后，开展相关LAHW试验验证.结果表明，所提出的MOSSMME与GANs相结合的预测方法有效提高了小样本条件下的预测精度和鲁棒性，优化结果与试验的平均误差仅为3.72%，证明了所提增强数据驱动的多目标优化方法的可行性，对焊接工艺参数优化具有重要的借鉴价值.
-
-作者：商港、徐立云、梁靖、李祖发、何汉武、龚超、陶然 | DOI：10.12073/j.hjxb.20260311001</description>
-<pubDate>Thu, 29 Oct 2026 00:00:00 +0800</pubDate>
-<dc:creator>商港</dc:creator>
-<category>10.12073/j.hjxb.20260311001</category>
+作者：吴坤宇、苏娜、王加友 | DOI：10.12073/j.hjxb.20260703002</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>吴坤宇</dc:creator>
+<category>10.12073/j.hjxb.20260703002</category>
 </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
 <link>https://lhjywlfc.mat-test.com/</link>
 <description>理化检验-物理分册 最新论文（标题、作者、关键词、摘要），由编辑部官方条目 + 文章页元信息整理</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 16:46:50 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 15:59:12 +0800</lastBuildDate>
 <ttl>720</ttl>
 <item>
 <title>核电厂SEC泵A2-70不锈钢螺柱断裂原因</title>
@@ -27,7 +27,7 @@
 <description>作者：刘君、徐科、张舟永
 出处：62卷12期
 关键词：07Cr17Ni7Al钢, 弹簧, 微动磨损, 疲劳断裂, 止回阀,
-Liu Jun, Xu Ke, Zhang Zhouyong</description>
+某核电站在例行解体检查中，发现其安注泵小流量止回阀辅助弹簧端部发生断裂。采用宏观观察、化学成分分析、金相检验、扫描电镜与能谱分析、硬度测试等方法对弹簧断裂的原因进行分析。结果表明：弹簧端圈与有效工作圈接触区域长期发生微动磨损，导致表面萌生疲劳裂纹；同时材料内存在大尺寸氮化铝夹杂物，在服役交变应力作用下，裂纹沿最大拉应力方向持续扩展，最终造成弹簧断裂。</description>
 </item>
 <item>
 <title>堆芯出口区域热电偶安装位置对温度测量结果的影响</title>
@@ -38,7 +38,7 @@ Liu Jun, Xu Ke, Zhang Zhouyong</description>
 <description>作者：田广政、沙洪伟、李广锋、赵云龙、陈晋市、杨仔韩
 出处：62卷12期
 关键词：堆芯出口, 温度脉动, 冷热流体, 数值模拟, 热电偶,
-Tian Guangzheng, Sha Hongwei, Li Guangfeng, Zhao Yunlong, Chen Jinshi, Yang Zihan</description>
+Sha Hongwei, Tian Guangzheng, Li Guangfeng, Zhao Yunlong, Chen Jinshi, Yang Zihan</description>
 </item>
 <item>
 <title>核电厂核岛某系统板式换热器密封垫片寿命评估</title>
@@ -48,8 +48,7 @@ Tian Guangzheng, Sha Hongwei, Li Guangfeng, Zhao Yunlong, Chen Jinshi, Yang Ziha
 <dc:creator>韩传伟, 陆靖秋, 薛春旭, 王文奎, 朱雅洁</dc:creator>
 <description>作者：韩传伟、陆靖秋、薛春旭、王文奎、朱雅洁
 出处：62卷12期
-关键词：板式换热器, 密封垫片, 辐照老化, 硼酸水溶液, 寿命评估,
-Han Chuanwei, Lu Jingqiu, Xue Chunxu, Wang Wenkui, Zhu Yajie</description>
+关键词：板式换热器, 密封垫片, 辐照老化, 硼酸水溶液, 寿命评估,</description>
 </item>
 <item>
 <title>喷砂处理对316不锈钢管件耐应力腐蚀和耐点蚀性能的影响</title>
@@ -59,8 +58,7 @@ Han Chuanwei, Lu Jingqiu, Xue Chunxu, Wang Wenkui, Zhu Yajie</description>
 <dc:creator>廖雪波, 张度宝, 李汭, 刘会强, 蒲晶菁, 高超</dc:creator>
 <description>作者：廖雪波、张度宝、李汭、刘会强、蒲晶菁、高超
 出处：62卷12期
-关键词：应力腐蚀, 残余应力, 点蚀, 电化学, 腐蚀速率,
-Liao Xuebo, Zhang Dubao, Li Rui, Liu Huiqiang, Pu Jingjing, Gao Chao</description>
+关键词：应力腐蚀, 残余应力, 点蚀, 电化学, 腐蚀速率,</description>
 </item>
 <item>
 <title>超高强低温钢连续冷却对显微组织及力学性能的影响</title>
@@ -70,8 +68,7 @@ Liao Xuebo, Zhang Dubao, Li Rui, Liu Huiqiang, Pu Jingjing, Gao Chao</descriptio
 <dc:creator>袁慧, 黄磊, 杜林, 赵宝纯, 亢德华, 孙绍广</dc:creator>
 <description>作者：袁慧、黄磊、杜林、赵宝纯、亢德华、孙绍广
 出处：62卷12期
-关键词：超高强低温钢, 连续冷却转变, 冷却速率, 显微组织, 力学性能,
-Yuan Hui, Huang Lei, Du Lin, Zhao Baochun, Kang Dehua, Sun Shaoguang</description>
+关键词：超高强低温钢, 连续冷却转变, 冷却速率, 显微组织, 力学性能,</description>
 </item>
 <item>
 <title>热轧带肋钢筋质量偏差的不确定度评定</title>
@@ -81,8 +78,7 @@ Yuan Hui, Huang Lei, Du Lin, Zhao Baochun, Kang Dehua, Sun Shaoguang</descriptio
 <dc:creator>李榛, 成亚维</dc:creator>
 <description>作者：李榛、成亚维
 出处：62卷12期
-关键词：热轧带肋钢筋, 质量偏差, 不确定度评定, 误判风险, 质量评价,
-Li Zhen, Cheng Yawei</description>
+关键词：热轧带肋钢筋, 质量偏差, 不确定度评定, 误判风险, 质量评价,</description>
 </item>
 <item>
 <title>航空发动机镍基蜂窝烧结体金相试样制备技术</title>
@@ -92,8 +88,7 @@ Li Zhen, Cheng Yawei</description>
 <dc:creator>程涛涛, 蒋家有于, 陈鹏</dc:creator>
 <description>作者：程涛涛、蒋家有于、陈鹏
 出处：62卷12期
-关键词：蜂窝烧结体, 金相试样制备, 结构完整性, 异常组织, 孔洞,
-Cheng Taotao, Jiang Jiayouyu, Chen Peng</description>
+关键词：蜂窝烧结体, 金相试样制备, 结构完整性, 异常组织, 孔洞,</description>
 </item>
 <item>
 <title>1Cr11Co3W3NiMoVNbNB钢螺栓高温服役性能预测及热力学模拟</title>
@@ -103,80 +98,70 @@ Cheng Taotao, Jiang Jiayouyu, Chen Peng</description>
 <dc:creator>王鹏, 周浩, 白建强, 图嘎, 许征兵, 董树青, 王庆峰</dc:creator>
 <description>作者：王鹏、周浩、白建强、图嘎、许征兵、董树青、王庆峰
 出处：62卷12期
-关键词：1Cr11Co3W3NiMoVNbNB钢, 热物理性能, 高温力学性能, 析出相, 疲劳寿命,
-Wang Peng, Zhou Hao, Bai Jianqiang, Tu Ga, Xu Zhengbing, Dong Shuqing, Wang Qingfeng</description>
+关键词：1Cr11Co3W3NiMoVNbNB钢, 热物理性能, 高温力学性能, 析出相, 疲劳寿命,</description>
 </item>
 <item>
 <title>新能源汽车用SPFH590高强钢轴向疲劳性能不确定度评定</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250091</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250091</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Pang Decai, Ma Li, Yu Jiayao, Huang Lei, Xu Lei, Sun Shaoguang, Zhong Lili</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>碳纤维增强聚合物开孔压缩测试标准</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250086</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250086</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Wang Junyan, Sun Lin, Kan Xiaoyang, Wang Huanqi</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>3Cr钢耐腐蚀油套管开裂原因</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250203</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250203</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Yuan Qin, Gu Dawei, Li Yingxiong, Wang Shanbao</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>低碳钢法兰锻件氢致开裂原因</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl260004</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl260004</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Zheng Zhiwei, Chen Xin, Niu Wei, Zheng Cheng, Yin Rui</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>输气管道连接焊缝开裂原因</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250294</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250294</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-An Zhenyu, Liu Yongfei</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>高颈法兰与管道焊接接头断裂原因</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250073</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250073</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Jia Yani, Wang Zhiqiang</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>某凝结水-循环水全焊接板式换热器开裂原因</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250204</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250204</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Qiao Xu, Xia Xiaoyu, Qiu Chenlong, Luan Huibao, Su Wenxian</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>风力发电机偏航驱动下箱体开裂原因</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250081</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl250081</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Li Xuwang, Huang Chengyan, Fan Huan, Jin Ziwen, Li Guifang, Wei Yufeng</description>
+<description>出处：62卷12期</description>
 </item>
 <item>
 <title>承压类特种设备焊接工艺组合与分项评定</title>
 <link>https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl260170</link>
 <guid isPermaLink="true">https://lhjywlfc.mat-test.com/article/doi/10.11973/lhjy-wl260170</guid>
 <pubDate>Thu, 01 Jan 2026 00:00:00 +0800</pubDate>
-<description>出处：62卷12期
-Zhang Bo</description>
+<description>出处：62卷12期</description>
 </item>
 </channel>
 </rss>
