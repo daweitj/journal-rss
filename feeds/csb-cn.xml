@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>科学通报（ISSN 0023-074X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 16:03:52 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:55:18 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Cross-empowerment and boundary-breaking symbiosis: advancing theoretical innovation and technology translation of traditional Chinese medicine</title>
@@ -294,17 +294,6 @@
 <category>10.1360/csb-2026-1760</category>
 </item>
 <item>
-<title>External-field coupling effects in altermagnets</title>
-<link>https://doi.org/10.1360/csb-2026-1431</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1431</guid>
-<description>
-
-作者：Huang Qiu-Shi、Yao Yugui、Yu Zhiming、Cui Chaoxi | DOI：10.1360/csb-2026-1431 | 类型：journal-article</description>
-<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Huang Qiu-Shi</dc:creator>
-<category>10.1360/csb-2026-1431</category>
-</item>
-<item>
 <title>The Succinate-&amp;alpha;-Ketoglutarate Axis Rewires Hematopoietic Stem Cell Fate and Offers New Therapeutic Clues for MDS</title>
 <link>https://doi.org/10.1360/csb-2026-1035</link>
 <guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1035</guid>
@@ -314,6 +303,17 @@
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhang Lingling</dc:creator>
 <category>10.1360/csb-2026-1035</category>
+</item>
+<item>
+<title>External-field coupling effects in altermagnets</title>
+<link>https://doi.org/10.1360/csb-2026-1431</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1431</guid>
+<description>
+
+作者：Huang Qiu-Shi、Yao Yugui、Yu Zhiming、Cui Chaoxi | DOI：10.1360/csb-2026-1431 | 类型：journal-article</description>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Huang Qiu-Shi</dc:creator>
+<category>10.1360/csb-2026-1431</category>
 </item>
 <item>
 <title>Photothermal Excitation and Thermoreflectance Detection for Micro- and Nanoscale Thermophysical Property Measurements: Principles, Methods, and Recent Advances</title>
@@ -327,15 +327,15 @@
 <category>10.1360/csb-2026-1467</category>
 </item>
 <item>
-<title>Analysis of Patent-Based Antibody Drugs for Alzheimer's Disease</title>
-<link>https://doi.org/10.1360/csb-2026-1043</link>
-<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1043</guid>
+<title>Sixty Years of A Seed&amp;mdash;&amp;mdash;On the 60th anniversary of the publication of the distinguished scientist Yuan Longping&amp;rsquo;s &amp;lt;italic&amp;gt;Male&amp;lt;/italic&amp;gt; &amp;lt;italic&amp;gt;Sterility&amp;lt;/italic&amp;gt; &amp;lt;italic&amp;gt;in&amp;lt;/italic&amp;gt; &amp;lt;italic&amp;gt;Rice&amp;lt;/italic&amp;gt; and upon the release of this special section</title>
+<link>https://doi.org/10.1360/csb-2026-1906</link>
+<guid isPermaLink="true">https://doi.org/10.1360/csb-2026-1906</guid>
 <description>
 
-作者：Gao Ge、Gao Hailiang、Geng Kunkun、Fu Cong | DOI：10.1360/csb-2026-1043 | 类型：journal-article</description>
+作者：Gao George Fu | DOI：10.1360/csb-2026-1906 | 类型：journal-article</description>
 <pubDate>Sun, 01 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Gao Ge</dc:creator>
-<category>10.1360/csb-2026-1043</category>
+<dc:creator>Gao George Fu</dc:creator>
+<category>10.1360/csb-2026-1906</category>
 </item>
 </channel>
 </rss>

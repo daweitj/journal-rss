@@ -5,7 +5,7 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 16:02:48 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 17:55:07 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Corrigendum to “Comprehensive metabolic programming by enzymatic nanovesicle for acute kidney injury therapy” [Sci. Bull. 71(13) (2026):3278–3282]</title>
@@ -195,17 +195,6 @@
 <category>10.1016/j.scib.2026.08.063</category>
 </item>
 <item>
-<title>AI-driven synthesis route prediction and design for inorganic crystalline materials: past, present, and future</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.003</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.003</guid>
-<description>
-
-作者：Liu Chang、Gao Ze-Feng、Han Xiao-Qi、Lu Zhong-Yi | DOI：10.1016/j.scib.2026.12.003 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Chang</dc:creator>
-<category>10.1016/j.scib.2026.12.003</category>
-</item>
-<item>
 <title>A traceless borane bridges asymmetric B–H insertion and [3,3]-sigmatropic rearrangement</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.040</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.040</guid>
@@ -215,6 +204,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Yang Zhi-Ying</dc:creator>
 <category>10.1016/j.scib.2026.12.040</category>
+</item>
+<item>
+<title>AI-driven synthesis route prediction and design for inorganic crystalline materials: past, present, and future</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.003</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.003</guid>
+<description>
+
+作者：Liu Chang、Gao Ze-Feng、Han Xiao-Qi、Lu Zhong-Yi | DOI：10.1016/j.scib.2026.12.003 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Liu Chang</dc:creator>
+<category>10.1016/j.scib.2026.12.003</category>
 </item>
 <item>
 <title>AI-powered earthquake detection uncovers hidden active faults spanning the eastern Qinghai-Xizang Plateau to North China</title>
@@ -261,17 +261,6 @@
 <category>10.1016/j.scib.2026.12.029</category>
 </item>
 <item>
-<title>Multiscale molecular engineering of a thermogelling polymer integrating quantum mechanics, polymer chemistry and artificial intelligence</title>
-<link>https://doi.org/10.1016/j.scib.2026.08.067</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.08.067</guid>
-<description>
-
-作者：Sun Tao、Rao Weihan、Li Junyi、Li Lingxi、Wei Yiman、Cui Shuquan、Li Wenqian、Zhang Yanshuang | DOI：10.1016/j.scib.2026.08.067 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Sun Tao</dc:creator>
-<category>10.1016/j.scib.2026.08.067</category>
-</item>
-<item>
 <title>Exploiting nano-deliquescence for ambient dry welding of gold nanostructures</title>
 <link>https://doi.org/10.1016/j.scib.2026.10.044</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.044</guid>
@@ -281,6 +270,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Peng Xudong</dc:creator>
 <category>10.1016/j.scib.2026.10.044</category>
+</item>
+<item>
+<title>Multiscale molecular engineering of a thermogelling polymer integrating quantum mechanics, polymer chemistry and artificial intelligence</title>
+<link>https://doi.org/10.1016/j.scib.2026.08.067</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.08.067</guid>
+<description>
+
+作者：Sun Tao、Rao Weihan、Li Junyi、Li Lingxi、Wei Yiman、Cui Shuquan、Li Wenqian、Zhang Yanshuang | DOI：10.1016/j.scib.2026.08.067 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun Tao</dc:creator>
+<category>10.1016/j.scib.2026.08.067</category>
 </item>
 <item>
 <title>Spatiotemporal patterns and risk architecture of tracheal, bronchus, and lung cancer and atrial fibrillation co-occurrence across 157 Belt and Road countries from 1990 to 2023</title>
