@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 17:28:18 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 17:12:46 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Untethered Sustained Soft Robots: From Stimuli-Responsive Polymers to Systems</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00506</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00506</guid>
+<description>Abstract Highly evolved organisms achieve complex behaviors through the synergy of centralized control and decentralized regulation, inspiring top-down and bottom-up design strategies in robotics, respectively. Unlike conventional top-down approaches for rigid robots that rely on centralized computation, bottom-up strategies for soft robots embed sensing, decision-making, and actuation at the material level, enabling operation without tethered power and control. In this Review, we present a roadmap for developing untethered sustained soft robots for real-world applications through the hierarchical integration of material, structural, and systemic intelligence. For material intelligence, we summarize stimuli-responsive polymer systems that convert a wide range of untethered inputs to mechanical outputs. For structural intelligence, we highlight how structural design, coupled with fabrication strategies, encodes anisotropy and topology to program deformation across multidimensional and reconfigurable structures. For systemic intelligence, we classify feedback-governed systems according to increasing levels of autonomy, culminating in multimodal adaptation. Subsequently, multifunctional applications are explored beyond locomotion, including environmental regulation, optical functions, and energy harvesting. Finally, we outline key challenges and future perspectives for enhancing responsiveness, multimodality, multifunctionality, and adaptability across the three levels of intell
+
+作者：Chen Chi、Si Muqing、Zhang Chuan Wei、Wang Yuchen、Liu Zixiao、Shi Pengju、Hou Wenhao、Duan Sidi | DOI：10.1021/acs.chemrev.6c00506 | 类型：journal-article</description>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Chen Chi</dc:creator>
+<category>10.1021/acs.chemrev.6c00506</category>
+</item>
 <item>
 <title>Technical Advances in Multidimensional Electronic Spectroscopy and Microspectroscopy</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00414</link>
@@ -116,17 +127,6 @@
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Lin Jingkai</dc:creator>
 <category>10.1021/acs.chemrev.6c00663</category>
-</item>
-<item>
-<title>Parallel Nanopore Systems: Techniques and Applications</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00284</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00284</guid>
-<description>Abstract Nanopore sensing is a revolutionary technology for the analysis of single biomolecules by measuring their translocation through pores embedded in an insulating material. Applications include DNA and RNA sequencing as well as protein and small-molecule characterization. The ability to create parallel nanopore architectures, where many nanopores can measure a sample simultaneously, is a key determinant of statistical throughput and a major driver of progress in nanopore-based sensing technologies. As applications increasingly demand higher sensitivity, faster analysis, and robust quantification, parallelization offers a practical route to scaling performance without compromising the single-molecule resolution that makes nanopores so powerful. In this paper, we review examples of parallel nanopore systems and consider the challenges inherent in their implementation, including fabrication complexity, signal multiplexing, and maintaining uniform pore behavior across large arrays. We examine both solid-state and biological nanopores, highlighting how their distinct physical properties shape opportunities for parallel operation. In addition, we discuss ionic and optical detection schemes, comparing their suitability for high-density architectures and their potential to enable next-generation platforms for real-time, high-throughput molecular analysis.
-
-作者：Bell Nicholas A. W. | DOI：10.1021/acs.chemrev.6c00284 | 类型：journal-article</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bell Nicholas A. W.</dc:creator>
-<category>10.1021/acs.chemrev.6c00284</category>
 </item>
 <item>
 <title>Carbonaceous Materials in Metal Halide Perovskite Photovoltaics: A Pathway to Stability and Commercial Viability</title>
