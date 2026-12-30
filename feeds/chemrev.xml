@@ -5,8 +5,19 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:12:46 +0800</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:02:17 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>The Role of Water in Amyloid Fibril Structure and Dynamics</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00800</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00800</guid>
+<description>Abstract The misfolding of proteins that aggregate and lead to the formation of amyloid fibrils is a characteristic of many neurodegenerative and chronic inflammatory diseases. Mature amyloid fibrils typically consist of a dry, hydrophobic core. However, there is increasing evidence of trapped waters within these structures that may contribute to fibril assembly, stability, and polymorphism. Cryo-electron microscopy structures of amyloid fibrils often lack the resolution required to identify water on the interior of amyloid fibrils. Solid-state NMR and vibrational spectroscopy can provide evidence of the presence of internal water in fibrils, but the number of studies has been limited. This review offers a perspective on the current state of knowledge of water confined to the amyloid fibril core structures derived from computations and experiments. The structural and dynamical properties of water confined to amyloid fibril cores are described in the context of the known properties of nanoconfined water in other biological and material environments. We provide evidence suggesting that water may be a more common element within amyloid fibril structures than previously assumed. Challenges and opportunities to broadly assess the role of internal water in amyloid fibrils are identified for future study.
+
+作者：Mon Fiona、Abraham Conor B.、Straub John E.、Thirumalai Dave | DOI：10.1021/acs.chemrev.6c00800 | 类型：journal-article</description>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mon Fiona</dc:creator>
+<category>10.1021/acs.chemrev.6c00800</category>
+</item>
 <item>
 <title>Untethered Sustained Soft Robots: From Stimuli-Responsive Polymers to Systems</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00506</link>
@@ -127,6 +138,17 @@
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Lin Jingkai</dc:creator>
 <category>10.1021/acs.chemrev.6c00663</category>
+</item>
+<item>
+<title>Parallel Nanopore Systems: Techniques and Applications</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00284</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00284</guid>
+<description>Abstract Nanopore sensing is a revolutionary technology for the analysis of single biomolecules by measuring their translocation through pores embedded in an insulating material. Applications include DNA and RNA sequencing as well as protein and small-molecule characterization. The ability to create parallel nanopore architectures, where many nanopores can measure a sample simultaneously, is a key determinant of statistical throughput and a major driver of progress in nanopore-based sensing technologies. As applications increasingly demand higher sensitivity, faster analysis, and robust quantification, parallelization offers a practical route to scaling performance without compromising the single-molecule resolution that makes nanopores so powerful. In this paper, we review examples of parallel nanopore systems and consider the challenges inherent in their implementation, including fabrication complexity, signal multiplexing, and maintaining uniform pore behavior across large arrays. We examine both solid-state and biological nanopores, highlighting how their distinct physical properties shape opportunities for parallel operation. In addition, we discuss ionic and optical detection schemes, comparing their suitability for high-density architectures and their potential to enable next-generation platforms for real-time, high-throughput molecular analysis.
+
+作者：Bell Nicholas A. W. | DOI：10.1021/acs.chemrev.6c00284 | 类型：journal-article</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bell Nicholas A. W.</dc:creator>
+<category>10.1021/acs.chemrev.6c00284</category>
 </item>
 <item>
 <title>Carbonaceous Materials in Metal Halide Perovskite Photovoltaics: A Pathway to Stability and Commercial Viability</title>
@@ -314,28 +336,6 @@
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Jain Miten</dc:creator>
 <category>10.1021/acs.chemrev.6c00374</category>
-</item>
-<item>
-<title>Incorporating Noncanonical Amino Acids for Protein Structure Analysis: Site-Directed Spin Labeling CW and Pulsed EPR Approaches</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00290</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00290</guid>
-<description>Abstract Site-directed spin labeling in combination with electron paramagnetic resonance spectroscopy (SDSL–EPR) has emerged as a powerful and highly adaptable platform probing protein structure and dynamics with residue-level precision. In its classical strategy, a stable paramagnetic label, most commonly a nitroxide radical, but not only, is covalently introduced at a predefined position, typically through an engineered cysteine residue. Continuous-wave (cw) EPR spectroscopy provides sensitivity to protein dynamics across a broad range of time scales (and techniques), from backbone motions (ps-ns) to protein complex assembly and conformational transitions (ms-s) or characterization of protein conformational exchange (μs-ms). Pulsed EPR methodologies, particularly double electron–electron resonance (DEER), provide access to long-range distance distributions in the nanometer regime (ca. 2–8 nm) through the measurement of dipolar interactions between pairs of spin labels. Recent developments in the genetic encoding of noncanonical amino acids (ncAAs) have substantially expanded the scope of SDSL–EPR by overcoming the intrinsic limitations associated with cysteine-based labeling. In this review, we provide a comprehensive overview of ncAA-based spin-labeling strategies for SDSL–EPR, discuss the repertoire of reported spin labels and their synthetic routes, and highlight representative applications in structural investigations of proteins in vitro as well as in cellular environm
-
-作者：Bizet Maxime、Balázsi Áron、Byrne Deborah、Gerbaud Guillaume、Kálai Tamás、Martinho Marlène | DOI：10.1021/acs.chemrev.6c00290 | 类型：journal-article</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Bizet Maxime</dc:creator>
-<category>10.1021/acs.chemrev.6c00290</category>
-</item>
-<item>
-<title>Toward a Deeper Understanding of Single-Atom Catalysis</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00408</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00408</guid>
-<description>Abstract Single-atom catalysts (SACs) promise control of heterogeneous reactivity at a molecular level by maximizing metal utilization and enabling deliberate tuning of local coordination and microenvironment. Yet SACs expose a central challenge in modern catalysis: the catalytically relevant site is often a working-state ensemble whose coordination, charge, spin state, adsorbate binding, and environment evolve under operating conditions. As the field expands toward bimetallic motifs, atom pairs, and hybrid SAC–nanoparticle architectures, multiple site families can coexist and interconvert. This complicates unambiguous site assignment and limits general structure–property relationships. This Review offers a critical mechanistic perspective on the use of single atoms in thermal catalysis, electrocatalysis, and photocatalysis. We first summarize stabilization strategies for host matrices, emphasizing how anchoring motifs and microenvironments govern site identity and its evolution. We then develop an evidence-based approach to site assignment that treats characterization as hypothesis testing and clarifies what can and cannot be concluded regarding coordination, electronic structure, site density, and working-state identity. Finally, we connect recurring descriptors to reactivity, selectivity, and durability. We thereby highlight benchmarking techniques, site-retention metrics, and durability protocols. The goals are reliable comparison of results across studies and the transit
-
-作者：Zdražil Lukáš、Bad’ura Zdeněk、Panáček David、Zdražil Jan、Zoppellaro Giorgio、Hrubý Vítězslav、Langer Michal、Lazar Petr | DOI：10.1021/acs.chemrev.6c00408 | 类型：journal-article</description>
-<pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zdražil Lukáš</dc:creator>
-<category>10.1021/acs.chemrev.6c00408</category>
 </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
 <link>https://www.scichina.com/</link>
 <description>Science China Information Sciences（ISSN 1674-733X）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:39:46 +0800</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:28:28 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Stop wandering, find the keys: LLMs discriminate key states for efficient multi-agent exploration</title>
@@ -74,6 +74,17 @@
 <category>10.1007/s11432-026-5283-4</category>
 </item>
 <item>
+<title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
+<link>https://doi.org/10.1007/s11432-026-5287-8</link>
+<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5287-8</guid>
+<description>
+
+作者：Han Guangyi、Zhai Wei、Yang Yuhang、Wang Zining、Cao Yang、Zha Zheng-Jun | DOI：10.1007/s11432-026-5287-8 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Han Guangyi</dc:creator>
+<category>10.1007/s11432-026-5287-8</category>
+</item>
+<item>
 <title>Cordis: an open-source meta-framework with spatiotemporal composability</title>
 <link>https://doi.org/10.1007/s11432-026-5273-x</link>
 <guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5273-x</guid>
@@ -94,17 +105,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Huang Chen</dc:creator>
 <category>10.1007/s11432-026-5278-6</category>
-</item>
-<item>
-<title>THREAD: joint 2D-3D generation of egocentric hand-object interactions</title>
-<link>https://doi.org/10.1007/s11432-026-5287-8</link>
-<guid isPermaLink="true">https://doi.org/10.1007/s11432-026-5287-8</guid>
-<description>
-
-作者：Han Guangyi、Zhai Wei、Yang Yuhang、Wang Zining、Cao Yang、Zha Zheng-Jun | DOI：10.1007/s11432-026-5287-8 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Han Guangyi</dc:creator>
-<category>10.1007/s11432-026-5287-8</category>
 </item>
 <item>
 <title>A DRL-based dynamic adaptive scheduling framework for hybrid training-inference workloads in AI clusters</title>

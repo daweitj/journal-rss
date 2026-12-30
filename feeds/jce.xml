@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:12:55 +0800</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:02:34 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Exploring Factors Shifting Chemical Equilibrium with Copper(II) Bromide Complexes─A Guided Inquiry Experiment</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00094</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00094</guid>
+<description>Abstract The complexation equilibria of Cu2+ with Br– in dilute aqueous solutions displays vivid, composition-dependent color changes from blue to dark brown as higher bromocuprate complexes form. We exploited the complexation for a guided inquiry experiment on the dynamic nature of the chemical equilibrium and the factors that alter the composition of the equilibrium mixture. Students observe the effects of adding/removing reagents, temperature changes, dilution, and reversibility of the equilibrium shifts. The reaction is a set of several consecutive equilibria with variable thermodynamic characteristics. The color change of the equilibrium mixture that is followed in the experiment is presumably caused by the endothermic formation of [CuBr3]− and [CuBr4]2– from [CuBr]+ and CuBr2. The experiment is ideal for students as it relies on less toxic and corrosive chemicals than similar experiments, such as the complexation reaction of Co2+ and Cl–. We implemented the activity with high school students and evaluated meeting of the predefined learning objectives.
+
+作者：Literák Jaromír、Sáblík Leoš、Štůsek Radim、Jarolímková Kateřina、Klebanová Kateřina | DOI：10.1021/acs.jchemed.6c00094 | 类型：journal-article</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Literák Jaromír</dc:creator>
+<category>10.1021/acs.jchemed.6c00094</category>
+</item>
+<item>
+<title>Real-Time Raman Spectroscopy Analysis of the Iodine Clock Demonstration</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01496</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01496</guid>
+<description>Abstract The iodine clock reaction is a widely used classroom demonstration of chemical kinetics, yet the molecular events underlying its sudden color change are rarely observed directly. While chemistry departments can conduct laboratory demonstrations parallel to their balanced chemical equations, there are few demonstrations which highlight the underlying chemical bonds and molecular structures involved. This unique demonstration using Raman spectroscopy to analyze the iodine clock reaction provides an opportunity to enhance the teaching environment and connect students to chemistry concepts relating to the chemical bonds of acids, ions, and polyiodide species. Computational studies of the iodine clock reaction have predicted that the blue chromophore arises from a I2–I5––I2 unit within the starch helix, with polyiodide species forming ahead of the visible transition. Here we provide direct, real-time experimental support for this prediction using in operando resonance Raman spectroscopy synchronized with video colorimetry, a combination accessible to a teaching laboratory. Time-resolved spectra reveal that I3– and I5– accumulate before the visible color change, with thiosulfate depletion and tetrathionate formation (1040 cm–1) preceding starch–iodine complexation. Comparing iodate- and iodide-based variants of the reaction further shows how the identity of the oxidant governs both the rate of polyiodide production and the speed of the observed color transition. These obse
+
+作者：Gray Clark D.、Gotts Nigel、Lima Cassio、Williams Kenneth、Maussang Sebastien、Goodacre Royston | DOI：10.1021/acs.jchemed.6c01496 | 类型：journal-article</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Gray Clark D.</dc:creator>
+<category>10.1021/acs.jchemed.6c01496</category>
+</item>
 <item>
 <title>Engagement with Interactive Gamified Lessons and Examination Performance in Foundation Chemistry: A Dose–Response Analysis across Four Cohorts</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01081</link>
@@ -314,28 +336,6 @@
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Kadum Byron MC Michael</dc:creator>
 <category>10.1021/acs.jchemed.6c01195</category>
-</item>
-<item>
-<title>Demystifying Fluorescence Spectroscopy Using a Low-Cost DIY Fluorimeter and Everyday Highlighter Ink as Fluorescent Probe</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00515</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00515</guid>
-<description>Abstract Fluorescence spectroscopy is a vital analytical technique, yet the high cost of commercial instruments often restricts hands-on access in educational settings, creating a “black-box” learning environment. While various do-it-yourself (DIY) spectrometers have been developed to address this, many still rely on expensive fluorescent dyes or complex hardware and lack robust quantitative applications for teaching. In this work, we present the design and validation of a low-cost, portable DIY fluorescence spectrometer that utilizes ubiquitous, inexpensive highlighter ink (fluorescein) as a standardized fluorescent sensor. The pedagogical and analytical utility of the device is demonstrated through the quantitative “turn-off” sensing of Fe3+ ions via fluorescence quenching. Comparative evaluation with a commercial spectrofluorophotometer confirms that the DIY device produces reliable, reproducible quantitative data, yielding a highly linear Stern–Volmer plot. This accessible experimental framework allows educators to teach the assembly of optical instrumentation, the principles of molecular quenching, and quantitative analysis in resource-limited laboratories without requiring research-grade equipment.
-
-作者：Tiwari Kirti Kumar、Khanam Sharfiya、Kumar Vishwakarma、Makwana Mahek、Jain Shilpa、Ganesan Gokul | DOI：10.1021/acs.jchemed.6c00515 | 类型：journal-article</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Tiwari Kirti Kumar</dc:creator>
-<category>10.1021/acs.jchemed.6c00515</category>
-</item>
-<item>
-<title>Introducing a Whey Protein Film for the Protection of Photonic Crystals: A Laboratory Teaching Case of a Multidisciplinary Experiment for Upper-Division Undergraduate</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01267</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01267</guid>
-<description>Abstract Herein, we presented a novel biodegradable material─whey protein film─to upper-division undergraduates, which is capable of protecting artificially synthesized photonic crystals (PCs) from external friction and pollution (fog, haze, and dust). This experiment includes the preparation of PCs and film, the effect of film on the optical properties of PCs, and the effects of different reaction factors (glycerol, l-cysteine, cross-linking time) on film properties (mechanical, barrier properties, and transmissivity). The pedagogical objective is to develop students’ enthusiasm and interest toward scientific research. During the experiment, students acquired synthesis skills and learned about the excellent film formation of whey protein and retention of optical properties of PCs. Students were also exposed to the control of variables strategy when exploring the relationship between the reaction factors and film properties. It is worth noting that it is a multidisciplinary experiment covering materials chemistry, biochemistry, and optics, which helps to stimulate students’ ability to apply knowledge comprehensively. More importantly, the film is biodegradable, which conforms to the principles of sustainable development and can arouse green environmental awareness. After the experiment, we received positive feedback, indicating that introduction of this academic practice was successful and enhanced the understanding of the preparation-properties-application relationship.
-
-作者：Yuan Min、He Qiang、Gao Hongfu、Guo Xiaoling、Liu Yingli、Lu Yuxi、Zheng Bingbing、Liu Jiaqi | DOI：10.1021/acs.jchemed.5c01267 | 类型：journal-article</description>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yuan Min</dc:creator>
-<category>10.1021/acs.jchemed.5c01267</category>
 </item>
 </channel>
 </rss>
