@@ -5,8 +5,30 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:02:34 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 17:00:34 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Facile and Malleable Solid-State Material Synthesis and Characterization for the Undergraduate Inorganic Chemistry Laboratory</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01515</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01515</guid>
+<description>Abstract A great need exists to develop and integrate solid-state synthesis and materials characterization into inorganic chemistry laboratory curricula. Due to the breadth of inorganic chemistry and the historical emphasis on molecular transition metal chemistry, solids are often overlooked or avoided. In this laboratory protocol, a simple furnace sintering method for synthesizing mixed metal oxides is followed by one or more available characterization methods (IR and Raman Spectroscopy, X-ray Diffraction, Electron Microscopy, Electrochemistry) chosen by the instructor to meet their educational objectives and time constraints. Students gain valuable insight into the unique challenges of synthesis and characterization of solids compared to the liquid and gas phase emphasis that dominate undergraduate chemistry curricula. Further, the “plug and play” adaptability of the experiment facilitates a positive student experience even with limited reagent and instrumentation availability. This attractive combination of ease, accessibility and flexibility lowers the barrier to entry to materials solid-state chemistry for any instructor.
+
+作者：Milheim Jenna、Frisvold Corbin、Laychock Hannah J.、Exner Julianna、Martin Frederick M.、Oroxom T. Elizabeth、Wroge John、Achey Darren C. | DOI：10.1021/acs.jchemed.6c01515 | 类型：journal-article</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Milheim Jenna</dc:creator>
+<category>10.1021/acs.jchemed.6c01515</category>
+</item>
+<item>
+<title>Choosing Appropriate Preprocessing before PCA: A Chemometric Comparison of Continuous and 1H NMR Data</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01486</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01486</guid>
+<description>Abstract Principal component analysis (PCA) was used to investigate both continuous and 1H NMR spectral data in a graduate Analytical Chemistry activity. Students analyzed previously published data sets using R scripts and compared the effects of data preprocessing on the resulting PCA models. For the continuous data set, preprocessing was limited to autoscaling, and PCA was also performed using the graphical user interfaces provided by Jamovi and Factoshiny. For the 1H NMR data sets, students evaluated multiple preprocessing strategies, including normalization and other spectral preprocessing approaches, and compared their effects on PCA score and loading plots. Interestingly, students observed that preprocessing approaches such as spectral binning and Standard Normal Variate (SNV), which are commonly used for Raman and FTIR spectroscopy, provided better class separation for some 1H NMR data sets than preprocessing methods commonly used for NMR, such as Probabilistic Quotient Normalization (PQN). In the later implementation, the 1H NMR data sets were also analyzed using Rocambole do Amor (https://rocamboledoamor.shinyapps.io/rocambole-do-amor/), a free web-based Shiny application written in R with a graphical user interface. Data sets could be uploaded directly through the web interface, and preprocessing strategies could be selected without writing or modifying R scripts, allowing students to rapidly test and compare multiple approaches. To my knowledge, Rocambole do Amor i
+
+作者：Borges Endler Marcel | DOI：10.1021/acs.jchemed.6c01486 | 类型：journal-article</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Borges Endler Marcel</dc:creator>
+<category>10.1021/acs.jchemed.6c01486</category>
+</item>
 <item>
 <title>Exploring Factors Shifting Chemical Equilibrium with Copper(II) Bromide Complexes─A Guided Inquiry Experiment</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c00094</link>
@@ -28,6 +50,28 @@
 <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Gray Clark D.</dc:creator>
 <category>10.1021/acs.jchemed.6c01496</category>
+</item>
+<item>
+<title>Enhancing Organizational and Time Management Competencies in Laboratory-Based Projects through Project Management Tools</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00353</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00353</guid>
+<description>Abstract Effective time management is a critical transversal competency in engineering education, yet students frequently exhibit poor planning practices when working on project-based assignments. This work reports the design, implementation and evaluation of a pedagogical intervention that integrates Microsoft Planner, a professional digital project-management tool, into a third-year laboratory-based subject of the Chemical Engineering degree at the Universitat Politècnica de València (Spain). During the 2023–2024 academic year, ten student subgroups (n = 50) used Microsoft Planner within Microsoft Teams to schedule meetings, distribute tasks and track the progress of a solid–liquid extraction design project developed under a project-based learning (PBL) methodology. Lecturer monitoring was supported by Planner data exports processed with the artificial-intelligence tool Microsoft Copilot and complemented by structured focus-group interviews at two project-submission milestones. Early and intensive use of the tool during the first submission period (90% of groups) was associated with first-submission grades significantly above the previous cohort’s average (medium effect size), whereas a marked decline in use during the second period (30% of groups) coincided with greater task accumulation near the deadline and a significant within-cohort drop in performance. Overall final-project grades did not differ significantly from the previous year, underscoring both the value of pr
+
+作者：García-Fayos Beatriz、Ruvira-Quintana Beatriz、Mompó-Curell Raúl、Larrea Virginia | DOI：10.1021/acs.jchemed.6c00353 | 类型：journal-article</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>García-Fayos Beatriz</dc:creator>
+<category>10.1021/acs.jchemed.6c00353</category>
+</item>
+<item>
+<title>From Laboratory Emissions to Local Responsibility: A Transferable Educational Framework for Contextual Emission Monitoring in Chemistry Laboratories</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c01025</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01025</guid>
+<description>Abstract Real-time monitoring can help students connect routine chemistry laboratory work with environmental responsibility, but carbon dioxide (CO2) and total volatile organic compound (TVOC) readings represent only selected airborne conditions and must not be treated as complete measures of environmental impact. Building on the pilot extracurricular activity reported by de Raad and co-workers, this Communication proposes a six-stage educational framework that distinguishes chemical emitters and waste streams from contextual parameters such as occupancy, ventilation, and sensor placement. The framework moves from defining an existing laboratory activity to mapping sources and pathways, gathering appropriate evidence, interpreting data chemically, designing proportionate preventive responses, and closing an institutional feedback loop. Examples from existing undergraduate chemistry laboratory activities illustrate student-led implementation without intentionally creating additional emissions. The Philippine higher-education and policy context is retained as an illustrative case, while transferability is defined as adapting the same decision sequence to local curricula, regulations, infrastructure, and measurement capacity rather than reproducing Philippine rules or specific sensors. Learning outcomes and assessment criteria are aligned with systems thinking and selected Principles of Green Chemistry. The framework remains conceptual and requires empirical classroom validation
+
+作者：Antonio Ronilo P.、Quiatchon John Carlo B. | DOI：10.1021/acs.jchemed.6c01025 | 类型：journal-article</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Antonio Ronilo P.</dc:creator>
+<category>10.1021/acs.jchemed.6c01025</category>
 </item>
 <item>
 <title>Engagement with Interactive Gamified Lessons and Examination Performance in Foundation Chemistry: A Dose–Response Analysis across Four Cohorts</title>
@@ -292,50 +336,6 @@
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Duan Jinwei</dc:creator>
 <category>10.1021/acs.jchemed.6c00331</category>
-</item>
-<item>
-<title>From Carbon-Dot Fluorescence to Evidence-Based Evaluation of Green Chemistry and Sustainability: An Activity for Non-Chemistry Undergraduates</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01326</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01326</guid>
-<description>Abstract This article describes an 85 min informal chemistry activity that uses preprepared Common Cnidium Fruit-derived carbon dots (CCF-CDs) to connect fluorescence observation, accessible chemical explanation, and critical consideration of green chemistry and sustainability. The activity was designed for nonchemistry undergraduates and requires no student synthesis or instrumental characterization. Students articulate their existing associations with chemistry, observe CCF-CD samples under daylight and 365 nm ultraviolet light, connect the unfamiliar nanomaterial with familiar fluorescent objects, and evaluate the preparation and potential applications using criteria including feedstock, solvent, energy, purification, waste, safety, and scale-up. The activity was implemented with 50 students; open-ended responses and follow-up interviews with nine students were used to document student reactions and identify implementation issues. Students commonly recognized the visual appeal of the material, but their explanations and attitudes varied. Many also identified both favorable features and limitations of describing the preparation as green or sustainable. These observations are interpreted as feedback from one implementation rather than evidence of causal effectiveness. The article provides a revised, reproducible activity sequence, an instructor guide, student worksheets, discussion prompts, and evaluation materials.
-
-作者：Zhang Zengdong、Ouyang Meixuan、Pei Hebing、Guo Ruibin、Liu Nijuan、Mo Zunli | DOI：10.1021/acs.jchemed.6c01326 | 类型：journal-article</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Zengdong</dc:creator>
-<category>10.1021/acs.jchemed.6c01326</category>
-</item>
-<item>
-<title>Introducing the Limit of CO2 Emissions through Chemical Reasoning</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00686</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00686</guid>
-<description>Abstract The relationship between carbon dioxide emissions and atmospheric mole fractions is central to understanding anthropogenic climate change, however, university students will often encounter the policy target of “net zero” outside their learning environment without a clear understanding of its scientific origin. This activity aims to address this shortcoming and describes a classroom interactive seminar-style activity (two 45 min sessions) developed over several years for teaching why anthropogenic carbon dioxide emissions are finite if the global temperature rise is to be stalled. The teaching is aimed at first year undergraduate university students in any discipline with a chemistry component and who have acquired a preuniversity level chemistry education. This approach includes questions for interactive student polling, which have been included in the supplementary teaching material here. I develop the necessary concepts using chemical reasoning that can be expanded on depending on the nature of the students’ specific undergraduate program. Students convert atmospheric CO2 mole fractions into absolute mass in the atmosphere, compare these values with independently derived estimates of total anthropogenic emissions, and then qualitatively resolve the discrepancy through understanding of the partitioning between the atmosphere, ocean, and biosphere. Ocean uptake is understood using simple chemical equilibrium. The biosphere is treated as a system characterized by coup
-
-作者：Arnold Tim | DOI：10.1021/acs.jchemed.6c00686 | 类型：journal-article</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Arnold Tim</dc:creator>
-<category>10.1021/acs.jchemed.6c00686</category>
-</item>
-<item>
-<title>Continuous-Flow Synthesis of Aromatic Amines in a Fixed-Bed Reactor Packed with a Carbocatalyst</title>
-<link>https://doi.org/10.1021/acs.jchemed.5c01637</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.5c01637</guid>
-<description>Abstract The heterogeneous catalytic synthesis of high-value chemicals constitutes an essential pillar of undergraduate Applied Chemistry curricula. Although carbocatalysts, particularly graphene-based materials, have emerged as promising green catalysts for organic transformations, experimental modules that enable students to explore their practical applications remain notably underrepresented. In response, we have developed a comprehensive, research-oriented laboratory experiment for undergraduates, guided by an integrated teaching-research philosophy that prioritizes interdisciplinary thinking and engineering applicability. The experiment addresses a current topic of catalytic research: continuous-flow reduction of nitroaromatics using a metal-free CMFs@NHG carbocatalyst (N-doped holey graphene assembled on cotton microfibers). Through this module, students are introduced to foundational concepts in green carbocatalysis, fixed-bed reactor design, and flow chemistry. The experimental apparatus is both cost-effective and user-friendly, enabling interesting operation and facile data collection. Moreover, the employment of a metal-free catalytic system reinforces the principles of sustainability and waste minimization, key tenets of green chemistry. This research-embedded experiment fosters the development of students’ scientific reasoning, innovative problem-solving, and experimental proficiency. Moreover, this laboratory module effectively bridges the gap between academic re
-
-作者：Xi Jiangbo、Qiu Yuan、He Zhao-Lin、Wang Gang、Sun Qi、Xue Wenxuan、Chen Wei | DOI：10.1021/acs.jchemed.5c01637 | 类型：journal-article</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Xi Jiangbo</dc:creator>
-<category>10.1021/acs.jchemed.5c01637</category>
-</item>
-<item>
-<title>Polymer ST-5E: Integrating Systems Thinking into Polymer Instruction through the 5E Learning Model</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01195</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01195</guid>
-<description>Abstract This paper describes the design, implementation, and classroom evaluation of Polymer ST-5E, a 5E learning model activity developed to integrate systems thinking into polymer instruction. Implemented with 66 Malaysian preuniversity science students, the activity used poly(ethylene terephthalate) (PET) as a focal context for connecting polymer chemistry with sustainability issues. Across the Engage, Explore, Explain, Elaborate, and Evaluate phases, students examined plastic pollution, investigated the physical properties of campus-sourced plastic materials, learned addition and condensation polymerization processes, interacted with a PET systems thinking game, and constructed a System-Oriented Concept Map Extension (SOCME) diagram using SOCKit. The evaluation described the postactivity quiz performance, the team performance on a scaffolded SOCME mapping and explanation task, and students’ perceptions. The individual polymer quiz scores of 66 students averaged 7.61 out of 10, while the SOCME diagram and presentation scores of the 12 teams averaged 78.2%. Students reported favorable perceptions of the activity’s relevance and its support for understanding connections within the PET system. However, SOCME diagram and presentation analyses indicated that students still required further support in developing explanatory cross-links, causal reasoning, and leverage-point explanations. Overall, Polymer ST-5E offers a practical, classroom-ready approach for helping students vie
-
-作者：Kadum Byron MC Michael、Hurst Glenn A. | DOI：10.1021/acs.jchemed.6c01195 | 类型：journal-article</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Kadum Byron MC Michael</dc:creator>
-<category>10.1021/acs.jchemed.6c01195</category>
 </item>
 </channel>
 </rss>
