@@ -5,7 +5,7 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 17:24:31 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:19:55 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Facile and Malleable Solid-State Material Synthesis and Characterization for the Undergraduate Inorganic Chemistry Laboratory</title>
@@ -85,17 +85,6 @@
 <category>10.1021/acs.jchemed.6c01496</category>
 </item>
 <item>
-<title>Enhancing Organizational and Time Management Competencies in Laboratory-Based Projects through Project Management Tools</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00353</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00353</guid>
-<description>Abstract Effective time management is a critical transversal competency in engineering education, yet students frequently exhibit poor planning practices when working on project-based assignments. This work reports the design, implementation and evaluation of a pedagogical intervention that integrates Microsoft Planner, a professional digital project-management tool, into a third-year laboratory-based subject of the Chemical Engineering degree at the Universitat Politècnica de València (Spain). During the 2023–2024 academic year, ten student subgroups (n = 50) used Microsoft Planner within Microsoft Teams to schedule meetings, distribute tasks and track the progress of a solid–liquid extraction design project developed under a project-based learning (PBL) methodology. Lecturer monitoring was supported by Planner data exports processed with the artificial-intelligence tool Microsoft Copilot and complemented by structured focus-group interviews at two project-submission milestones. Early and intensive use of the tool during the first submission period (90% of groups) was associated with first-submission grades significantly above the previous cohort’s average (medium effect size), whereas a marked decline in use during the second period (30% of groups) coincided with greater task accumulation near the deadline and a significant within-cohort drop in performance. Overall final-project grades did not differ significantly from the previous year, underscoring both the value of pr
-
-作者：García-Fayos Beatriz、Ruvira-Quintana Beatriz、Mompó-Curell Raúl、Larrea Virginia | DOI：10.1021/acs.jchemed.6c00353 | 类型：journal-article</description>
-<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>García-Fayos Beatriz</dc:creator>
-<category>10.1021/acs.jchemed.6c00353</category>
-</item>
-<item>
 <title>From Laboratory Emissions to Local Responsibility: A Transferable Educational Framework for Contextual Emission Monitoring in Chemistry Laboratories</title>
 <link>https://doi.org/10.1021/acs.jchemed.6c01025</link>
 <guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01025</guid>
@@ -105,6 +94,17 @@
 <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Antonio Ronilo P.</dc:creator>
 <category>10.1021/acs.jchemed.6c01025</category>
+</item>
+<item>
+<title>Enhancing Organizational and Time Management Competencies in Laboratory-Based Projects through Project Management Tools</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00353</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00353</guid>
+<description>Abstract Effective time management is a critical transversal competency in engineering education, yet students frequently exhibit poor planning practices when working on project-based assignments. This work reports the design, implementation and evaluation of a pedagogical intervention that integrates Microsoft Planner, a professional digital project-management tool, into a third-year laboratory-based subject of the Chemical Engineering degree at the Universitat Politècnica de València (Spain). During the 2023–2024 academic year, ten student subgroups (n = 50) used Microsoft Planner within Microsoft Teams to schedule meetings, distribute tasks and track the progress of a solid–liquid extraction design project developed under a project-based learning (PBL) methodology. Lecturer monitoring was supported by Planner data exports processed with the artificial-intelligence tool Microsoft Copilot and complemented by structured focus-group interviews at two project-submission milestones. Early and intensive use of the tool during the first submission period (90% of groups) was associated with first-submission grades significantly above the previous cohort’s average (medium effect size), whereas a marked decline in use during the second period (30% of groups) coincided with greater task accumulation near the deadline and a significant within-cohort drop in performance. Overall final-project grades did not differ significantly from the previous year, underscoring both the value of pr
+
+作者：García-Fayos Beatriz、Ruvira-Quintana Beatriz、Mompó-Curell Raúl、Larrea Virginia | DOI：10.1021/acs.jchemed.6c00353 | 类型：journal-article</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>García-Fayos Beatriz</dc:creator>
+<category>10.1021/acs.jchemed.6c00353</category>
 </item>
 <item>
 <title>Engagement with Interactive Gamified Lessons and Examination Performance in Foundation Chemistry: A Dose–Response Analysis across Four Cohorts</title>

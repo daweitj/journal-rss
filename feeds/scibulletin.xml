@@ -5,7 +5,7 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 17:49:32 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 22:48:26 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Corrigendum to “Comprehensive metabolic programming by enzymatic nanovesicle for acute kidney injury therapy” [Sci. Bull. 71(13) (2026):3278–3282]</title>
@@ -118,17 +118,6 @@
 <category>10.1016/j.scib.2026.10.067</category>
 </item>
 <item>
-<title>Dynamic molecular transformation-mediated crystallization regulation and interface passivation in tin-based perovskite solar cells</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.037</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.037</guid>
-<description>
-
-作者：Tang Ying、Zhang Zuhong、Wu Hongzhuo、Li Zhihao、Su Zhenhuang、Yang Yonggang、Liu Hairui、Yang Feng | DOI：10.1016/j.scib.2026.12.037 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Tang Ying</dc:creator>
-<category>10.1016/j.scib.2026.12.037</category>
-</item>
-<item>
 <title>Allelic variation in cis-regulation of UNE12 underlies differential Verticillium wilt resistance in tetraploid cottons</title>
 <link>https://doi.org/10.1016/j.scib.2026.09.004</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.09.004</guid>
@@ -149,6 +138,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Kong Weiguang</dc:creator>
 <category>10.1016/j.scib.2026.10.014</category>
+</item>
+<item>
+<title>Dynamic molecular transformation-mediated crystallization regulation and interface passivation in tin-based perovskite solar cells</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.037</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.037</guid>
+<description>
+
+作者：Tang Ying、Zhang Zuhong、Wu Hongzhuo、Li Zhihao、Su Zhenhuang、Yang Yonggang、Liu Hairui、Yang Feng | DOI：10.1016/j.scib.2026.12.037 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tang Ying</dc:creator>
+<category>10.1016/j.scib.2026.12.037</category>
 </item>
 <item>
 <title>Dietary alkaloid engages a Muribaculum intestinale–melatonin axis to suppress intestinal tumorigenesis</title>
