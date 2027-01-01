@@ -5,187 +5,335 @@
 <link>https://link.springer.com</link>
 <description>MRS Bulletin 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:07:10 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:31:11 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
-<title>Client Challenge</title>
+<title>Toward self-driving laboratories for electrolyte discovery and optimization</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01263-z</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01263-z</guid>
-<description></description>
+<description>Self-driving laboratories (SDLs) are emerging as a powerful approach for accelerating electrolyte discovery by integrating automated experimentation with d
+
+作者：Lin, Hongyi、Simatos, Dimitrios、Viswanathan, Venkatasubramanian | DOI：10.1557/s43577-026-01263-z | 发布日期：2026/12/21</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Lin, Hongyi</dc:creator>
+<category>10.1557/s43577-026-01263-z</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>A review on foundation models for polymer informatics</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01235-3</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01235-3</guid>
-<description></description>
+<description>Foundation models have emerged as a powerful paradigm for learning transferable knowledge from broad, heterogeneous data and adapting them to diverse downs
+
+作者：Zhu, Yihan、Inae, Eric、Liu, Yuhan、Li, Weijiang、Alosious, Sobin、Zhang, Renzheng、Liu, Gang、Luo, Tengfei等 | DOI：10.1557/s43577-026-01235-3 | 发布日期：2026/12/15</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhu, Yihan</dc:creator>
+<category>10.1557/s43577-026-01235-3</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>U.S. Government works toward secure materials supply chains</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01255-z</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01255-z</guid>
-<description></description>
+<description>
+
+作者：Narasimhan, Swati | DOI：10.1557/s43577-026-01255-z | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Narasimhan, Swati</dc:creator>
+<category>10.1557/s43577-026-01255-z</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>MXenes from the vapor phase</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01259-9</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01259-9</guid>
-<description></description>
+<description>
+
+作者：Balasubramanian, N. | DOI：10.1557/s43577-026-01259-9 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Balasubramanian, N.</dc:creator>
+<category>10.1557/s43577-026-01259-9</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>In situ Ni catalysis accelerates one-step sustainable master alloy production</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01260-2</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01260-2</guid>
-<description></description>
+<description>
+
+作者：Oyerinde, Jide、Zhang, Melody Yiyuan | DOI：10.1557/s43577-026-01260-2 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Oyerinde, Jide</dc:creator>
+<category>10.1557/s43577-026-01260-2</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Toward efficient and deterministic all-optical switching in ferromagnetic multilayers and heterostructures</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01253-1</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01253-1</guid>
-<description></description>
+<description>All-optical switching (AOS) offers a promising route toward ultrafast magnetic recording, but reliable and energy-efficient writing remains challenging. Th
+
+作者：Villar, Aritz、Vavassori, Paolo、Porro, Jose M. | DOI：10.1557/s43577-026-01253-1 | 发布日期：2026/12/14</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Villar, Aritz</dc:creator>
+<category>10.1557/s43577-026-01253-1</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Unusual ductility in Ag2S: Mechanisms, reassessment, and emerging applications for flexible electronics</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01217-5</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01217-5</guid>
-<description></description>
+<description>Flexible electronics require materials that combine mechanical deformability with high electrical performance. While organic polymers offer excellent flexi
+
+作者：Salian, Ashritha、Muralidoss, Sukrit Dass Thirukonda、Mandal, Saumen | DOI：10.1557/s43577-026-01217-5 | 发布日期：2026/12/09</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Salian, Ashritha</dc:creator>
+<category>10.1557/s43577-026-01217-5</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Tahiyat Rahman Named 2026–2027 MRS/Optica Congressional Fellow</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01256-y</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01256-y</guid>
-<description></description>
+<description>
+
+作者：Rao, Rahul | DOI：10.1557/s43577-026-01256-y | 发布日期：2026/12/08</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Rao, Rahul</dc:creator>
+<category>10.1557/s43577-026-01256-y</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Water strengthens cellulose PMMA plastic and tailors its shape</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01252-2</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01252-2</guid>
-<description></description>
+<description>
+
+作者：Zhang, Melody Yiyuan、Mazalov, Ilya | DOI：10.1557/s43577-026-01252-2 | 发布日期：2026/12/07</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhang, Melody Yiyuan</dc:creator>
+<category>10.1557/s43577-026-01252-2</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Mechanistic understanding of hybrid-MBE growth of epitaxial platinum thin films</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01257-x</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01257-x</guid>
-<description></description>
+<description>Epitaxial Pt films combine chemical stability, a high work function, and crystallographic compatibility with many oxides, making them attractive electrodes
+
+作者：Mohseni, Majid、Varshney, Shivasheesh、Lee, Dong Kyu、Jeong, Seung Gyo、Lee, Seungjun、Srinivasan, Jayamathangi、Singh, Shreya、Low, Tony等 | DOI：10.1557/s43577-026-01257-x | 发布日期：2026/12/07</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mohseni, Majid</dc:creator>
+<category>10.1557/s43577-026-01257-x</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Integrating material properties, waste structure, and process pathways in metal recycling systems</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01247-z</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01247-z</guid>
-<description></description>
+<description>Metals underpin modern society, and recycling is becoming an increasingly important complementary source for their sustainable supply. However, recycling p
+
+作者：Zhao, Tianyu、Poliwoda, Saige、Sadri, Farzaneh | DOI：10.1557/s43577-026-01247-z | 发布日期：2026/12/04</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhao, Tianyu</dc:creator>
+<category>10.1557/s43577-026-01247-z</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Polymer innovation in the age of AI</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01221-9</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01221-9</guid>
-<description></description>
+<description>AI and machine learning are increasingly enabling data-driven polymer discovery, design, and deployment. As the lead article for this MRS Bulletin theme is
+
+作者：Ramprasad, Rampi、Li, Ying | DOI：10.1557/s43577-026-01221-9 | 发布日期：2026/12/02</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ramprasad, Rampi</dc:creator>
+<category>10.1557/s43577-026-01221-9</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Function-oriented gradient multilayer structure of graphene-based films for ultra-broadband microwave absorption</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01250-4</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01250-4</guid>
-<description></description>
+<description>Broadband microwave absorption with reflection loss ≤−10 dB remains challenging, especially at low frequency range of 1.00–
+
+作者：Li, Chao Qun、Wei, Qian、Li, Yan、Hao, Zhengming | DOI：10.1557/s43577-026-01250-4 | 发布日期：2026/12/02</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li, Chao Qun</dc:creator>
+<category>10.1557/s43577-026-01250-4</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Direct-printed aligners: In vitro biocompatibility in the context of clinically observed hypersensitivity</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01251-3</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01251-3</guid>
-<description></description>
+<description>Cases of localized hypersensitivity have been observed with directly three-dimensionally (3D) printed orthodontic aligners. This study investigated whether
+
+作者：Knode, Vanessa、Welte-Jzyk, Claudia、Bleilöb, Maximilian、Bulski, Julia、Müller, Beate、Morsbach, Svenja、Fleming, Padhraig S.、Ludwig, Björn等 | DOI：10.1557/s43577-026-01251-3 | 发布日期：2026/12/02</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Knode, Vanessa</dc:creator>
+<category>10.1557/s43577-026-01251-3</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Where do redox flow batteries go from here?</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01246-0</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01246-0</guid>
-<description></description>
+<description>
+
+作者：Reber, David、Byon, Hye Ryung、Jiang, Jianbing “Jimmy”、Zeis, Roswitha、Kwabi, David G. | DOI：10.1557/s43577-026-01246-0 | 发布日期：2026/11/25</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Reber, David</dc:creator>
+<category>10.1557/s43577-026-01246-0</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Meet the MRS Editors David F. Bahr, FMRS Editor-in-Chief, MRS Advances</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01210-y</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01210-y</guid>
-<description></description>
+<description>
+
+DOI：10.1557/s43577-026-01210-y | 发布日期：2026/11/24</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<category>10.1557/s43577-026-01210-y</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Generative design of polymeric materials</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01232-6</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01232-6</guid>
-<description></description>
+<description>Polymeric materials play an extremely important role in many key fields. However, polymer research still remains constrained by vast, sparsely sampled desi
+
+作者：Zhou, Xinyi、Wang, Xiaonan | DOI：10.1557/s43577-026-01232-6 | 发布日期：2026/11/19</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zhou, Xinyi</dc:creator>
+<category>10.1557/s43577-026-01232-6</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>A roadmap for polymer informatics superintelligence</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01200-0</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01200-0</guid>
-<description></description>
+<description>Polymer informatics has matured from isolated property-prediction studies into an integrated discipline that couples data, models, and decision-making acro
+
+作者：Mahmood, Akhlak、Nistane, Janhavi、Tran, Huan、Kim, Chiho、Ramprasad, Rampi | DOI：10.1557/s43577-026-01200-0 | 发布日期：2026/11/19</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mahmood, Akhlak</dc:creator>
+<category>10.1557/s43577-026-01200-0</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Journal Highlights</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01248-y</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01248-y</guid>
-<description></description>
+<description>
+
+DOI：10.1557/s43577-026-01248-y | 发布日期：2026/11/19</description>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
+<category>10.1557/s43577-026-01248-y</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Transmission electron microscopy study of dislocation–precipitate interactions in nickel-based alloys</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01220-w</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01220-w</guid>
-<description></description>
+<description>The deformation mechanisms of precipitation-hardened nickel-based alloys are governed by complex dislocation–precipitate interactions, yet direct exp
+
+作者：Song, Miao、Ning, Zehao、Chu, He、Zhao, Tianji、Hu, Huayan、Wang, Shujuan | DOI：10.1557/s43577-026-01220-w | 发布日期：2026/11/13</description>
+<pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Song, Miao</dc:creator>
+<category>10.1557/s43577-026-01220-w</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Amorphous molecular solid enables light-controlled ferroelectric and chiral switching</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01245-1</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01245-1</guid>
-<description></description>
+<description>
+
+作者：Ning, Yuying | DOI：10.1557/s43577-026-01245-1 | 发布日期：2026/11/12</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ning, Yuying</dc:creator>
+<category>10.1557/s43577-026-01245-1</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Transformation theory takes shape in 3D thermal cloaks</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01243-3</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01243-3</guid>
-<description></description>
+<description>
+
+作者：Hwang, Dayun | DOI：10.1557/s43577-026-01243-3 | 发布日期：2026/11/12</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Hwang, Dayun</dc:creator>
+<category>10.1557/s43577-026-01243-3</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>High-entropy ceramic turns everyday clothing into a wearable power plant</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01242-4</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01242-4</guid>
-<description></description>
+<description>
+
+作者：Mazalov, Ilya、Zhang, Melody Yiyuan | DOI：10.1557/s43577-026-01242-4 | 发布日期：2026/11/12</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mazalov, Ilya</dc:creator>
+<category>10.1557/s43577-026-01242-4</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Small graphene additions strengthen Sn–Bi solder against thermal cycling</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01241-5</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01241-5</guid>
-<description></description>
+<description>
+
+作者：Ning, Yuying | DOI：10.1557/s43577-026-01241-5 | 发布日期：2026/11/12</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Ning, Yuying</dc:creator>
+<category>10.1557/s43577-026-01241-5</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>My research discussions with one of the architects of modern physics</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01236-2</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01236-2</guid>
-<description></description>
+<description>
+
+作者：Narayan, Jagdish | DOI：10.1557/s43577-026-01236-2 | 发布日期：2026/11/12</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Narayan, Jagdish</dc:creator>
+<category>10.1557/s43577-026-01236-2</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>From color control to machine perception: Electrochromic materials as spectral information encoders</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01239-z</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01239-z</guid>
-<description></description>
+<description>Electrochromic materials can do more than change color: their electrically programmable optical states can weight incident light across wavelength before d
+
+作者：Li, Ran、Katehi, Linda、Lin, Yuxuan Cosmi | DOI：10.1557/s43577-026-01239-z | 发布日期：2026/11/12</description>
+<pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Li, Ran</dc:creator>
+<category>10.1557/s43577-026-01239-z</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Can we get away with HER, in aqueous grid storage batteries?</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01196-7</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01196-7</guid>
-<description></description>
+<description>
+
+作者：Schreiber, Charles、Sando, Trevor、Mistry, Aashutosh | DOI：10.1557/s43577-026-01196-7 | 发布日期：2026/11/11</description>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Schreiber, Charles</dc:creator>
+<category>10.1557/s43577-026-01196-7</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Tetrahedral linkage as an intrinsic measure of glycan antifreeze behavior</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01240-6</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01240-6</guid>
-<description></description>
+<description>Antifreeze materials prevent ice formation by inhibiting the ice-growth by binding to certain ice-planes. Cellulose, the most abundant biopolymer, has show
+
+作者：Kumar, Aakash、Saha, Shoumik、Gersappe, Dilip | DOI：10.1557/s43577-026-01240-6 | 发布日期：2026/11/11</description>
+<pubDate>Wed, 11 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Kumar, Aakash</dc:creator>
+<category>10.1557/s43577-026-01240-6</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Machine learning for polymer innovation in industry: From promise to practice</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01229-1</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01229-1</guid>
-<description></description>
+<description>Machine learning is increasingly applied in polymer research and industrial materials R&amp;D, but its impact depends less on algorithms alone than on
+
+作者：Venkatram, Shruti、Schumacher, Jennifer F. | DOI：10.1557/s43577-026-01229-1 | 发布日期：2026/11/10</description>
+<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Venkatram, Shruti</dc:creator>
+<category>10.1557/s43577-026-01229-1</category>
 </item>
 <item>
-<title>Client Challenge</title>
+<title>Designing sustainable university shared engineering facilities: Insights from a nuclear reactor benchmarking study</title>
 <link>https://link.springer.com/article/10.1557/s43577-026-01238-0</link>
 <guid isPermaLink="true">https://link.springer.com/article/10.1557/s43577-026-01238-0</guid>
-<description></description>
+<description>University shared research facilities require institutional investment, technical expertise, and operational support, yet many face challenges sustaining u
+
+作者：Sun, Kenneth、Jiang, Changyang、Sun, Jingxi、Zhang, Xiujuan | DOI：10.1557/s43577-026-01238-0 | 发布日期：2026/11/10</description>
+<pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>Sun, Kenneth</dc:creator>
+<category>10.1557/s43577-026-01238-0</category>
 </item>
 </channel>
 </rss>

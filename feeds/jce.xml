@@ -5,7 +5,7 @@
 <link>https://pubs.acs.org/journal/jceda8</link>
 <description>Journal of Chemical Education（ISSN 0021-9584）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:00:34 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:24:31 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Facile and Malleable Solid-State Material Synthesis and Characterization for the Undergraduate Inorganic Chemistry Laboratory</title>
@@ -17,6 +17,39 @@
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Milheim Jenna</dc:creator>
 <category>10.1021/acs.jchemed.6c01515</category>
+</item>
+<item>
+<title>“Old Bottle with Fresh Juice”: Implanting a New Energy Conversion Concept into a “Petrochemical Engineering” Course</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00232</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00232</guid>
+<description>Abstract Faced with the rapid development of renewable energy and advanced materials, chemical engineering departments worldwide are in a predicament, struggling to offer new or cutting-edge courses while still basing them on the same theories of thermodynamics, kinetics, mass transfer, reaction, and system engineering logic. This work introduces our practice of implanting the concept of new energy conversion into a “Petrochemical Engineering” Course. Through a vivid comparative teaching network, students can easily understand the connections between different technologies.
+
+作者：Cui Chaojie、Ma Mingyu、Qian Weizhong | DOI：10.1021/acs.jchemed.6c00232 | 类型：journal-article</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Cui Chaojie</dc:creator>
+<category>10.1021/acs.jchemed.6c00232</category>
+</item>
+<item>
+<title>A Simple Undergraduate Experiment to Study Electrochemical Equilibrium for Ideal and Nonideal Solutions</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00816</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00816</guid>
+<description>Abstract Electrochemical equilibrium and the Nernst equation are central topics in undergraduate physical chemistry, yet students often find it difficult to connect the mathematical form of the Nernst equation to experimental measurements. We present two simple, low-cost undergraduate laboratory experiments based on a silver/silver-ion system that introduce electrochemical equilibrium with minimal analytical complexity. In the first experiment, students measure the equilibrium cell potential as a function of the silver-ion concentration at constant ionic strength, enabling a direct and quantitative application of the Nernst equation. In the second experiment, the silver-ion concentration is held constant while varying the ionic strength through the addition of an inert electrolyte, allowing students to qualitatively explore nonideal solution behavior. The experiment emphasizes that measured cell potentials depend on factors beyond active species concentration alone while remaining accessible to undergraduate students. Assessment data indicate strong student performance on the core concepts associated with electrochemical equilibrium and the Nernst equation. The experiments and accompanying instructional materials provide a straightforward and adaptable platform for teaching electrochemical equilibrium in an undergraduate laboratory.
+
+作者：Bulfin Brendan、Vaidya Pranav、Dorney Conor W.、O’Hanlon Sally、Collins Gillian | DOI：10.1021/acs.jchemed.6c00816 | 类型：journal-article</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Bulfin Brendan</dc:creator>
+<category>10.1021/acs.jchemed.6c00816</category>
+</item>
+<item>
+<title>Circular General Chemistry: A Cycle of Laboratory Experiences Integrating Circularity and Sustainability</title>
+<link>https://doi.org/10.1021/acs.jchemed.6c00221</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00221</guid>
+<description>Abstract A sequence of five general chemistry laboratory experiments was designed and implemented using urea as a single model compound to integrate sustainable chemistry and circular economy principles. The circular sequence required 20.0 g of fresh urea per group, approximately 70% less than the estimated 69.3 g required for independent experiments without reuse. Literature solubilities predict an ideal recrystallization recovery of approximately 84%. Across 10 groups, 150.38 g of dry recrystallized urea was recovered from an initial 200.0 g, corresponding to an overall recovery of 75.2%.The experimental sequence was conducted over one semester in five separate laboratory sessions of approximately 4 h, replacing conventional stand-alone experiments with an integrated circular workflow. Post-activity assessment results indicated that students demonstrated core chemical competencies, such as constructing solubility curves and estimating the cryoscopic constant of water. Of the 20 students who completed the laboratory cycle, 15 voluntarily participated in the assessment. The five chemistry-related items were administered once after the experimental sequence, whereas three items concerning sustainable chemistry, circularity, and the importance of environmental topics in future professional practice were administered before and after the sequence; aggregate responses shifted toward higher self-reported familiarity with sustainability and circularity principles. This approach pro
+
+作者：Begonja Sergio、Pamparato Maria Laura、Ciccolo Osvaldo、Sander Cynthia | DOI：10.1021/acs.jchemed.6c00221 | 类型：journal-article</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Begonja Sergio</dc:creator>
+<category>10.1021/acs.jchemed.6c00221</category>
 </item>
 <item>
 <title>Choosing Appropriate Preprocessing before PCA: A Chemometric Comparison of Continuous and 1H NMR Data</title>
@@ -303,39 +336,6 @@
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Ruff Emily F.</dc:creator>
 <category>10.1021/acs.jchemed.6c01372</category>
-</item>
-<item>
-<title>A Scaffolded Instructor-Guided Demonstration for Introducing MS/MS Acquisition Strategies in High-Resolution Mass Spectrometry</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c01191</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c01191</guid>
-<description>Abstract High-resolution mass spectrometry (HRMS) is widely used in research and industry, yet undergraduate courses and much of the instructional literature focus on foundational topics, such as ionization and low-resolution mass analysis. Consequently, advanced undergraduates often have limited exposure to high-resolution analyzers and acquisition strategies before entering research laboratories. This work describes a scaffolded, instructor-guided demonstration module designed to support introductory conceptual training in HRMS principles and MS2 acquisition strategies for advanced undergraduate students. The module integrates a comic-based visual narrative with an instructor-facilitated explanation using schematic drawings and instrument interfaces, followed by a guided analysis of a peer-reviewed research article. The comic component served as an initial conceptual entry point, while subsequent instruction provided technical clarification and connected acquisition strategies to authentic analytical contexts. Preliminary module assessments of 10 participants with basic mass spectrometry backgrounds indicated very limited prior understanding of HRMS acquisition strategies. Following the module, participants demonstrated the ability to distinguish data-dependent and data-independent acquisitions and to justify acquisition choices based on experimental goals. Questionnaire responses indicated that the combined use of comic-based visualization and instructor explanation was pe
-
-作者：Sheng Yanghao、Wang Jue、Liu Shao、Jiang Yueping | DOI：10.1021/acs.jchemed.6c01191 | 类型：journal-article</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Sheng Yanghao</dc:creator>
-<category>10.1021/acs.jchemed.6c01191</category>
-</item>
-<item>
-<title>Nanozyme-Enhanced Glucose/O2 Biophotoelectrochemical System: An Integrated Undergraduate Laboratory</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00570</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00570</guid>
-<description>Abstract An integrated undergraduate laboratory experiment connects biocatalysis, photoelectrochemistry, and quantitative analysis through the comparison of glucose/O2 biophotoelectrochemical devices incorporating native glucose oxidase or a gold nanoparticle/tungsten oxide (Au NPs/WO3) composite. The experiment is organized into three sessions totaling 18 h of contact time. Students prepare and modify electrodes, investigate glucose oxidation using horseradish peroxidase-coupled tetramethylbenzidine colorimetry, conduct electrochemical measurements under instructor supervision, and assemble and evaluate the devices. Advanced characterization and product-analysis data are supplied for student interpretation, reducing the need for direct access to specialized instrumentation. Learning activities address electrode preparation, interpretation of coupled assays, electrochemical operation, apparent kinetic analysis, device evaluation, and controlled experimental design. Comparing the two catalytic systems enables students to examine how substrate conversion, electrode preparation, and measurement history influence whole-device output and constrain conclusions about intrinsic catalytic properties. Students calculate power density and voltage retention, interpret apparent kinetic parameters, and evaluate alternative explanations for observed differences. The module was implemented with 15 undergraduate students working in three groups of five and submitting individual laboratory rep
-
-作者：Zhang Fanye、Wang Yijia、Wang Yimeng、Li Shuyu、He Xinran、Zhao Yuxuan、Liu Jiahui、Weng Xiangyi | DOI：10.1021/acs.jchemed.6c00570 | 类型：journal-article</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhang Fanye</dc:creator>
-<category>10.1021/acs.jchemed.6c00570</category>
-</item>
-<item>
-<title>Cost-Effective Adoption of Agarose Gel Electrophoresis for Undergraduate Laboratories Using 3D-Printed Modular Combs</title>
-<link>https://doi.org/10.1021/acs.jchemed.6c00331</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.jchemed.6c00331</guid>
-<description>Abstract Agarose gel electrophoresis (AGE) is a fundamental technique in molecular biology, yet its adoption in undergraduate laboratories is limited by high equipment costs and insufficient flexibility of conventional combs. In this study, we developed a modular comb compatible with commercially available gel trays using 3D-printing technology. By decomposing a traditional monolithic comb into three reconfigurable components (teeth, frames, and silicone-sealed partition boards), a single commercial gel tray can be partitioned into up to eight isolated regions. This approach allows up to eight students to run parallel experiments or several agarose concentrations to be cast side-by-side for comparative studies. The 3D-printed combs reduced gel leakage by 77.1% and 87.0% at 60 and 70 °C, respectively, and remained reliable over 80 thermal casting cycles. Relative to commercial combs, the system lowers fixed equipment investment per student by up to 86.7%, reduces reagent consumption by about 2/3, and decreases discarded gel by about 75%. Implementation with 48 undergraduate students confirmed that learning outcomes were maintained. This work shows how 3D printing can convert fixed laboratory instruments into reconfigurable, multiuser teaching resources in limited educational environments.
-
-作者：Duan Jinwei、Sun Sijuan、Lei Xin、Wu Qianqian、Zhao Jiating、Fu Tingli、Guo Ruizi、Chang Jinghua | DOI：10.1021/acs.jchemed.6c00331 | 类型：journal-article</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Duan Jinwei</dc:creator>
-<category>10.1021/acs.jchemed.6c00331</category>
 </item>
 </channel>
 </rss>

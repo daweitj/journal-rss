@@ -5,8 +5,41 @@
 <link>https://pubs.acs.org/journal/chreay</link>
 <description>Chemical Reviews（ISSN 0009-2665）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 17:00:26 +0800</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 17:24:29 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Polymer-Grafted Nanoparticles: Connecting Interfacial Design, Assembly Pathways, and Emergent Functions</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00707</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00707</guid>
+<description>Abstract Polymer-grafted nanoparticles (PGNPs) combine the size-dependent functions of inorganic cores with deformable, solvent-responsive polymer interfaces. Core composition and geometry, anchoring chemistry, polymer architecture, molecular weight, grafting density, and surface heterogeneity jointly determine corona conformation and dynamics, and therefore the interactions that govern dispersion and assembly. This Review critically compares grafting-to, grafting-from, and coupled particle-growth and polymer-ligation routes; evaluates complementary methods for measuring the core, corona, and buried interface; and organizes PGNP assembly by effective interactions and processing pathways rather than by morphology alone. We relate evaporation-, confinement-, template-, and stimulus-directed structures to mechanical, biomedical, optical, catalytic, and energy-storage functions, while distinguishing PGNP-specific effects from adjacent polymer–nanoparticle systems. Across these areas, the main challenge is to connect synthesis and measurements made under relevant conditions to interactions, assembly pathways, structure, and performance. We conclude with priorities for quantitative characterization during processing and use, experimentally tested models, scalable manufacturing, and durability.
+
+作者：Tang Yutian、Dai Liwei、Sang Yutao、Nie Zhihong | DOI：10.1021/acs.chemrev.6c00707 | 类型：journal-article</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tang Yutian</dc:creator>
+<category>10.1021/acs.chemrev.6c00707</category>
+</item>
+<item>
+<title>Electrochemical Cycloadditions and Rearrangements: Reactive-Intermediate Control, Redox Design, and Skeletal Editing</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00728</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00728</guid>
+<description>Abstract Electrochemical synthesis offers a complementary strategy to thermal and photochemical activation for cycloadditions and rearrangements by generating high-energy intermediates within tunable redox environments. This review surveys recent advances in electrochemical cycloadditions and rearrangements, with emphasis on reactive-intermediate control and rational redox design. Electrochemical cycloadditions are organized into three branches: reactions that use electrogenerated precursors, including dienes, dipoles, carbenes, and related species; transformations initiated by direct anodic or cathodic single-electron activation of substrates; and modern formal cycloadditions achieved by direct electrolysis or mediated redox catalysis. Electrochemical rearrangements are organized according to the migration mode and skeletal outcome, encompassing sigmatropic shifts, multidistance group migrations, skeletal reorganizations, ring expansions, and named processes such as Beckmann, Smiles, and Newman–Kwart rearrangements. We also highlight current challenges and emerging opportunities in stereocontrol, orthogonal activation, flow reactor engineering, and high-throughput screening, and outline how electrochemistry can advance efficient and sustainable scaffold construction for complex-molecule synthesis and medicinal chemistry.
+
+作者：Qi Jing、Chen Yi-Fan、Ang Hwee Ting、Wang Zhen-Hua、Mei Tian-Sheng、Wu Jie | DOI：10.1021/acs.chemrev.6c00728 | 类型：journal-article</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Qi Jing</dc:creator>
+<category>10.1021/acs.chemrev.6c00728</category>
+</item>
+<item>
+<title>Applications of Multidimensional Infrared Spectroscopy to Chemical Catalysis</title>
+<link>https://doi.org/10.1021/acs.chemrev.6c00499</link>
+<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00499</guid>
+<description>Abstract Catalysts accelerate chemical reactions by facilitating alternative reaction pathways with overall activation barriers that are lower than those of the uncatalyzed mechanisms. From surfaces, nanointerfaces, and enzymes to organometallic complexes and molecules as small as water, catalysts span a vast range of chemical diversities. Driven primarily by intellectual curiosity but certainly motivated by chemical applications and global challenges, catalysts have received considerable attention from ultrafast spectroscopists using two-dimensional infrared methodology. Remarkable innovations and experimental progress have yielded fascinating insights into fundamental vibrational and structural dynamics, as well as solvation phenomena. In an attempt to broaden the appreciation for these promising spectroscopic methods and to call attention to needed innovations, we review the progress in the application of 2D-IR spectroscopy to the study of synthetic and natural catalysts. We are optimiztic that, with the solid foundation already in place and the growing appreciation of 2D-IR outside of the specialist community, we are in an excellent position to make contributions to catalysis that will significantly impact the broader field of chemistry.
+
+作者：Mon Akhil B.、Kiefer Laura M.、Kubarych Kevin J. | DOI：10.1021/acs.chemrev.6c00499 | 类型：journal-article</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Mon Akhil B.</dc:creator>
+<category>10.1021/acs.chemrev.6c00499</category>
+</item>
 <item>
 <title>The Role of Water in Amyloid Fibril Structure and Dynamics</title>
 <link>https://doi.org/10.1021/acs.chemrev.6c00800</link>
@@ -303,39 +336,6 @@
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>Goulet Marc-Antoni</dc:creator>
 <category>10.1021/acs.chemrev.6c00476</category>
-</item>
-<item>
-<title>Asymmetric Amyloid Cross-Seeding Beyond “Like-Seeds-Like”</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00727</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00727</guid>
-<description>Abstract Amyloid cross-seeding has often been viewed as a “like-seeds-like” extension of homologous nucleation, in which structurally similar amyloid proteins reciprocally accelerate assembly through a shared cross-β architecture. Increasing evidence instead reveals frequent asymmetry: A→B and B→A can differ in rate, mechanism, structural outcome, and biological consequence, and may change with seed state, fibril polymorph, or microenvironment. Here, we propose that productive cross-seeding is governed by directionally selective compatibility rather than generic β-sheet similarity. We examine six mechanistic origins of asymmetry: conformational selection and population shift, fibril-end templating, dock-and-lock kinetic gating, lateral-face recognition, surface-catalyzed secondary nucleation, and coaggregation coupled to strain selection. We integrate kinetic, structural, cellular, animal, and human evidence, emphasizing that bulk aggregation measurements alone cannot distinguish templated elongation from secondary nucleation, adsorption, sequestration, coaggregation, or strain conversion. We further discuss how heterotypic interfaces reshape fibril polymorphism and disease relevance, and assess emerging molecular-simulation and machine-learning approaches for predicting directional cross-seeding. This mechanism-centered framework provides a basis for understanding mixed amyloid pathologies and for developing strategies to block, redirect, or exploit heterotypic propagation i
-
-作者：Wang Lijin、Shuzan Nazmul、Zhang Yanxian、Zhao Chao、Zheng Jie | DOI：10.1021/acs.chemrev.6c00727 | 类型：journal-article</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Wang Lijin</dc:creator>
-<category>10.1021/acs.chemrev.6c00727</category>
-</item>
-<item>
-<title>Substitution Reactions of Halogen-Substituted Acetals: Glycosylations and Related Reactions</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00248</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00248</guid>
-<description>Abstract The nucleophilic substitution reactions of halogen-substituted acetals are useful for the synthesis of a variety of compounds, most particularly of sugar derivatives. This review will summarize the current understanding of the mechanisms involved in these reactions and will present substitution reactions of carbohydrate derivatives with fluorine, chlorine, bromine, and iodine substituents. The halogen atom at C-2 can have a powerful influence on the stereoselectivities of the glycosylation reactions, most often leading to 1,2-trans stereoselectivity. Examples of the uses of these halogen-substituted products will also be provided.
-
-作者：Demkiw Krystyna M.、Helm Elena J.、Woerpel K. A. | DOI：10.1021/acs.chemrev.6c00248 | 类型：journal-article</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Demkiw Krystyna M.</dc:creator>
-<category>10.1021/acs.chemrev.6c00248</category>
-</item>
-<item>
-<title>Development and Application of Nanopore Direct RNA Sequencing</title>
-<link>https://doi.org/10.1021/acs.chemrev.6c00374</link>
-<guid isPermaLink="true">https://doi.org/10.1021/acs.chemrev.6c00374</guid>
-<description>Abstract Individual RNA strands can be sequenced directly using nanoscale protein pores. This process, Nanopore Direct RNA Sequencing (Nanopore DRS), uses a helicase motor protein to regulate RNA displacement through the nanopore orifice in single nucleotide steps. Partial blockade of the monovalent ionic current is recorded at 4 kHz and converted to a string of RNA nucleotide basecalls using machine learning models. In this review, we discuss the development of Nanopore DRS from 1996 to the present. This includes performance metrics, evolution of machine learning models, and applications of Nanopore DRS to major RNA classes across kingdoms. Advantages of the technology are highlighted with special emphasis on nucleotide modifications along intact single strands. Shortcomings of the technology are also considered along with possible solutions. We close with forward looking Nanopore DRS applications: Single cell RNA sequencing; remote monitoring of infectious agents; principled understanding of nanopore ionic current patterns using all-atoms simulations; global food security; and clinical applications.
-
-作者：Jain Miten、Abu-Shumays Robin、Olsen Hugh E.、Akeson Mark | DOI：10.1021/acs.chemrev.6c00374 | 类型：journal-article</description>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>Jain Miten</dc:creator>
-<category>10.1021/acs.chemrev.6c00374</category>
 </item>
 </channel>
 </rss>
