@@ -5,8 +5,19 @@
 <link>https://www.sciencedirect.com/journal/science-bulletin</link>
 <description>Science Bulletin（ISSN 2095-9273）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 22:48:26 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 17:16:41 +0800</lastBuildDate>
 <ttl>360</ttl>
+<item>
+<title>Cullin-RING ligases in cancer and targeted therapy</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.080</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.080</guid>
+<description>
+
+作者：Lan Huiyin、Zhang Shizhen、Yu Qing、Sun Yi | DOI：10.1016/j.scib.2026.12.080 | 类型：journal-article</description>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0800</pubDate>
+<dc:creator>Lan Huiyin</dc:creator>
+<category>10.1016/j.scib.2026.12.080</category>
+</item>
 <item>
 <title>Corrigendum to “Comprehensive metabolic programming by enzymatic nanovesicle for acute kidney injury therapy” [Sci. Bull. 71(13) (2026):3278–3282]</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.042</link>
@@ -28,17 +39,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Liang Jin</dc:creator>
 <category>10.1016/j.scib.2026.05.018</category>
-</item>
-<item>
-<title>Single-resonance coherent destruction of tunneling</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
-<description>
-
-作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Yin Jun</dc:creator>
-<category>10.1016/j.scib.2026.12.006</category>
 </item>
 <item>
 <title>Outdoor-to-indoor transport modifies toxicity of outdoor-origin PM2.5 across urban China</title>
@@ -74,6 +74,17 @@
 <category>10.1016/j.scib.2026.11.019</category>
 </item>
 <item>
+<title>Single-resonance coherent destruction of tunneling</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.006</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.006</guid>
+<description>
+
+作者：Yin Jun、Wang Zi、Li Ziyu、Wang Shuai、Bo Baichuan、Zhuge Minghua、Xiao Shumin、Song Qinghai | DOI：10.1016/j.scib.2026.12.006 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Yin Jun</dc:creator>
+<category>10.1016/j.scib.2026.12.006</category>
+</item>
+<item>
 <title>Integrating multi-pathway accounting and topographic effects to reassess the greenhouse gas emission from hydropower</title>
 <link>https://doi.org/10.1016/j.scib.2026.12.001</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.001</guid>
@@ -83,17 +94,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Zhou Xudong</dc:creator>
 <category>10.1016/j.scib.2026.12.001</category>
-</item>
-<item>
-<title>FormulaAgent: a model-agnostic self-optimizing agent for autonomous scientific formula discovery</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.008</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.008</guid>
-<description>
-
-作者：Song Zhilong、Zhou Qionghua、Ren Chunjin、Cao Zhipeng、Ju Minggang、Ling Chongyi、Wang Jinlan | DOI：10.1016/j.scib.2026.12.008 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Song Zhilong</dc:creator>
-<category>10.1016/j.scib.2026.12.008</category>
 </item>
 <item>
 <title>Towards world models in biomedical research</title>
@@ -107,6 +107,17 @@
 <category>10.1016/j.scib.2026.12.075</category>
 </item>
 <item>
+<title>FormulaAgent: a model-agnostic self-optimizing agent for autonomous scientific formula discovery</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.008</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.008</guid>
+<description>
+
+作者：Song Zhilong、Zhou Qionghua、Ren Chunjin、Cao Zhipeng、Ju Minggang、Ling Chongyi、Wang Jinlan | DOI：10.1016/j.scib.2026.12.008 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Song Zhilong</dc:creator>
+<category>10.1016/j.scib.2026.12.008</category>
+</item>
+<item>
 <title>Catalyst-free upcycling of plastics via microdroplets</title>
 <link>https://doi.org/10.1016/j.scib.2026.10.067</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.067</guid>
@@ -116,6 +127,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Dong Xixi</dc:creator>
 <category>10.1016/j.scib.2026.10.067</category>
+</item>
+<item>
+<title>Dynamic molecular transformation-mediated crystallization regulation and interface passivation in tin-based perovskite solar cells</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.037</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.037</guid>
+<description>
+
+作者：Tang Ying、Zhang Zuhong、Wu Hongzhuo、Li Zhihao、Su Zhenhuang、Yang Yonggang、Liu Hairui、Yang Feng | DOI：10.1016/j.scib.2026.12.037 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Tang Ying</dc:creator>
+<category>10.1016/j.scib.2026.12.037</category>
 </item>
 <item>
 <title>Allelic variation in cis-regulation of UNE12 underlies differential Verticillium wilt resistance in tetraploid cottons</title>
@@ -138,17 +160,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Kong Weiguang</dc:creator>
 <category>10.1016/j.scib.2026.10.014</category>
-</item>
-<item>
-<title>Dynamic molecular transformation-mediated crystallization regulation and interface passivation in tin-based perovskite solar cells</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.037</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.037</guid>
-<description>
-
-作者：Tang Ying、Zhang Zuhong、Wu Hongzhuo、Li Zhihao、Su Zhenhuang、Yang Yonggang、Liu Hairui、Yang Feng | DOI：10.1016/j.scib.2026.12.037 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Tang Ying</dc:creator>
-<category>10.1016/j.scib.2026.12.037</category>
 </item>
 <item>
 <title>Dietary alkaloid engages a Muribaculum intestinale–melatonin axis to suppress intestinal tumorigenesis</title>
@@ -184,17 +195,6 @@
 <category>10.1016/j.scib.2026.12.007</category>
 </item>
 <item>
-<title>From local optimization towards reusable knowledge in AI-guided nanomaterial synthesis</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.048</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.048</guid>
-<description>
-
-作者：Zhu Lei、Bai Yafeng、Wu Jiao、Yi Xiaolong、Jiang Yuhan、Yu Shiming、Xia Zhenhai、Guo Xin | DOI：10.1016/j.scib.2026.12.048 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zhu Lei</dc:creator>
-<category>10.1016/j.scib.2026.12.048</category>
-</item>
-<item>
 <title>Endothelial BACE1 impairs insulin signaling to drive cerebral small vessel disease and stroke</title>
 <link>https://doi.org/10.1016/j.scib.2026.10.030</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.10.030</guid>
@@ -206,15 +206,15 @@
 <category>10.1016/j.scib.2026.10.030</category>
 </item>
 <item>
-<title>Ecosystem service network: a spatio-temporal interaction analysis framework</title>
-<link>https://doi.org/10.1016/j.scib.2026.05.026</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.05.026</guid>
+<title>From local optimization towards reusable knowledge in AI-guided nanomaterial synthesis</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.048</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.048</guid>
 <description>
 
-作者：Zheng Huining、Xu Zihan、Yang Yanmin、Liu Yanxu、Peng Jian | DOI：10.1016/j.scib.2026.05.026 | 类型：journal-article</description>
+作者：Zhu Lei、Bai Yafeng、Wu Jiao、Yi Xiaolong、Jiang Yuhan、Yu Shiming、Xia Zhenhai、Guo Xin | DOI：10.1016/j.scib.2026.12.048 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Zheng Huining</dc:creator>
-<category>10.1016/j.scib.2026.05.026</category>
+<dc:creator>Zhu Lei</dc:creator>
+<category>10.1016/j.scib.2026.12.048</category>
 </item>
 <item>
 <title>A candidate milli-parsec-scale supermassive black hole binary revealed by optical periodic variability with a phase flip</title>
@@ -226,6 +226,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Huang Yang</dc:creator>
 <category>10.1016/j.scib.2026.12.045</category>
+</item>
+<item>
+<title>Ecosystem service network: a spatio-temporal interaction analysis framework</title>
+<link>https://doi.org/10.1016/j.scib.2026.05.026</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.05.026</guid>
+<description>
+
+作者：Zheng Huining、Xu Zihan、Yang Yanmin、Liu Yanxu、Peng Jian | DOI：10.1016/j.scib.2026.05.026 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Zheng Huining</dc:creator>
+<category>10.1016/j.scib.2026.05.026</category>
 </item>
 <item>
 <title>Shape-adaptive hydrogel couplant for high-performance intraoperative ultrasound imaging</title>
@@ -250,15 +261,15 @@
 <category>10.1016/j.scib.2026.12.064</category>
 </item>
 <item>
-<title>Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.028</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.028</guid>
+<title>Seawater zinc-based batteries: from seawater chemistry to interfacial electrochemistry</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.057</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.057</guid>
 <description>
 
-作者：Chen Hong、Huang Jingjing、Zheng Su-Jun、Zhang Meng-Meng、Cai Jinmeng、Zang Shuang-Quan | DOI：10.1016/j.scib.2026.12.028 | 类型：journal-article</description>
+作者：Chen Huihui、Zhang Jiashuo、Yu Xiaoyu、Liu Xingyu、Zhao Zhixin、Guan Runji、Tang Bin、Zhou Zhen | DOI：10.1016/j.scib.2026.12.057 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chen Hong</dc:creator>
-<category>10.1016/j.scib.2026.12.028</category>
+<dc:creator>Chen Huihui</dc:creator>
+<category>10.1016/j.scib.2026.12.057</category>
 </item>
 <item>
 <title>Tuning copper proximity through bridge bonds for high-energy Li-S batteries</title>
@@ -272,15 +283,15 @@
 <category>10.1016/j.scib.2026.12.053</category>
 </item>
 <item>
-<title>Seawater zinc-based batteries: from seawater chemistry to interfacial electrochemistry</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.057</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.057</guid>
+<title>Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters</title>
+<link>https://doi.org/10.1016/j.scib.2026.12.028</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.028</guid>
 <description>
 
-作者：Chen Huihui、Zhang Jiashuo、Yu Xiaoyu、Liu Xingyu、Zhao Zhixin、Guan Runji、Tang Bin、Zhou Zhen | DOI：10.1016/j.scib.2026.12.057 | 类型：journal-article</description>
+作者：Chen Hong、Huang Jingjing、Zheng Su-Jun、Zhang Meng-Meng、Cai Jinmeng、Zang Shuang-Quan | DOI：10.1016/j.scib.2026.12.028 | 类型：journal-article</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Chen Huihui</dc:creator>
-<category>10.1016/j.scib.2026.12.057</category>
+<dc:creator>Chen Hong</dc:creator>
+<category>10.1016/j.scib.2026.12.028</category>
 </item>
 <item>
 <title>X-ray scattering insights into crystallization, degradation, and heterogeneity of mixed-halide perovskites</title>
@@ -303,17 +314,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Nie Wei</dc:creator>
 <category>10.1016/j.scib.2026.08.063</category>
-</item>
-<item>
-<title>AI-driven synthesis route prediction and design for inorganic crystalline materials: past, present, and future</title>
-<link>https://doi.org/10.1016/j.scib.2026.12.003</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.scib.2026.12.003</guid>
-<description>
-
-作者：Liu Chang、Gao Ze-Feng、Han Xiao-Qi、Lu Zhong-Yi | DOI：10.1016/j.scib.2026.12.003 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Liu Chang</dc:creator>
-<category>10.1016/j.scib.2026.12.003</category>
 </item>
 <item>
 <title>A traceless borane bridges asymmetric B–H insertion and [3,3]-sigmatropic rearrangement</title>

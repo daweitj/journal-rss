@@ -5,7 +5,7 @@
 <link>https://www.hardware-x.com/</link>
 <description>HardwareX（ISSN 2468-0672）最新收录论文，数据来自 Crossref 元数据，共 30 条。</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 22:27:51 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:55:53 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>Modular cartridge-based low-volume platform for high-throughput screening of photopolymer formulations for SLA/DLP 3D printing</title>
@@ -272,17 +272,6 @@
 <category>10.1016/j.ohx.2026.e00821</category>
 </item>
 <item>
-<title>Open-source modular resistance welding equipment for thermoplastic composites</title>
-<link>https://doi.org/10.1016/j.ohx.2026.e00839</link>
-<guid isPermaLink="true">https://doi.org/10.1016/j.ohx.2026.e00839</guid>
-<description>
-
-作者：Reis Jonas Frank、Barbosa Marques Luís Felipe、Lucas Vieira Miguel Omena、Gomes Davi Nascimento、Kotz Thiago Alves、de Oliveira Hein Luis Rogerio | DOI：10.1016/j.ohx.2026.e00839 | 类型：journal-article</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>Reis Jonas Frank</dc:creator>
-<category>10.1016/j.ohx.2026.e00839</category>
-</item>
-<item>
 <title>Open-source hardware platform for automated, non-invasive plant phenotyping through combined RGB and thermal imaging</title>
 <link>https://doi.org/10.1016/j.ohx.2026.e00846</link>
 <guid isPermaLink="true">https://doi.org/10.1016/j.ohx.2026.e00846</guid>
@@ -303,6 +292,17 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
 <dc:creator>Alam Syed Muhammad</dc:creator>
 <category>10.1016/j.ohx.2026.e00861</category>
+</item>
+<item>
+<title>Open-source modular resistance welding equipment for thermoplastic composites</title>
+<link>https://doi.org/10.1016/j.ohx.2026.e00839</link>
+<guid isPermaLink="true">https://doi.org/10.1016/j.ohx.2026.e00839</guid>
+<description>
+
+作者：Reis Jonas Frank、Barbosa Marques Luís Felipe、Lucas Vieira Miguel Omena、Gomes Davi Nascimento、Kotz Thiago Alves、de Oliveira Hein Luis Rogerio | DOI：10.1016/j.ohx.2026.e00839 | 类型：journal-article</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>Reis Jonas Frank</dc:creator>
+<category>10.1016/j.ohx.2026.e00839</category>
 </item>
 <item>
 <title>A portable, low-cost, and open-source electrical impedance tomography system with a modular analog front-end based on STM32 and AD5933</title>

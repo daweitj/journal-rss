@@ -5,7 +5,7 @@
 <link>https://hxjz.magtechjournal.com</link>
 <description>化学进展 最新发布内容（标题、作者、摘要、DOI），由站点 sitemap 与详情页元信息生成，共 30 条。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 22:23:02 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 16:53:12 +0800</lastBuildDate>
 <ttl>360</ttl>
 <item>
 <title>生物分子凝聚相中的酶催化</title>
@@ -140,17 +140,6 @@
 <category>10.7536/PC20260518</category>
 </item>
 <item>
-<title>超疏热液材料的仿生设计、制备策略与特种应用</title>
-<link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260502</link>
-<guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260502</guid>
-<description>超疏热液材料作为超疏水材料的重要分支，指能够在高温液体环境中保持持久排斥性能的功能表面，其通过微纳结构设计与低表面能修饰克服热液导致的润湿失效，在极端环境防护、能源化工等领域具有迫切需求。本文首先分析了荷叶、水黾等生物超疏水表面的微纳结构特征与仿生机理，归纳了基于生物原型的仿生设计策略；其次揭示了热液失效行为的三重机制，即表面张力随温度升高而降低、高温破坏微纳粗糙结构及水蒸气冷凝形成液桥；继而总结了沉积法、刻蚀法、喷涂法等制备技术，并分析了不同制备结构与热液抗性、耐磨性及长期稳定性的关系；随后介绍了该类材料在热液防护、热油水分离、防垢耐腐蚀等领域的特种应用；最后就当前超疏热液材料面临的含氟化合物、机械耐久性及规模化生产等问题及未来需发展无氟绿色制备工艺等方向进行展望。
-
-作者：甘玉平、井一凡、刘浩钥、张雪梅、王雨桐、陈诚 | DOI：10.7536/PC20260502 | 发布日期：2026/11/24</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>甘玉平</dc:creator>
-<category>10.7536/PC20260502</category>
-</item>
-<item>
 <title>褶皱的氧化石墨烯纳米片：结构、性质、制备与应用</title>
 <link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260412</link>
 <guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260412</guid>
@@ -160,6 +149,17 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
 <dc:creator>涂宗烨</dc:creator>
 <category>10.7536/PC20260412</category>
+</item>
+<item>
+<title>超疏热液材料的仿生设计、制备策略与特种应用</title>
+<link>https://hxjz.magtechjournal.com/CN/10.7536/PC20260502</link>
+<guid isPermaLink="true">https://hxjz.magtechjournal.com/CN/10.7536/PC20260502</guid>
+<description>超疏热液材料作为超疏水材料的重要分支，指能够在高温液体环境中保持持久排斥性能的功能表面，其通过微纳结构设计与低表面能修饰克服热液导致的润湿失效，在极端环境防护、能源化工等领域具有迫切需求。本文首先分析了荷叶、水黾等生物超疏水表面的微纳结构特征与仿生机理，归纳了基于生物原型的仿生设计策略；其次揭示了热液失效行为的三重机制，即表面张力随温度升高而降低、高温破坏微纳粗糙结构及水蒸气冷凝形成液桥；继而总结了沉积法、刻蚀法、喷涂法等制备技术，并分析了不同制备结构与热液抗性、耐磨性及长期稳定性的关系；随后介绍了该类材料在热液防护、热油水分离、防垢耐腐蚀等领域的特种应用；最后就当前超疏热液材料面临的含氟化合物、机械耐久性及规模化生产等问题及未来需发展无氟绿色制备工艺等方向进行展望。
+
+作者：甘玉平、井一凡、刘浩钥、张雪梅、王雨桐、陈诚 | DOI：10.7536/PC20260502 | 发布日期：2026/11/24</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
+<dc:creator>甘玉平</dc:creator>
+<category>10.7536/PC20260502</category>
 </item>
 <item>
 <title>无负极水系锌金属电池</title>
